@@ -33,10 +33,9 @@ var SEARCH_INDEX = [
   {"title": "Digital Presence Score Calculator - F9XR Tools", "path": "tools/digital-presence.html"},
 
   {"title": "We Do For You | Done-For-You Services | F9XR Team", "path": "services/we-do-for-you.html"},
-  {"title": "Services Index | F9XR Team", "path": "services/index.html"},
-  {"title": "Best Product Launch Sites & Directories for Startups | F9XR", "path": "directories/product-launch-directories.html"},
-  {"title": "Directories Index | F9XR Directory Hub", "path": "directories/index.html"},
+  {"title": "Our Services | F9XR Team - Digital Agency Excellence", "path": "pages/services.html"},
   {"title": "Talent & Brand Management | Creator Scaling | F9XR x SponsorLanes", "path": "services/talent-brand-management.html"},
+  {"title": "Content Creation & Editorial Operations | F9XR Team", "path": "services/content-creation-editorial-operations.html"},
   {"title": "F9XR Team Launches Open-Source SEO CodeBase Auditor Skill", "path": "announcements/f9xr-launches-seo-codebase-auditor-skill.html"},
   {"title": "Partnership Announcement | F9XR Team x SponsorLanes Agency", "path": "announcements/f9xr-sponsorlanes-partnership.html"},
   {"title": "Announcements | F9XR Team - News & Updates", "path": "announcements/index.html"},

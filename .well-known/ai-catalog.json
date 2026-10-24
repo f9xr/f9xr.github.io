@@ -48,6 +48,82 @@
         "find the F9XR skills discovery index",
         "F9XR agent skill for discovery"
       ]
+    },
+    {
+      "identifier": "urn:air:f9xr.org:page:services",
+      "displayName": "F9XR Services Overview",
+      "type": "text/html",
+      "url": "https://f9xr.org/pages/services.html",
+      "representativeQueries": [
+        "f9xr services list",
+        "digital agency services"
+      ]
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:ai-visibility-optimization",
+      "displayName": "AI Visibility Optimization",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/ai-visibility-optimization.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:content-creation-editorial-operations",
+      "displayName": "Content Creation & Editorial Operations",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/content-creation-editorial-operations.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:data-management",
+      "displayName": "Data Management",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/data-management.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:discord-bot-development",
+      "displayName": "Discord Bot Development",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/discord-bot-development.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:google-business-optimization",
+      "displayName": "Google Business Optimization",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/google-business-optimization.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:indian-professionals",
+      "displayName": "Websites for CA, CS & CMA Professionals",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/indian-professionals.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:social-media-posting",
+      "displayName": "Social Media Posting",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/social-media-posting.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:talent-brand-management",
+      "displayName": "Talent & Brand Management",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/talent-brand-management.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:telegram-bot-development",
+      "displayName": "Telegram Bot Development",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/telegram-bot-development.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:we-do-for-you",
+      "displayName": "We Do For You",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/we-do-for-you.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:website-rentals",
+      "displayName": "Website Rentals",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/website-rentals.html"
     }
   ]
 }

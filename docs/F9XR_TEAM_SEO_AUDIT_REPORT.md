@@ -469,7 +469,7 @@ The heading structure was programmatically extracted from all primary pages. Bel
 |---|---|---|---|---|
 | **All 44 files** | ~319 (nav) | `<h4>Our Solutions</h4>` exists in nav mega-menu DOM before page `<h1>` | `<h4 class="...">Our Solutions</h4>` | <span class="severity-medium">MEDIUM</span> |
 | `pages/services.html` | 819, 829, 841, 851 | `<h2>` "The Extra Mile" jumps to `<h5>` (skips h3, h4) | `<h2>...The Extra Mile.</h2>` &rarr; `<h5>Monetization Help</h5>` | <span class="severity-medium">MEDIUM</span> |
-| `services/index.html` | 794, 804, 816, 826 | Same h2&rarr;h5 skip pattern duplicated | `<h2>...The Extra Mile.</h2>` &rarr; `<h5>Monetization Help</h5>` | <span class="severity-medium">MEDIUM</span> |
+| `pages/services.html` | 794, 804, 816, 826 | Same h2&rarr;h5 skip pattern duplicated | `<h2>...The Extra Mile.</h2>` &rarr; `<h5>Monetization Help</h5>` | <span class="severity-medium">MEDIUM</span> |
 | `index.html` | ~508&ndash;520 | Hero h1 jumps to h4 process cards with no h2/h3 | `<h1>Empowering Brands.</h1>` &rarr; `<h4>Uncovering Revenue Leaks</h4>` | <span class="severity-medium">MEDIUM</span> |
 | `portfolio.html` | ~172 | Project cards use h3 directly under h1 with no h2 container | `<h1>Digital Masterpieces.</h1>` &rarr; `<h3>F9XR Official</h3>` | <span class="severity-low">LOW</span> |
 
@@ -723,7 +723,7 @@ This matrix identifies specific interlinking opportunities across the site to im
 | `index.html` | ~2300 (FAQ section) | Static text answers, no links to service pages | `/services/data-management.html` | "Data Management services" | `<a href="/services/data-management.html">data management services</a>` (integrated into relevant FAQ answer) |
 | `pages/portfolio.html` | ~190 (project cards) | Project cards link to external URLs only | `/services/indian-professionals.html` | "Indian Professionals" | Add: `<a href="/services/indian-professionals.html" class="text-sm ...">Built for Indian Professionals &rarr;</a>` |
 | `index.html` | ~820 (Who We Empower) | No link to case studies | `/pages/case-studies.html` | "View our case studies" | `<a href="/pages/case-studies.html">See how we've helped businesses like yours</a>` |
-| `pages/contact.html` | ~570 (form section) | No link to `/services/` | `/services/index.html` | "Explore all services" | Add before form: `<p class="...">Not sure what you need? <a href="/services/index.html">Explore all our services</a>.</p>` |
+| `pages/contact.html` | ~570 (form section) | No link to `/services/` | `/pages/services.html` | "Explore all services" | Add before form: `<p class="...">Not sure what you need? <a href="/pages/services.html">Explore all our services</a>.</p>` |
 | All pages (Footer) | Footer | Generic "Blog" link | `f9xr.org/articles/.../google-business-profile-optimization.html` | "Latest: Google Business Profile Optimization" | Update footer blog link to point to latest post |
 | `index.html` | ~1700 (Growth ROI section) | Static pricing cards | `/announcements/f9xr-sponsorlanes-partnership.html` | "SponsorLanes Partnership" | Add: `<a href="/announcements/f9xr-sponsorlanes-partnership.html" class="...">Read our SponsorLanes partnership announcement</a>` |
 | `pages/services.html` | ~690 (CA/CS section) | No link to `/services/indian-professionals.html` | `/services/indian-professionals.html` | "Indian Professionals" | `<a href="/services/indian-professionals.html">Learn more about our Indian Professionals service</a>` |
@@ -754,7 +754,7 @@ Detailed code-level remediation for every issue discovered, with file paths, lin
 | 1 | <span class="severity-critical">CRITICAL</span> | All 44 HTML files | `<head>` | Tailwind CDN render-blocking (+4MB payload) | `<script src="https://cdn.tailwindcss.com?version=3.4.17"></script>` | Replace with pre-built: `<link rel="stylesheet" href="/assets/css/tailwind.css">` |
 | 2 | <span class="severity-critical">CRITICAL</span> | All 44 HTML files | ~319 (nav) | `<h4>` in mega-menu appears before page `<h1>` in DOM order | `<h4 class="text-white font-bold ...">Our Solutions</h4>` | Replace with `<span class="text-white font-bold ..." aria-hidden="true">Our Solutions</span>` |
 | 3 | <span class="severity-high">HIGH</span> | `pages/services.html` | 819, 829, 841, 851 | H2 to H5 heading level skip | `<h5 class="font-black ...">Monetization Help</h5>` | Change to: `<h3 class="font-black ...">Monetization Help</h3>` |
-| 4 | <span class="severity-high">HIGH</span> | `services/index.html` | 794, 804, 816, 826 | H2 to H5 heading level skip (duplicate) | `<h5 class="font-black ...">Monetization Help</h5>` | Change to: `<h3 class="font-black ...">Monetization Help</h3>` |
+| 4 | <span class="severity-high">HIGH</span> | `pages/services.html` | 794, 804, 816, 826 | H2 to H5 heading level skip (duplicate) | `<h5 class="font-black ...">Monetization Help</h5>` | Change to: `<h3 class="font-black ...">Monetization Help</h3>` |
 | 5 | <span class="severity-high">HIGH</span> | `index.html` | ~508&ndash;520 | H1 to H4 heading skip (no H2/H3 between hero and process) | `<h1>Empowering Brands.</h1>` then `<h4>Uncovering Revenue Leaks</h4>` | Add: `<h2 class="sr-only">Our Process</h2>` between hero and process section |
 | 6 | <span class="severity-high">HIGH</span> | `pages/services.html` | 55&ndash;76 | JSON-LD only lists 3 of 12+ services | Only 3 `itemOffered` entries | Expand to all 12+ services (see Section 2.3 for full code) |
 | 7 | <span class="severity-medium">MEDIUM</span> | `portfolio.html` | ~172 | Project cards lack H2 section heading | `<h1>Digital Masterpieces.</h1>` then direct `<h3>` | Add: `<h2 class="sr-only">Our Portfolio Projects</h2>` |
@@ -1007,9 +1007,9 @@ Each vulnerability from the registry (Section 5.1) is tracked below with its cur
 | 1 | <span class="severity-critical">CRITICAL</span> | Tailwind CDN render-blocking | <span class="severity-fixed">FIXED</span> | 44/44 | CDN `<script>` replaced with `<link rel="stylesheet" href="/assets/css/tailwind.css">` |
 | 2 | <span class="severity-critical">CRITICAL</span> | `<h4>` in mega-menu before `<h1>` | <span class="severity-fixed">FIXED</span> | 42/42 | `<h4>` replaced with `<span aria-hidden="true">` in nav across all HTML files |
 | 3 | <span class="severity-high">HIGH</span> | H2 &rarr; H5 heading skip (`pages/services.html`) | <span class="severity-fixed">FIXED</span> | 1/1 | `<h5>` changed to `<h3>` at 4 locations (lines 819, 829, 841, 851) |
-| 4 | <span class="severity-high">HIGH</span> | H2 &rarr; H5 heading skip (`services/index.html`) | <span class="severity-fixed">FIXED</span> | 1/1 | `<h5>` changed to `<h3>` at 4 locations (lines 794, 804, 816, 826) |
+| 4 | <span class="severity-high">HIGH</span> | H2 &rarr; H5 heading skip (`pages/services.html`) | <span class="severity-fixed">FIXED</span> | 1/1 | `<h5>` changed to `<h3>` at 4 locations (lines 794, 804, 816, 826) |
 | 5 | <span class="severity-high">HIGH</span> | H1 to H4 heading skip (index.html) | <span class="severity-fixed">FIXED</span> | 1/1 | Added `<h2 class="sr-only">Our Process</h2>` between hero and process section |
-| 6 | <span class="severity-high">HIGH</span> | JSON-LD only lists 3 of 12+ services | <span class="severity-fixed">FIXED</span> | 2/2 | Expanded `itemListElement` to 12 services in `pages/services.html` and `services/index.html` |
+| 6 | <span class="severity-high">HIGH</span> | JSON-LD only lists 3 of 12+ services | <span class="severity-fixed">FIXED</span> | 2/2 | Expanded `itemListElement` to 12 services in `pages/services.html` and `pages/services.html` |
 | 7 | <span class="severity-medium">MEDIUM</span> | Portfolio project cards missing H2 section heading | <span class="severity-fixed">FIXED</span> | 1/1 | Added `<h2 class="sr-only">Our Portfolio Projects</h2>` in `pages/portfolio.html` |
 | 8 | <span class="severity-medium">MEDIUM</span> | Footer Organization missing schema.org markup | <span class="severity-fixed">FIXED</span> | 58/58 | Footer scope carries `itemscope itemtype="https://schema.org/Organization"` with `itemprop` `name`, `url`, `logo`, `sameAs`; emitted by `assets/js/layout.js` on 56 pages plus static `index.html`/`404.html` (4 pages intentionally have no footer: `error.html`, `f9xr-site-mindmap.html`, `pinterest-79c83.html`, legacy `pages/case-studies.html`) |
 | 9 | <span class="severity-medium">MEDIUM</span> | Orphan page (SponsorLanes announcement) | <span class="severity-fixed">FIXED</span> | 3/3 | Added contextual links from `index.html` (Growth ROI section) and `pages/partners.html` |
@@ -1137,7 +1137,7 @@ The following structured data types were detected across the F9XR Team codebase.
 | `Organization` | 44 pages | `index.html` (home), template includes, footer markup | Organization Sitelinks Search Box |
 | `WebSite` | 44 pages | `index.html` (home), template includes | Sitelinks Search Box |
 | `BreadcrumbList` | 44 pages | All pages in `<head>` | Breadcrumb Rich Results |
-| `Service` + `OfferCatalog` | 2 pages | `pages/services.html`, `services/index.html` | Service rich results |
+| `Service` + `OfferCatalog` | 2 pages | `pages/services.html`, `pages/services.html` | Service rich results |
 | `FAQPage` | 3 pages | `index.html`, `directories/index.html`, `tools/index.html` | FAQ Rich Results |
 | `HowTo` | 1 page | `index.html` | How-to Rich Results |
 | `Review` | 1 page (6 reviews) | `index.html` (dedicated script) | Review Snippets |
@@ -1347,7 +1347,7 @@ This section documents the corrective actions applied on 2026-08-08/09 after a f
 | # | Item | Before (Claimed) | Actual / After | Action |
 |---|---|---|---|---|
 | 1 | `sitemap.xml` URL count | 40 | 50 (dead + noindex URLs removed; `case-studies/skylimit-ar-dashboard.html` and `pages/corporate-social-responsibility.html` added; `lastmod` refreshed) | <span class="severity-fixed">FIXED</span> |
-| 2 | Heading skip h2&rarr;h5 in `pages/services.html` + `services/index.html` | Claimed fixed | Was still present (4&times; each) | <span class="severity-fixed">FIXED</span> &mdash; h5&rarr;h3 applied |
+| 2 | Heading skip h2&rarr;h5 in `pages/services.html` + `pages/services.html` | Claimed fixed | Was still present (4&times; each) | <span class="severity-fixed">FIXED</span> &mdash; h5&rarr;h3 applied |
 | 3 | `index.html` card heading skip | Not tracked | `h4` "Plus 40+ More." under `h2` "Our Featured." | <span class="severity-fixed">FIXED</span> &mdash; h4&rarr;h3 |
 | 4 | `canonical` / `og:url` on homepage | `https://f9xr.org/index.html` | Mismatch with sitemap root `/` | <span class="severity-fixed">FIXED</span> &mdash; now `https://f9xr.org/` |
 | 5 | Dead `.well-known` links (MCP, agent-skills, OpenID, OAuth) | Claimed DEPLOYED | Endpoints never existed; empty `mcp/` + `agent-skills/` dirs | <span class="severity-fixed">REMOVED</span> &mdash; 75 dead `<link>` tags stripped from 47 pages; `api-catalog` + `llms.txt` kept |

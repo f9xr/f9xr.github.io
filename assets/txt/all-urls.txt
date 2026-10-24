@@ -37,7 +37,7 @@ https://f9xr.org/services/content-creation-editorial-operations.html
 https://f9xr.org/services/data-management.html
 https://f9xr.org/services/discord-bot-development.html
 https://f9xr.org/services/google-business-optimization.html
-https://f9xr.org/services/index.html
+https://f9xr.org/pages/services.html
 https://f9xr.org/services/indian-professionals.html
 https://f9xr.org/services/social-media-posting.html
 https://f9xr.org/services/talent-brand-management.html

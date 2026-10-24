@@ -1,0 +1,30 @@
+# EditorConfig - https://editorconfig.org
+#
+# The site is served as UTF-8. Every text asset MUST be written as UTF-8
+# without a BOM, and HTML files MUST declare charset=utf-8.
+#
+# A previous encoding mishap (commits a166325 -> 6e25981 -> 67d2d36) turned
+# em dashes, rupee signs and the lightning glyph into mojibake or a literal
+# '?'. These rules exist to stop that from recurring.
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+[*.{html,js,css,json,xml,txt,md}]
+indent_size = 4
+
+[*.{yml,yaml}]
+indent_size = 2
+
+[*.py]
+indent_size = 4
+
+[Makefile]
+indent_style = tab

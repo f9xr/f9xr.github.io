@@ -132,7 +132,7 @@ Scored 1–10 against the 7 CRO dimensions. Weights reflect impact on inquiry co
 **[LOW] Success feedback relies on redirect / inline message.** Homepage form redirects to `pages/thanks.html` (`index.html:2392`); contact page uses an inline toast + success modal (`:736-750`). Two different confirmation experiences across the same site.
 - **Fix:** standardize on the inline success state (keeps the Cal/WhatsApp upsell visible).
 
-### 4.3 Services — `pages/services.html` / `services/index.html`
+### 4.3 Services — `pages/services.html` / `pages/services.html`
 
 **[HIGH] Duplicate H1.** Both pages use "In-Depth Solutions." Duplicate H1s across two distinct URLs also signal duplicate/near-duplicate pages to visitors ("did I already land here?").
 - **Fix:** distinct, outcome-oriented H1s per page.

@@ -1,0 +1,23 @@
+# Normalise line endings in the repository; check them out as LF.
+#
+# core.autocrlf=true on Windows rewrites LF -> CRLF on checkout, which makes
+# byte-level diffs noisy and has contributed to encoding mishaps. Storing LF
+# in the repository and letting each editor decide on checkout keeps the
+# working tree predictable across platforms.
+* text=auto eol=lf
+
+# Binary assets - never touched.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.eot binary
+*.mp4 binary
+*.webm binary

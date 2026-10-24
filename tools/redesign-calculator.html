@@ -295,15 +295,15 @@ body{overflow-x:hidden}
           <div class="bg-white/5 border border-white/10 rounded-2xl p-5 mb-5 flex flex-wrap items-baseline gap-2 gap-x-6 animate-fade" style="animation-delay:.05s">
             <div>
               <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Pages</div>
-              <div class="text-sm text-platinum font-medium opacity-70" id="ts-hero-pages">?</div>
+              <div class="text-sm text-platinum font-medium opacity-70" id="ts-hero-pages">—</div>
             </div>
             <div>
               <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Design Tier</div>
-              <div class="text-sm text-platinum font-medium opacity-70" id="ts-hero-design">?</div>
+              <div class="text-sm text-platinum font-medium opacity-70" id="ts-hero-design">—</div>
             </div>
             <div>
               <div class="text-xs font-bold uppercase tracking-wider text-gray-400">Timeline</div>
-              <div class="text-sm text-platinum font-medium opacity-70" id="ts-hero-timeline">?</div>
+              <div class="text-sm text-platinum font-medium opacity-70" id="ts-hero-timeline">—</div>
             </div>
           </div>
 
@@ -324,13 +324,13 @@ body{overflow-x:hidden}
             <div class="flex items-center gap-3 mb-2 text-xs font-semibold text-platinum/60">
               <span class="min-w-[5rem] text-right text-[0.7rem] font-bold text-bright-snow">From Scratch</span>
               <div class="flex-1 h-6 bg-white/10 rounded-lg overflow-hidden relative">
-                <div class="h-full rounded-lg transition-all duration-700 ease-out flex items-center justify-center text-[0.65rem] font-bold text-white min-w-0 overflow-hidden px-1.5 bg-white/15" id="ts-bar-fresh" style="width:0%">?</div>
+                <div class="h-full rounded-lg transition-all duration-700 ease-out flex items-center justify-center text-[0.65rem] font-bold text-white min-w-0 overflow-hidden px-1.5 bg-white/15" id="ts-bar-fresh" style="width:0%">—</div>
               </div>
             </div>
             <div class="flex items-center gap-3 text-xs font-semibold text-platinum/60">
               <span class="min-w-[5rem] text-right text-[0.7rem] font-bold text-bright-snow">Redesign</span>
               <div class="flex-1 h-6 bg-white/10 rounded-lg overflow-hidden relative">
-                <div class="h-full rounded-lg transition-all duration-700 ease-out flex items-center justify-center text-[0.65rem] font-bold text-white min-w-0 overflow-hidden px-1.5 bg-accent-blue" id="ts-bar-redesign" style="width:0%">?</div>
+                <div class="h-full rounded-lg transition-all duration-700 ease-out flex items-center justify-center text-[0.65rem] font-bold text-white min-w-0 overflow-hidden px-1.5 bg-accent-blue" id="ts-bar-redesign" style="width:0%">—</div>
               </div>
             </div>
           </div>
@@ -339,7 +339,7 @@ body{overflow-x:hidden}
             <i class="fa-solid fa-clock text-accent-blue text-xl w-8 text-center" aria-hidden="true"></i>
             <div class="flex-1">
               <div class="text-[0.65rem] font-bold uppercase tracking-widest text-platinum/40">Estimated Timeline</div>
-              <div class="text-base font-extrabold text-bright-snow" id="ts-tl-value">? weeks</div>
+              <div class="text-base font-extrabold text-bright-snow" id="ts-tl-value">— weeks</div>
             </div>
             <div class="flex-1 h-2 bg-white/10 rounded-full overflow-hidden max-w-[200px]">
               <div class="h-full rounded-full bg-accent-blue transition-all duration-700 ease-out" id="ts-tl-bar" style="width:0%"></div>
@@ -387,7 +387,7 @@ body{overflow-x:hidden}
         <div class="text-platinum/70 space-y-3 font-medium text-sm">
           <p>A website redesign is rarely just "changing the colors." It is an intricate process of auditing existing traffic, preserving SEO rankings, and migrating databases.</p>
           <p>In many cases, a "simple redesign" on a broken, outdated platform actually costs <strong>more</strong> than tearing it down and building from scratch.</p>
-          <p>This calculator is designed to expose the hidden costs of redesigning?like CMS migration and SEO retention?so you can approach agencies with realistic expectations and protect yourself from predatory quotes.</p>
+          <p>This calculator is designed to expose the hidden costs of redesigning—like CMS migration and SEO retention—so you can approach agencies with realistic expectations and protect yourself from predatory quotes.</p>
         </div>
       </div>
 
@@ -787,7 +787,7 @@ document.body.appendChild(document.createElement("click-spark"));
   }
 
   function getFormsLabel(val) {
-    return FORM_LABEL_MAP[val] || '?';
+    return FORM_LABEL_MAP[val] || '—';
   }
 
   function calculateTimeline(pages, blog, seo, forms, booking, ecommerce, design, cms) {
