@@ -84,7 +84,7 @@
     var text = document.createElement('p');
     text.style.cssText = 'margin:0;flex:1 1 240px;font-size:13px;color:#cbd5e1;';
     text.innerHTML = 'We use cookies for analytics (Google Analytics, Microsoft Clarity) to improve the site. ' +
-      'See our <a href="/legals/privacy.html" style="color:#60a5fa;text-decoration:underline;">Privacy Policy</a>.';
+      'See our <a href="/legals/privacy.html" style="color:#60a5fa;text-decoration:underline;padding:4px 0;">Privacy Policy</a>.';
 
     var actions = document.createElement('div');
     actions.style.cssText = 'display:flex;gap:8px;flex:0 0 auto;';
@@ -103,10 +103,10 @@
     reject.onmouseover = function () { reject.style.background = 'rgba(148,163,184,.15)'; };
     reject.onmouseout = function () { reject.style.background = 'transparent'; };
 
-    var accept = btn('Accept', '#3b82f6', '#ffffff', '#3b82f6');
+    var accept = btn('Accept', '#2563eb', '#ffffff', '#2563eb');
     accept.addEventListener('click', function () { decide('granted'); });
     accept.onmouseover = function () { accept.style.background = '#2563eb'; };
-    accept.onmouseout = function () { accept.style.background = '#3b82f6'; };
+    accept.onmouseout = function () { accept.style.background = '#2563eb'; };
 
     actions.appendChild(reject);
     actions.appendChild(accept);

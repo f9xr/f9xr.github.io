@@ -36,6 +36,7 @@ https://f9xr.org/services/ai-visibility-optimization.html
 https://f9xr.org/services/content-creation-editorial-operations.html
 https://f9xr.org/services/data-management.html
 https://f9xr.org/services/discord-bot-development.html
+https://f9xr.org/services/mini-games-development.html
 https://f9xr.org/services/google-business-optimization.html
 https://f9xr.org/pages/services.html
 https://f9xr.org/services/indian-professionals.html
@@ -54,3 +55,6 @@ https://f9xr.org/tools/marketing-budget.html
 https://f9xr.org/tools/redesign-calculator.html
 https://f9xr.org/tools/website-cost.html
 https://f9xr.org/articles/
+https://f9xr.org/services/clipping-service.html/
+https://f9xr.org/services/audit-scorecard-intelligence-report.html
+https://f9xr.org/services/local-ai-map-voice-optimization.html

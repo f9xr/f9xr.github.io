@@ -79,9 +79,15 @@
     },
     {
       "identifier": "urn:air:f9xr.org:service:discord-bot-development",
-      "displayName": "Discord Bot Development",
+      "displayName": "Discord Server & Bot Development",
       "type": "text/html",
       "url": "https://f9xr.org/services/discord-bot-development.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:mini-games-development",
+      "displayName": "Mini Games Development for Brands",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/mini-games-development.html"
     },
     {
       "identifier": "urn:air:f9xr.org:service:google-business-optimization",
@@ -124,6 +130,24 @@
       "displayName": "Website Rentals",
       "type": "text/html",
       "url": "https://f9xr.org/services/website-rentals.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:clipping-service",
+      "displayName": "Short-Form Video Clipping Service",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/clipping-service.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:audit-scorecard-intelligence-report",
+      "displayName": "Premium Technical Audit, Scorecard & Intelligence Report",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/audit-scorecard-intelligence-report.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:service:local-ai-map-voice-optimization",
+      "displayName": "Local AI Map & Voice Optimization (L-GEO)",
+      "type": "text/html",
+      "url": "https://f9xr.org/services/local-ai-map-voice-optimization.html"
     }
   ]
 }

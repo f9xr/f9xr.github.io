@@ -14,7 +14,8 @@ var SEARCH_INDEX = [
   {"title": "Websites for CA, CS & CMA Professionals | F9XR Team", "path": "services/indian-professionals.html"},
   {"title": "Social Media Posting Service | Content Creation | F9XR Team", "path": "services/social-media-posting.html"},
   {"title": "Website Rentals | Professional Websites on Rent | F9XR Team", "path": "services/website-rentals.html"},
-  {"title": "Custom Discord Bot Development | Discord Automation | F9XR Team", "path": "services/discord-bot-development.html"},
+  {"title": "Discord Server & Bot Development | Custom Bots, Servers & Automation | F9XR", "path": "services/discord-bot-development.html"},
+  {"title": "Mini Games Development for Brands | Promotional Games & Campaigns | F9XR", "path": "services/mini-games-development.html"},
   {"title": "Custom Telegram Bot Development | Telegram Automation | F9XR Team", "path": "services/telegram-bot-development.html"},
   {"title": "Service Agreement | F9XR Team - Digital Agency", "path": "legals/agreement.html"},
   {"title": "Privacy & Policy | F9XR Team - Digital Agency", "path": "legals/privacy.html"},
@@ -31,9 +32,7 @@ var SEARCH_INDEX = [
   {"title": "Website Redesign Calculator - F9XR Tools", "path": "tools/redesign-calculator.html"},
   {"title": "Marketing Budget Calculator - F9XR Tools", "path": "tools/marketing-budget.html"},
   {"title": "Digital Presence Score Calculator - F9XR Tools", "path": "tools/digital-presence.html"},
-
   {"title": "We Do For You | Done-For-You Services | F9XR Team", "path": "services/we-do-for-you.html"},
-  {"title": "Our Services | F9XR Team - Digital Agency Excellence", "path": "pages/services.html"},
   {"title": "Talent & Brand Management | Creator Scaling | F9XR x SponsorLanes", "path": "services/talent-brand-management.html"},
   {"title": "Content Creation & Editorial Operations | F9XR Team", "path": "services/content-creation-editorial-operations.html"},
   {"title": "F9XR Team Launches Open-Source SEO CodeBase Auditor Skill", "path": "announcements/f9xr-launches-seo-codebase-auditor-skill.html"},
@@ -43,12 +42,15 @@ var SEARCH_INDEX = [
   {"title": "Business Listing Sites To Skyrocket Your Local SEO & Get More Leads | F9XR", "path": "directories/business-listing-sites.html"},
   {"title": "100+ Free Backlink Sites to Boost Your SEO | F9XR", "path": "directories/free-backlink-creation-sites.html"},
   {"title": "Best Forum Posting Sites for Backlinks (2026 List by Niche) | F9XR", "path": "directories/forum-posting-sites.html"},
-  {"title": "Web 2.0 Submission Sites List with Login Credentials (2026) | F9XR", "path": "directories/web2-submission-sites.html"},
+  {"title": "Web 2.0 Submission Sites List (2026) | F9XR", "path": "directories/web2-submission-sites.html"},
   {"title": "AI Agent Skill Directories & MCP Server Listings (2026) | F9XR", "path": "directories/skill-listing-directory.html"},
   {"title": "150+ Project Submission Sites & Directories (2026) | F9XR", "path": "directories/project-submission-sites.html"},
   {"title": "Case Studies | F9XR Team - Case Study Hub", "path": "case-studies/index.html"},
   {"title": "Case Study: SEO Audit Report Skill | F9XR Team", "path": "case-studies/seo-audit-report-skill.html"},
   {"title": "Case Study: SkyLimit Group AR Dashboard | F9XR Team", "path": "case-studies/skylimit-ar-dashboard.html"},
   {"title": "Sitemap | F9XR Team - Complete Site Directory", "path": "pages/sitemap.html"},
-  {"title": "Corporate Social Responsibility | F9XR Team", "path": "pages/corporate-social-responsibility.html"}
+  {"title": "Corporate Social Responsibility | F9XR Team", "path": "pages/corporate-social-responsibility.html"},
+  {"title": "Short-Form Video Clipping & Repurposing Service | F9XR Team", "path": "services/clipping-service.html"},
+  {"title": "Premium Technical Audit, Scorecard & Intelligence Report | F9XR Team", "path": "services/audit-scorecard-intelligence-report.html"},
+  {"title": "Local AI Map & Voice Optimization (L-GEO) | F9XR Team", "path": "services/local-ai-map-voice-optimization.html"}
 ];

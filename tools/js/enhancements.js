@@ -12,6 +12,15 @@
   var qs = function(s) { return document.querySelector(s); };
   var qsa = function(s) { return document.querySelectorAll(s); };
 
+  function escHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
   /* --- Helpers --- */
   function findInputs() {
     var els = [];
@@ -237,7 +246,7 @@
       'html.light-mode .faq-item,html.light-mode .bd-subtotal td{border-color:var(--b-c)!important}' +
       'html.light-mode .ts-calc-card,html.light-mode .ts-hero-card,html.light-mode .results-card-inner{background:var(--bg-c)!important}' +
       'html.light-mode .cost-scale-labels span{color:var(--t-s)!important}' +
-      'html.light-mode .bg-accent-blue\/10{background:rgba(59,130,246,.06)!important}' +
+      'html.light-mode .bg-accent-blue\/10{background:rgba(37, 99, 235,.06)!important}' +
       'html.light-mode .field .error-msg{color:#dc2626!important}' +
       'html.light-mode .f9xr-modal-content{background:#fff!important}';
     document.head.appendChild(s);
@@ -320,15 +329,16 @@
     for (var i = 0; i < snapshots.length; i++) {
       var s = snapshots[i];
       var ctx = Object.keys(s.inputs).slice(0, 3).map(function(k) {
-        return k.replace('ts-', '') + '=' + s.inputs[k];
+        return escHtml(k.replace('ts-', '')) + '=' + escHtml(s.inputs[k]);
       }).join(', ');
+      var safeId = parseInt(s.id, 10);
       html +=
         '<div class="f9xr-compare-card">' +
-          '<div class="f9xr-compare-hd"><strong>' + s.label + '</strong><span class="f9xr-compare-time">' + s.time + '</span></div>' +
-          '<button class="f9xr-compare-rm" onclick="(function(){var e=document.getElementById(\'f9xr-enh\');if(e)e.__rm(' + s.id + ')})()" title="Remove">&times;</button>' +
-          '<div class="f9xr-compare-val">' + s.text + '</div>' +
+          '<div class="f9xr-compare-hd"><strong>' + escHtml(s.label) + '</strong><span class="f9xr-compare-time">' + escHtml(s.time) + '</span></div>' +
+          '<button class="f9xr-compare-rm" onclick="(function(){var e=document.getElementById(\'f9xr-enh\');if(e)e.__rm(' + safeId + ')})()" title="Remove">&times;</button>' +
+          '<div class="f9xr-compare-val">' + escHtml(s.text) + '</div>' +
           '<div class="f9xr-compare-ctx">' + ctx + '</div>' +
-          '<button class="f9xr-compare-load" onclick="(function(){var e=document.getElementById(\'f9xr-enh\');if(e)e.__load(' + s.id + ')})()">Load</button>' +
+          '<button class="f9xr-compare-load" onclick="(function(){var e=document.getElementById(\'f9xr-enh\');if(e)e.__load(' + safeId + ')})()">Load</button>' +
         '</div>';
     }
     html += '</div>';

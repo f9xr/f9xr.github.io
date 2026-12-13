@@ -6,7 +6,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Website Redesign Calculator &mdash; F9XR Tools</title>
 <meta name="description" content="Free Website Redesign Cost Calculator. Estimate redesign pricing for pages, SEO, forms, booking, e-commerce, and CMS migration in INR.">
-<meta name="keywords" content="website redesign cost calculator, website redesign price india, website redesign estimate">
 <link rel="canonical" href="https://f9xr.org/tools/redesign-calculator.html">
 <meta property="og:title" content="Website Redesign Calculator &mdash; F9XR Tools">
 <meta property="og:description" content="Estimate your website redesign cost instantly with Indian market pricing. Pages, blog, SEO, forms, booking, e-commerce & more.">
@@ -62,7 +61,7 @@
 }
 </script>
 <script type="application/ld+json"> {   "@context": "https://schema.org",   "@type": "BreadcrumbList","@id": "https://f9xr.org/tools/redesign-calculator.html#breadcrumb",   "itemListElement": [     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://f9xr.org/" },     { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://f9xr.org/tools/" },     { "@type": "ListItem", "position": 3, "name": "Website Redesign Calculator", "item": "https://f9xr.org/tools/redesign-calculator.html" }   ] } </script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
 body{overflow-x:hidden}
@@ -87,14 +86,14 @@ body{overflow-x:hidden}
   .field input,.field select{width:100%;padding:.7rem .7rem .7rem 2.1rem;border:1.5px solid rgba(255,255,255,.12);border-radius:12px;font-size:.9rem;font-family:inherit;font-weight:500;background:rgba(255,255,255,.05);color:#f8f9fa;transition:border-color .2s,box-shadow .2s;outline:0;-webkit-appearance:none;appearance:none}
 .field select{padding-right:2rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px}
 .field select option{background:#212529;color:#f8f9fa}
-.field input:focus,.field select:focus{border-color:#3b82f6;box-shadow:0 0 0 3px rgba(59,130,246,.15);background:rgba(255,255,255,.08)}
+.field input:focus,.field select:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37, 99, 235,.15);background:rgba(255,255,255,.08)}
 .field input.input-error{border-color:#ef4444;box-shadow:0 0 0 3px rgba(239,68,68,.15)}
 .field .error-msg{font-size:.7rem;color:#ef4444;font-weight:600;min-height:0;overflow:hidden;transition:all .2s;max-height:0}
 .field .error-msg.show{max-height:20px;margin-top:.15rem}
 .hero-value{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#f8f9fa;letter-spacing:-.02em}
 .cost-scale{position:relative;height:36px;margin:1.25rem 0;border-radius:18px;background:linear-gradient(90deg,#059669,#84cc16,#eab308,#f97316,#ef4444);overflow:hidden}
-.cost-scale-fill{position:absolute;top:0;height:100%;border-radius:18px;background:#3b82f6;opacity:.75;transition:left .6s cubic-bezier(.22,1,.36,1),width .6s cubic-bezier(.22,1,.36,1)}
-.cost-scale-dot{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:#3b82f6;border:3px solid #fff;transform:translate(-50%,-50%);z-index:3;box-shadow:0 2px 8px rgba(0,0,0,.5);transition:left .6s cubic-bezier(.22,1,.36,1)}
+.cost-scale-fill{position:absolute;top:0;height:100%;border-radius:18px;background:#2563eb;opacity:.75;transition:left .6s cubic-bezier(.22,1,.36,1),width .6s cubic-bezier(.22,1,.36,1)}
+.cost-scale-dot{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:#2563eb;border:3px solid #fff;transform:translate(-50%,-50%);z-index:3;box-shadow:0 2px 8px rgba(0,0,0,.5);transition:left .6s cubic-bezier(.22,1,.36,1)}
 .cost-scale-labels{display:flex;justify-content:space-between;font-size:.6rem;font-weight:700;color:#9ca3af;text-transform:uppercase;letter-spacing:.04em;margin-top:.35rem}
 .cost-scale-labels span{flex:1;text-align:center}
 .cost-scale-labels span:first-child{text-align:left}
@@ -104,17 +103,17 @@ body{overflow-x:hidden}
 .breakdown-table td{padding:.5rem .6rem;border-bottom:1px solid rgba(255,255,255,.04);color:#d1d5db;font-weight:500}
 .breakdown-table td:last-child{text-align:right;font-weight:700;color:#f8f9fa}
 .breakdown-table tr.bd-subtotal td{border-top:2px solid rgba(255,255,255,.1);font-weight:700;color:#f8f9fa}
-.breakdown-table tr.bd-total td{font-weight:800;color:#3b82f6;border-top:2px solid #3b82f6;font-size:.95rem}
+.breakdown-table tr.bd-total td{font-weight:800;color:#2563eb;border-top:2px solid #2563eb;font-size:.95rem}
 .breakdown-table .bd-na{color:#6b7280;font-style:italic}
 .faq-item{border-bottom:1px solid rgba(255,255,255,.06);padding:0;transition:background .3s,border-color .3s,transform .3s,box-shadow .3s;border-radius:10px}
-.faq-item:has(.faq-question.active){background:rgba(59,130,246,.04);border-radius:10px;margin:0 -.5rem;padding:0 .5rem;border-bottom-color:rgba(59,130,246,.15);transform:scale(1.008);box-shadow:0 0 30px rgba(59,130,246,.06)}
+.faq-item:has(.faq-question.active){background:rgba(37, 99, 235,.04);border-radius:10px;margin:0 -.5rem;padding:0 .5rem;border-bottom-color:rgba(37, 99, 235,.15);transform:scale(1.008);box-shadow:0 0 30px rgba(37, 99, 235,.06)}
 .faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;padding:1rem .5rem;background:0;border:0;color:#f8f9fa;font-size:.9rem;font-weight:700;cursor:pointer;text-align:left;font-family:inherit;gap:1rem;border-radius:8px;transition:background .25s,color .25s}
 .faq-question:hover{color:#60a5fa;background:rgba(255,255,255,.03)}
-.faq-question:focus-visible{outline:2px solid rgba(59,130,246,.4);outline-offset:2px}
+.faq-question:focus-visible{outline:2px solid rgba(37, 99, 235,.4);outline-offset:2px}
 .faq-question i{font-size:.6rem;transition:transform .4s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s,box-shadow .3s;color:#6b7280;flex-shrink:0;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.05)}
-.faq-question.active i{transform:rotate(180deg);color:#3b82f6;background:rgba(59,130,246,.12);box-shadow:0 0 14px rgba(59,130,246,.15)}
+.faq-question.active i{transform:rotate(180deg);color:#2563eb;background:rgba(37, 99, 235,.12);box-shadow:0 0 14px rgba(37, 99, 235,.15)}
 .faq-answer{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.22,1,.36,1);padding:0 .5rem}
-.faq-answer-inner{padding:.85rem 1rem .85rem 1.1rem;font-size:.82rem;color:#d1d5db;line-height:1.75;font-weight:500;border-left:2px solid rgba(59,130,246,.18);background:rgba(0,0,0,.12);border-radius:0 0 8px 8px;margin-top:.35rem;opacity:0;transition:opacity .3s ease}
+.faq-answer-inner{padding:.85rem 1rem .85rem 1.1rem;font-size:.82rem;color:#d1d5db;line-height:1.75;font-weight:500;border-left:2px solid rgba(37, 99, 235,.18);background:rgba(0,0,0,.12);border-radius:0 0 8px 8px;margin-top:.35rem;opacity:0;transition:opacity .3s ease}
 .faq-item:has(.faq-question.active) .faq-answer-inner{opacity:1}
 @media(max-width:500px){.breakdown-table{font-size:.75rem}}
 .glass-nav{background:rgba(33,37,41,.7);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.1)}
@@ -124,11 +123,9 @@ body{overflow-x:hidden}
 @media(min-width:500px){.input-group-3{grid-template-columns:1fr 1fr 1fr}}
 </style>
 <link rel="stylesheet" href="css/enhancements.css">
-<noscript>
-</noscript>
-    <link rel="stylesheet" href="../assets/css/tailwind.css">
+<link rel="stylesheet" href="../assets/css/tailwind.css">
 </head><body class="text-bright-snow font-sans antialiased min-h-screen flex flex-col" data-tool-key="redesign-calculator" data-tool-name="Website Redesign Cost Calculator">
-<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:outline-none focus:ring-4 focus:ring-accent-blue/50 transition-all">Skip to main content</a>
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:ring-4 focus:ring-accent-blue/50 transition-all">Skip to main content</a>
 <div class="fixed inset-0 -z-50 h-full w-full bg-black">
   <div class="absolute bottom-0 left-0 right-0 top-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_24px]"></div>
   <div class="absolute left-0 right-0 top-[-10%] h-[1000px] w-[1000px] rounded-full bg-[radial-gradient(circle_400px_at_50%_300px,#fbfbfb36,#000)]"></div>
@@ -146,20 +143,20 @@ body{overflow-x:hidden}
 <a href="../pages/projects.html" style="color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.875rem">Projects</a>
 <a href="../case-studies/index.html" style="color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.875rem">Case Studies</a>
 <a href="../tools/index.html" style="color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.875rem">Tools</a>
-<a href="../pages/contact.html#book" style="color:#3b82f6;font-weight:700;text-decoration:none;font-size:0.875rem">Book Your Free Call</a>
+<a href="../pages/contact.html#book" style="color:#2563eb;font-weight:700;text-decoration:none;font-size:0.875rem">Book Your Free Call</a>
 </div>
 </nav>
 </noscript>
 
 <main id="main-content" class="flex-grow max-w-[1200px] mx-auto px-6 py-8 md:px-8 md:py-12 relative pt-20 lg:pt-28">
 
-  <a href="../tools/index.html" class="inline-flex items-center gap-2 text-platinum/60 hover:text-accent-blue transition-colors text-sm font-bold mb-8"><i class="fa-solid fa-arrow-left"></i> All Tools</a>
+  <a href="../tools/index.html" class="inline-flex items-center gap-2 text-platinum/60 hover:text-accent-blue-light transition-colors text-sm font-bold mb-8"><i class="fa-solid fa-arrow-left"></i> All Tools</a>
 
   <div class="text-center mb-10">
-    <div class="w-16 h-16 rounded-full bg-accent-blue/20 text-accent-blue flex items-center justify-center mx-auto mb-4 text-2xl border border-white/10 backdrop-blur-md" aria-hidden="true">
+    <div class="w-16 h-16 rounded-full bg-accent-blue/20 text-accent-blue-light flex items-center justify-center mx-auto mb-4 text-2xl border border-white/10 backdrop-blur-md" aria-hidden="true">
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
     </div>
-    <h1 class="text-[clamp(1.75rem,5vw,2.75rem)] font-extrabold tracking-tighter leading-tight text-bright-snow">Indian Website&nbsp;Redesign <span class="text-accent-blue border-b-[3px] border-accent-blue pb-0.5">Calculator</span></h1>
+    <h1 class="text-[clamp(1.75rem,5vw,2.75rem)] font-extrabold tracking-tighter leading-tight text-bright-snow">Indian Website&nbsp;Redesign <span class="text-accent-blue-light border-b-[3px] border-accent-blue pb-0.5">Calculator</span></h1>
     <p class="text-platinum/70 text-base mt-2 font-medium max-w-lg mx-auto">Estimate your website redesign cost instantly based on Indian market pricing. Adjust scope, features, and design complexity to see a realistic budget breakdown.</p>
   </div>
 
@@ -174,7 +171,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-pages" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">Current Pages</label>
           <div class="relative">
-            <i class="fa-solid fa-file-lines absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-file-lines absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <input type="number" id="ts-pages" min="1" max="500" step="1" value="20" placeholder="e.g. 20" autocomplete="off">
           </div>
           <div class="error-msg" id="ts-pages-error"></div>
@@ -185,7 +182,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-blog" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">Blog Integration</label>
           <div class="relative">
-            <i class="fa-solid fa-blog absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-blog absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <select id="ts-blog">
               <option value="no">No</option>
               <option value="yes">Yes</option>
@@ -195,7 +192,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-seo" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">SEO Optimization</label>
           <div class="relative">
-            <i class="fa-solid fa-magnifying-glass-chart absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-magnifying-glass-chart absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <select id="ts-seo">
               <option value="no">No</option>
               <option value="yes">Yes</option>
@@ -208,7 +205,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-forms" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">Contact Forms</label>
           <div class="relative">
-            <i class="fa-solid fa-rectangle-ad absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-rectangle-ad absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <select id="ts-forms">
               <option value="0">0</option>
               <option value="few" selected>1&ndash;3</option>
@@ -220,7 +217,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-booking" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">Booking / Reservation</label>
           <div class="relative">
-            <i class="fa-solid fa-calendar-check absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-calendar-check absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <select id="ts-booking">
               <option value="no" selected>No</option>
               <option value="yes">Yes</option>
@@ -233,7 +230,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-ecommerce" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">E-commerce</label>
           <div class="relative">
-            <i class="fa-solid fa-cart-shopping absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-cart-shopping absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <select id="ts-ecommerce">
               <option value="no" selected>No</option>
               <option value="yes">Yes</option>
@@ -243,7 +240,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-design" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">Design Refresh</label>
           <div class="relative">
-            <i class="fa-solid fa-palette absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-palette absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <select id="ts-design">
               <option value="minimal">Minimal</option>
               <option value="moderate" selected>Moderate</option>
@@ -257,7 +254,7 @@ body{overflow-x:hidden}
         <div class="field flex flex-col gap-1.5">
           <label for="ts-cms" class="text-[0.7rem] font-bold uppercase tracking-wider text-gray-400">CMS Migration</label>
           <div class="relative">
-            <i class="fa-solid fa-database absolute left-3 top-1/2 -translate-y-1/2 text-white/30 text-sm pointer-events-none" aria-hidden="true"></i>
+            <i class="fa-solid fa-database absolute left-3 top-1/2 -translate-y-1/2 text-white/50 text-sm pointer-events-none" aria-hidden="true"></i>
             <select id="ts-cms">
               <option value="no" selected>No</option>
               <option value="yes">Yes</option>
@@ -267,7 +264,7 @@ body{overflow-x:hidden}
       </div>
 
       <div class="flex flex-wrap gap-3 mt-5">
-        <button class="bg-accent-blue text-white px-5 py-2.5 rounded-full text-xs font-bold cursor-pointer inline-flex items-center gap-2 hover:bg-blue-700 hover:-translate-y-0.5 hover:shadow-[0_4px_16px_rgba(59,130,246,0.25)] transition-all font-sans border-0" id="ts-calc-btn" type="button"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculate</button>
+        <button class="bg-accent-blue text-white px-5 py-2.5 rounded-full text-xs font-bold cursor-pointer inline-flex items-center gap-2 hover:bg-blue-700 hover:-translate-y-0.5 hover:shadow-[0_4px_16px_rgba(37, 99, 235,0.25)] transition-all font-sans border-0" id="ts-calc-btn" type="button"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Calculate</button>
         <button class="bg-transparent border border-white/10 text-platinum/70 px-5 py-2.5 rounded-full text-xs font-bold cursor-pointer inline-flex items-center gap-2 hover:border-red-500 hover:text-red-500 hover:bg-red-500/10 transition-all font-sans" id="ts-reset-btn" type="button"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset</button>
       </div>
     </div>
@@ -336,9 +333,9 @@ body{overflow-x:hidden}
           </div>
 
           <div class="flex items-center gap-3 my-4 p-3 bg-white/5 border border-white/10 rounded-xl animate-fade" style="animation-delay:.16s">
-            <i class="fa-solid fa-clock text-accent-blue text-xl w-8 text-center" aria-hidden="true"></i>
+            <i class="fa-solid fa-clock text-accent-blue-light text-xl w-8 text-center" aria-hidden="true"></i>
             <div class="flex-1">
-              <div class="text-[0.65rem] font-bold uppercase tracking-widest text-platinum/40">Estimated Timeline</div>
+              <div class="text-[0.65rem] font-bold uppercase tracking-widest text-platinum/60">Estimated Timeline</div>
               <div class="text-base font-extrabold text-bright-snow" id="ts-tl-value">— weeks</div>
             </div>
             <div class="flex-1 h-2 bg-white/10 rounded-full overflow-hidden max-w-[200px]">
@@ -358,7 +355,7 @@ body{overflow-x:hidden}
 
           <div class="bg-gradient-to-br from-accent-blue to-blue-700 rounded-2xl p-5 text-center mt-4 hover:-translate-y-0.5 transition-transform animate-fade" style="animation-delay:.22s">
             <p class="text-white/85 text-xs font-medium mb-2.5"><i class="fa-solid fa-rocket mr-1" aria-hidden="true"></i> Ready for a redesign? Let's discuss your project.</p>
-            <a href="https://f9xr.org/pages/contact.html" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-accent-blue px-5 py-2.5 rounded-full text-xs font-bold no-underline hover:scale-105 transition-transform">Contact F9XR Team <i class="fa-solid fa-arrow-right text-[0.7rem] ml-1" aria-hidden="true"></i></a>
+            <a href="https://f9xr.org/pages/contact.html" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-accent-blue-light px-5 py-2.5 rounded-full text-xs font-bold no-underline hover:scale-105 transition-transform">Contact F9XR Team <i class="fa-solid fa-arrow-right text-[0.7rem] ml-1" aria-hidden="true"></i></a>
           </div>
         </div>
     </div>
@@ -369,7 +366,7 @@ body{overflow-x:hidden}
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
       <!-- How to Use -->
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 group shadow-xl">
-        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-play text-accent-blue"></i> How to Use This Tool</div>
+        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-play text-accent-blue-light"></i> How to Use This Tool</div>
         <div class="text-platinum/70 space-y-3 font-medium text-sm">
           <p>Don't blindly guess your redesign budget. Use this calculator to get a data-driven estimate:</p>
           <ol class="list-decimal pl-5 space-y-2">
@@ -383,7 +380,7 @@ body{overflow-x:hidden}
 
       <!-- The Reality of Redesigns (replaces Guide) -->
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 group shadow-xl">
-        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-compass text-accent-blue"></i> The Reality of Redesigns</div>
+        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-compass text-accent-blue-light"></i> The Reality of Redesigns</div>
         <div class="text-platinum/70 space-y-3 font-medium text-sm">
           <p>A website redesign is rarely just "changing the colors." It is an intricate process of auditing existing traffic, preserving SEO rankings, and migrating databases.</p>
           <p>In many cases, a "simple redesign" on a broken, outdated platform actually costs <strong>more</strong> than tearing it down and building from scratch.</p>
@@ -393,7 +390,7 @@ body{overflow-x:hidden}
 
       <!-- Facts -->
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 group shadow-xl">
-        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-lightbulb text-accent-blue"></i> Redesign Cost Facts</div>
+        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-lightbulb text-accent-blue-light"></i> Redesign Cost Facts</div>
         <ul class="text-platinum/70 space-y-3 font-medium text-sm list-disc pl-5">
           <li>A <strong>moderate redesign</strong> for a 20-page corporate site in India typically costs between &#8377;35,000 and &#8377;70,000.</li>
           <li>Opting for a <strong>Complete Overhaul</strong> (new branding, custom animations) will typically increase your base cost by at least 60%.</li>
@@ -403,7 +400,7 @@ body{overflow-x:hidden}
 
       <!-- Tips -->
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 group shadow-xl">
-        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-star text-accent-blue"></i> Pro Redesign Tips</div>
+        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-star text-accent-blue-light"></i> Pro Redesign Tips</div>
         <ul class="text-platinum/70 space-y-3 font-medium text-sm list-disc pl-5">
           <li><strong>Protect Your SEO:</strong> The biggest risk of a redesign is losing your Google rankings. Ensure your developer implements 301 redirects for every old page.</li>
           <li><strong>Trim the Fat:</strong> If you have 50 pages but only 15 get traffic, don't pay to redesign the dead pages. Prune your site first.</li>
@@ -413,21 +410,21 @@ body{overflow-x:hidden}
 
       <!-- Use Cases & About -->
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 group shadow-xl">
-        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-briefcase text-accent-blue"></i> Who Is This For?</div>
+        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-briefcase text-accent-blue-light"></i> Who Is This For?</div>
         <ul class="text-platinum/70 space-y-3 font-medium text-sm list-disc pl-5 mb-6">
           <li><strong>Established Businesses:</strong> Modernize a legacy 3+ year old site to improve conversion rates.</li>
           <li><strong>Growing Startups:</strong> Budget for scaling a basic MVP site into a massive platform with a CMS.</li>
           <li><strong>Digital Agencies:</strong> Provide clients with an instant, transparent ballpark figure during initial sales calls.</li>
         </ul>
         <div class="pt-6 border-t border-white/10">
-          <div class="text-sm font-black text-white mb-2 flex items-center gap-2 uppercase tracking-wider"><i class="fa-solid fa-info-circle text-accent-blue"></i> About the Algorithm</div>
+          <div class="text-sm font-black text-white mb-2 flex items-center gap-2 uppercase tracking-wider"><i class="fa-solid fa-info-circle text-accent-blue-light"></i> About the Algorithm</div>
           <p class="text-platinum/70 font-medium text-xs">This calculator uses Indian market data to compute a base rate per page, then applies percentage multipliers for the design tier and flat-rate additions for complex features (CMS, E-commerce). It also calculates the "from scratch" comparison to help you determine if a redesign is actually worth it.</p>
         </div>
       </div>
 
       <!-- Examples -->
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 group shadow-xl">
-        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-list text-accent-blue"></i> Redesign Scenarios</div>
+        <div class="text-lg font-black text-white mb-4 flex items-center gap-3 uppercase tracking-wider"><i class="fa-solid fa-list text-accent-blue-light"></i> Redesign Scenarios</div>
         <div class="space-y-4">
           <div class="bg-white/5 border border-white/10 p-4 rounded-2xl">
             <div class="text-white font-bold text-sm mb-1">Local Business Facelift (&#8377;22,500)</div>
@@ -448,7 +445,7 @@ body{overflow-x:hidden}
 
   <div class="mt-6 flex justify-center">
     <div class="bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-3xl p-4 md:p-6 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl overflow-hidden max-w-[700px] w-full">
-      <h3 class="text-sm font-black text-white mb-3 flex items-center gap-2 uppercase tracking-wider"><i class="fa-brands fa-linkedin text-accent-blue text-lg"></i> Related Post</h3>
+      <h3 class="text-sm font-black text-white mb-3 flex items-center gap-2 uppercase tracking-wider"><i class="fa-brands fa-linkedin text-accent-blue-light text-lg"></i> Related Post</h3>
       <div class="relative" style="max-width:100%;margin:0 auto;">
         <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7475131712511836161" height="1154" width="652" frameborder="0" allowfullscreen="" title="Embedded post" style="max-width:100%;display:block;"></iframe>
       </div>
@@ -460,7 +457,7 @@ body{overflow-x:hidden}
     <!-- Features at a Glance -->
     <div class="mt-6">
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 shadow-xl">
-        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-list-check text-accent-blue"></i> Features at a Glance</h3>
+        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-list-check text-accent-blue-light"></i> Features at a Glance</h3>
         <p class="text-platinum/60 text-sm mb-6 font-medium">All the parameters this redesign calculator evaluates to estimate your project cost.</p>
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-left border-collapse">
@@ -487,7 +484,7 @@ body{overflow-x:hidden}
     <!-- Pricing Breakdown -->
     <div class="mt-6">
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 shadow-xl">
-        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-indian-rupee-sign text-accent-blue"></i> Redesign Cost Breakdown</h3>
+        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-indian-rupee-sign text-accent-blue-light"></i> Redesign Cost Breakdown</h3>
         <p class="text-platinum/60 text-sm mb-6 font-medium">Estimated cost ranges for website redesign components in the Indian market.</p>
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-left border-collapse">
@@ -514,7 +511,7 @@ body{overflow-x:hidden}
     <!-- Plan Comparison -->
     <div class="mt-6">
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 shadow-xl">
-        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-table-cells text-accent-blue"></i> Redesign Tier Comparison</h3>
+        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-table-cells text-accent-blue-light"></i> Redesign Tier Comparison</h3>
         <p class="text-platinum/60 text-sm mb-6 font-medium">Side-by-side comparison of Refresh, Redesign, and Overhaul tiers.</p>
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-left border-collapse">
@@ -544,7 +541,7 @@ body{overflow-x:hidden}
     <!-- Schema Markup Summary -->
     <div class="mt-6">
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 shadow-xl">
-        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-code text-accent-blue"></i> Schema Markup Summary</h3>
+        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-code text-accent-blue-light"></i> Schema Markup Summary</h3>
         <p class="text-platinum/60 text-sm mb-6 font-medium">Structured data types embedded on this page for enhanced search engine understanding.</p>
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-left border-collapse">
@@ -570,7 +567,7 @@ body{overflow-x:hidden}
     <!-- Meta Tag Audit -->
     <div class="mt-6">
       <div class="bg-gunmetal/30 backdrop-blur-xl border border-white/10 rounded-3xl p-6 lg:p-8 hover:border-accent-blue/30 transition-all duration-300 shadow-xl">
-        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-tags text-accent-blue"></i> Meta Tag Audit</h3>
+        <h3 class="text-lg font-black text-white mb-2 uppercase tracking-wider flex items-center gap-3"><i class="fa-solid fa-tags text-accent-blue-light"></i> Meta Tag Audit</h3>
         <p class="text-platinum/60 text-sm mb-6 font-medium">On-page meta tags and their contribution to search engine visibility.</p>
         <div class="overflow-x-auto">
           <table class="w-full text-sm text-left border-collapse">
@@ -596,7 +593,7 @@ body{overflow-x:hidden}
     </div>
 
     <div class="mt-6" id="ts-faq-section">
-      <h2 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white mb-2 text-center">Frequently Asked <span class="text-accent-blue">Questions</span></h2>
+      <h2 class="text-2xl md:text-3xl font-black tracking-tighter uppercase text-white mb-2 text-center">Frequently Asked <span class="text-accent-blue-light">Questions</span></h2>
       <p class="text-platinum/60 text-sm text-center mb-8 font-medium max-w-xl mx-auto">Quick answers about website redesign costs, timelines, and strategy.</p>
       <div class="max-w-[1100px] mx-auto">
         <div class="bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-3xl transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl px-6 py-4">
@@ -613,43 +610,43 @@ body{overflow-x:hidden}
 
     <div class="mt-12 mb-8">
       <div class="text-center mb-8">
-        <h2 class="text-xl font-black text-white uppercase tracking-wider mb-2 flex items-center justify-center gap-3"><i class="fa-solid fa-link text-accent-blue"></i> Related Tools</h2>
+        <h2 class="text-xl font-black text-white uppercase tracking-wider mb-2 flex items-center justify-center gap-3"><i class="fa-solid fa-link text-accent-blue-light"></i> Related Tools</h2>
         <p class="text-sm text-platinum/60">Discover more free tools to grow your business</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <a href="website-cost.html" class="group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline">
           <div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-indian-rupee-sign"></i></div>
-          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">Website Cost Calculator</h3>
+          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue-light transition-colors">Website Cost Calculator</h3>
           <p class="text-xs text-platinum/60 leading-relaxed">Estimate website development costs based on pages, features, and complexity.</p>
         </a>
         <a href="freelancer-quote.html" class="group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline">
           <div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-file-invoice"></i></div>
-          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">Freelancer Quote Generator</h3>
+          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue-light transition-colors">Freelancer Quote Generator</h3>
           <p class="text-xs text-platinum/60 leading-relaxed">Get accurate freelance pricing for web development projects.</p>
         </a>
         <a href="marketing-budget.html" class="group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline">
           <div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-bullhorn"></i></div>
-          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">Marketing Budget Calculator</h3>
+          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue-light transition-colors">Marketing Budget Calculator</h3>
           <p class="text-xs text-platinum/60 leading-relaxed">Plan your monthly marketing spend for maximum ROI.</p>
         </a>
         <a href="digital-presence.html" class="group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline">
           <div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-globe"></i></div>
-          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">Digital Presence Score</h3>
+          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue-light transition-colors">Digital Presence Score</h3>
           <p class="text-xs text-platinum/60 leading-relaxed">Measure your brand's overall digital presence across all channels.</p>
         </a>
         <a href="local-seo-score.html" class="group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline">
           <div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
-          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">Local SEO Score</h3>
+          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue-light transition-colors">Local SEO Score</h3>
           <p class="text-xs text-platinum/60 leading-relaxed">Check your local SEO score and discover ranking opportunities.</p>
         </a>
         <a href="gbp-checker.html" class="group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline">
           <div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-list-check"></i></div>
-          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">GBP Completeness Checker</h3>
+          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue-light transition-colors">GBP Completeness Checker</h3>
           <p class="text-xs text-platinum/60 leading-relaxed">Audit your Google Business Profile completeness for better local visibility.</p>
         </a>
         <a href="hashtag-generator.html" class="group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline">
           <div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-hashtag"></i></div>
-          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">Hashtag Generator</h3>
+          <h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue-light transition-colors">Hashtag Generator</h3>
           <p class="text-xs text-platinum/60 leading-relaxed">Discover trending hashtags for social media engagement.</p>
         </a>
       </div>
@@ -657,16 +654,14 @@ body{overflow-x:hidden}
 
     <div class="mt-12 mb-8" id="ts-seo-tools-section">
       <div class="text-center mb-8">
-        <h2 class="text-xl font-black text-white uppercase tracking-wider mb-2 flex items-center justify-center gap-3"><i class="fa-solid fa-toolbox text-accent-blue"></i> More SEO Tools</h2>
+        <h2 class="text-xl font-black text-white uppercase tracking-wider mb-2 flex items-center justify-center gap-3"><i class="fa-solid fa-toolbox text-accent-blue-light"></i> More SEO Tools</h2>
         <p class="text-sm text-platinum/60">Free SEO tools from our network to help you rank higher</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6" id="seo-tools-grid">
         <div class="text-center py-10 px-4 text-gray-500" id="seo-tools-loading"><i class="fa-solid fa-spinner fa-spin" style="font-size:2.5rem;color:rgba(255,255,255,.1)"></i><p class="mt-3">Loading tools...</p></div>
       </div>
       <div class="text-center mt-2">
-        <a href="https://tontuftools.blogspot.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/40 hover:text-accent-blue transition-colors">
-          <i class="fa-solid fa-bolt text-accent-blue"></i> Powered by F9XR Team
-        </a>
+        <a href="index.html" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/40 hover:text-accent-blue-light transition-colors"><i class="fa-solid fa-toolbox text-accent-blue-light"></i> View All F9XR Free Tools &rarr;</a>
       </div>
     </div>
 
@@ -1004,12 +999,43 @@ document.body.appendChild(document.createElement("click-spark"));
 </script>
 <script>
 function toggleFAQ(btn){const answer=btn.nextElementSibling;const isOpen=answer.style.maxHeight&&answer.style.maxHeight!=='0px';document.querySelectorAll('.faq-answer').forEach(a=>{a.style.maxHeight='0';a.previousElementSibling.classList.remove('active')});if(!isOpen){answer.style.maxHeight=answer.scrollHeight+'px';btn.classList.add('active')}}
-function showrecentposts(data){const grid=document.getElementById('seo-tools-grid');const loading=document.getElementById('seo-tools-loading');if(!data||!data.feed||!data.feed.entry){if(loading)loading.innerHTML='<i class="fa-solid fa-exclamation-triangle" style="font-size:2.5rem;color:rgba(255,255,255,.1)"></i><p class="mt-3">Could not load tools. Please try again later.</p>';return}grid.innerHTML='';data.feed.entry.forEach(function(entry){var title=entry.title.$t;var link='';if(entry.link){for(var i=0;i<entry.link.length;i++){if(entry.link[i].rel==='alternate'){link=entry.link[i].href;break}}}var card=document.createElement('a');card.href=link;card.target='_blank';card.rel='noopener';card.className='group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-2xl p-5 transition-all duration-300 hover:border-accent-blue/30 hover:shadow-2xl no-underline';card.innerHTML='<div class="w-10 h-10 rounded-xl bg-accent-blue text-white flex items-center justify-center text-lg mb-3 transition-transform duration-300 group-hover:scale-110"><i class="fa-solid fa-toolbox"></i></div><h3 class="text-sm font-bold text-bright-snow mb-1.5 group-hover:text-accent-blue transition-colors">'+title+'</h3><p class="text-xs text-platinum/60 leading-relaxed">Free tool from our network</p>';grid.appendChild(card)})}
-(function(){var s=document.createElement('script');s.src='https://tontuftools.blogspot.com/feeds/posts/default/-/SEO?orderby=published&alt=json-in-script&callback=showrecentposts&max-results=10';document.head.appendChild(s)})();
+function renderNetworkTools() {
+  const grid = document.getElementById('seo-tools-grid');
+  if (!grid) return;
+  const current = window.location.pathname.split('/').pop() || '';
+  const tools = [
+    { title: "Website Cost Calculator", desc: "Estimate web design and development pricing in Indian market.", path: "website-cost.html", icon: "fa-calculator" },
+    { title: "Local SEO Score Calculator", desc: "Audit local search rankings, reviews, and Google Maps visibility.", path: "local-seo-score.html", icon: "fa-chart-line" },
+    { title: "GBP Completeness Checker", desc: "Verify Google Business Profile completeness and ranking readiness.", path: "gbp-checker.html", icon: "fa-store" },
+    { title: "Website Redesign Calculator", desc: "Calculate expected ROI and conversion lift from a website redesign.", path: "redesign-calculator.html", icon: "fa-arrow-trend-up" },
+    { title: "Marketing Budget Calculator", desc: "Calculate optimal marketing spend allocation across growth channels.", path: "marketing-budget.html", icon: "fa-wallet" },
+    { title: "Digital Presence Score", desc: "Assess your brand visibility across organic search, social, and web.", path: "digital-presence.html", icon: "fa-globe" },
+    { title: "Freelancer Quote Generator", desc: "Generate professional hourly or fixed project client quotes.", path: "freelancer-quote.html", icon: "fa-file-invoice-dollar" },
+    { title: "Social Hashtag Generator", desc: "Discover high-engagement niche hashtags for social platforms.", path: "hashtag-generator.html", icon: "fa-hashtag" }
+  ].filter(t => t.path !== current);
+
+  grid.innerHTML = '';
+  tools.slice(0, 4).forEach(t => {
+    const card = document.createElement('a');
+    card.href = t.path;
+    card.className = 'group block bg-gunmetal/40 backdrop-blur-xl border border-white/10 rounded-3xl p-6 transition-all duration-300 hover:border-accent-blue/50 hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(37, 99, 235,0.2)]';
+    card.innerHTML = '<div style="width:40px;height:40px;border-radius:12px;font-size:1rem;margin-bottom:.75rem;background:#2563eb;color:#fff;display:flex;align-items:center;justify-content:center" class="group-hover:scale-110 transition-transform"><i class="fa-solid ' + t.icon + '"></i></div>' +
+      '<h3 style="font-size:1rem;margin-bottom:.35rem;color:#f8f9fa;font-weight:700" class="group-hover:text-accent-blue-light transition-colors">' + t.title + '</h3>' +
+      '<p class="text-xs text-platinum/60 mb-3">' + t.desc + '</p>' +
+      '<div style="font-size:.8rem;color:#2563eb;font-weight:700" class="flex items-center gap-2">Try Free Tool <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i></div>';
+    grid.appendChild(card);
+  });
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderNetworkTools);
+} else {
+  renderNetworkTools();
+}
 </script>
 <script src="js/enhancements.js"></script>
 
 <script>var LAYOUT_ROOT = "../";</script>
 <script src="../assets/js/layout.js"></script>
+    <script src="/assets/js/a11y.js" defer></script>
 </body>
 </html>

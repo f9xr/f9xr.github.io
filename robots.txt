@@ -6,18 +6,24 @@ Allow: /
 Allow: /legals/
 Disallow: /404.html
 Disallow: /error.html
-Disallow: /pages/case-studies.html
 Disallow: /pages/coming-soon.html
+Disallow: /docs/
+Disallow: /audit/
 Disallow: /*?fbclid
 Disallow: /*?gclid
 Disallow: /*?utm_
 
-Content-Signal: ai-train=yes
+# AI policy: AI retrieval/reference is allowed; model training is not.
+# Keep these values consistent with the Cloudflare-managed robots section
+# served on the live domain (search=yes, ai-train=no, use=reference).
 Content-Signal: search=yes
 Content-Signal: ai-input=yes
+Content-Signal: ai-train=no
+Content-Signal: use=reference
 
 Agentmap: https://f9xr.org/.well-known/ai-catalog.json
 
 Sitemap: https://f9xr.org/sitemap.xml
+Sitemap: https://f9xr.org/articles/sitemap.xml
 Sitemap: https://f9xr.org/sitemap-image.xml
 Sitemap: https://f9xr.org/sitemap-video.xml

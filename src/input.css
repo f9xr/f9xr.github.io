@@ -70,3 +70,62 @@ h3 {
 .text-\[0\.72rem\] {
   font-size: 0.75rem;
 }
+
+/* --- Accessibility + motion system (design audit pass) --- */
+
+/* Visible keyboard focus everywhere. Component classes that used to remove
+   the outline () are stripped in the markup. */
+:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+/* Respect the OS reduced-motion setting for every keyframe/transition on the
+   site. Motion is reduced to instant state changes, not removed entirely. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .animate-marquee {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Pause control for the auto-scrolling marquee (WCAG 2.2.2). */
+.marquee-paused .animate-marquee {
+  animation-play-state: paused !important;
+}
+
+/* Decorative stroke headings must stay visible in forced-colors mode. */
+@media (forced-colors: active) {
+  .text-stroke,
+  .text-stroke-sm {
+    color: CanvasText !important;
+    -webkit-text-stroke: 0 !important;
+  }
+}
+
+/* Typographic wrapping. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+/* Inline links in prose get a comfortable touch height without shifting the
+   line box (padding on inline elements does not change line height). */
+p a,
+li a {
+  padding-block: 3px;
+}

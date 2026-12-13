@@ -1,22 +1,21 @@
 # F9XR Team (f9xr.org)
 
-> F9XR Team is a global digital agency — "Architects of Digital Precision" — building high-performance websites and AI-powered SEO, Google Business Profile, and brand-growth systems for small businesses, local services, and Indian professionals. Founded 2024. Operations hub in Edmonton, Alberta, Canada; technology development center in India; clients served worldwide.
+> F9XR Team is a global digital agency — "Architects of Digital Precision" — building high-performance websites and AI-powered SEO, Google Business Profile, and brand-growth systems for small businesses, local services, and Indian professionals. Founded 2024. Headquartered in Secunderabad, Telangana, India; clients served worldwide.
 
 - **Canonical URL**: https://f9xr.org/
 - **Also known as**: F9XR, F9XRTeam
-- **Last updated**: 2026-10-14
+- **Last updated**: 2026-12-07
 
 ## Core Identity
 - **Entity**: F9XR Team
 - **Entity type**: Digital Agency / Technology Studio (Organization)
 - **Founded**: 2024
-- **Global HQ**: Edmonton, Alberta, Canada (Operations & Strategy Hub)
-- **Tech Development Center**: India (Backend & R&D)
+- **Global HQ**: Secunderabad, Telangana, India
 - **Clients served**: Worldwide, across 3+ continents
 - **Philosophy**: "Architects of Digital Precision" — bridging complex technology with human-centric design
 - **Mission**: To ensure businesses not only exist online but dominate their niche
-- **Key differentiators**: E-E-A-T focused, performance-first (sub-second loads / Core Web Vitals), AI-integrated workflows, flat-rate project billing, 100% client ownership, 2 months free ranking support
-- **Track record**: 50+ projects delivered, 98% client retention; standard delivery 10–14 days, complex/AI projects 3–4 weeks
+- **Key differentiators**: E-E-A-T focused, performance-first (sub-second loads / Core Web Vitals), AI-integrated workflows, flat-rate project billing, 100% client ownership, free ranking support (1-2 months, plan-dependent)
+- **Track record**: 40+ projects delivered, 98% client retention; standard delivery 10–14 days, complex/AI projects 3–4 weeks
 
 ## Team
 - **Lead Digital Architect**: Senior strategist — Full Stack, AI Integration, Cloud Infrastructure, Technical SEO (AWS / Google Cloud / Meta certified) — [expert-bio.html](https://f9xr.org/pages/expert-bio.html)
@@ -28,7 +27,7 @@
 - [Why Us](https://f9xr.org/pages/why-us.html): How F9XR compares to other agencies
 - [Services](https://f9xr.org/pages/services.html): Full service catalogue
 - [Portfolio](https://f9xr.org/pages/portfolio.html): Selected client work
-- [Projects](https://f9xr.org/pages/projects.html): Full project archive (50+ delivered)
+- [Projects](https://f9xr.org/pages/projects.html): Full project archive (40+ delivered)
 - [Case Studies](https://f9xr.org/case-studies/index.html): Client success stories
 - [Partners](https://f9xr.org/pages/partners.html): Collaborators, including SponsorLanes
 - [Expert Bio](https://f9xr.org/pages/expert-bio.html): Lead Digital Architect credentials
@@ -40,18 +39,23 @@
 ## Services
 - [Web Design & Development](https://f9xr.org/pages/services.html): Responsive static & dynamic sites, business landing pages, redesigns, fully managed deployment
 - [AI Visibility Optimization](https://f9xr.org/services/ai-visibility-optimization.html): Get discovered and cited in ChatGPT, Perplexity, Gemini & AI Overviews (llms.txt, JSON-LD, conversational content)
-- [SEO & Growth](https://f9xr.org/pages/services.html): Technical and on-page SEO, Search Console indexing, keyword research, structured content (2 months ranking support included)
+- [SEO & Growth](https://f9xr.org/pages/services.html): Technical and on-page SEO, Search Console indexing, keyword research, structured content (ranking support included; period depends on plan)
 - [Google Business Profile Optimization](https://f9xr.org/services/google-business-optimization.html): Local pack & Google Maps ranking, reviews, categories, photos
 - [Social Media Posting](https://f9xr.org/services/social-media-posting.html): Content creation and scheduling
 - [Content Creation & Editorial Operations](https://f9xr.org/services/content-creation-editorial-operations.html): Editorial workflow and content production
 - [Website Rentals](https://f9xr.org/services/website-rentals.html): Professional websites on monthly rental instead of purchase
-- [Discord Bot Development](https://f9xr.org/services/discord-bot-development.html): Custom bots & automation
+- [Discord Server & Bot Development](https://f9xr.org/services/discord-bot-development.html): Custom Discord server setup, custom bots & automation
+- [Mini Games Development](https://f9xr.org/services/mini-games-development.html): Promotional mini-games and gamification for brand and product launches
 - [Telegram Bot Development](https://f9xr.org/services/telegram-bot-development.html): Custom bots & automation
 - [Talent & Brand Management](https://f9xr.org/services/talent-brand-management.html): F9XR x SponsorLanes
 - [Websites for CA, CS & CMA Professionals](https://f9xr.org/services/indian-professionals.html): ICAI/ICSI-compliant websites with domain, CMS, tax calculators, statutory date checker
 - [Data Entry & Management](https://f9xr.org/services/data-management.html): Data entry, cleaning, formatting and organisation
 - [Bulk Directory Submissions (Done For You)](https://f9xr.org/services/we-do-for-you.html): Managed submission across 100+ directories
-- Also offered: business email setup, maintenance & support, branding & logo, monetization / ad-network assistance, premium graphics
+- Also offered: business email setup, maintenance & support, branding & logo, monetization / ad-network assistance, premium graphics- [Clipping Service](https://f9xr.org/services/clipping-service.html): High-retention short-form video repurposing for TikTok, Reels, and YouTube Shorts.
+- [Premium Audit, Scorecard & Intelligence Report](https://f9xr.org/services/audit-scorecard-intelligence-report.html): Comprehensive technical due diligence covering code hygiene, security, Core Web Vitals, and conversion friction.
+- [Local AI Map & Voice Optimization (L-GEO)](https://f9xr.org/services/local-ai-map-voice-optimization.html): Entity optimization for Google Maps AI Overviews, Apple Maps, Siri, and conversational voice search.
+
+
 
 ## Free Tools (no sign-up required)
 - [Tools Hub](https://f9xr.org/tools/index.html): All free SEO & business tools
@@ -84,16 +88,16 @@
 
 ## Pricing & Engagement
 - **Flat per-project billing** — no hourly surprises, global delivery
-- **Included**: 2 months free ranking support, full client ownership of the site/IP
+- **Included**: free ranking support (1-2 months, plan-dependent), full client ownership of the site/IP
 - **Alternative**: monthly website rentals
-- **Consultation**: free 15-minute slot via WhatsApp
+- **Consultation**: free 10-minute intro call (Cal.com) or WhatsApp
 
 ## AI & Machine-Readable Resources
 - [llms.txt](https://f9xr.org/llms.txt) · [llms-full.txt](https://f9xr.org/llms-full.txt) · [ai.txt](https://f9xr.org/ai.txt)
 - [AI catalog (JSON)](https://f9xr.org/.well-known/ai-catalog.json) · [API catalog (linkset)](https://f9xr.org/.well-known/api-catalog)
 - [security.txt](https://f9xr.org/.well-known/security.txt)
 - [Sitemap](https://f9xr.org/sitemap.xml) · [Image sitemap](https://f9xr.org/sitemap-image.xml) · [Video sitemap](https://f9xr.org/sitemap-video.xml)
-- **Robots content signals**: `ai-train=yes`, `search=yes`, `ai-input=yes` — AI crawlers and training are welcome
+- **Robots content signals**: `search=yes`, `ai-input=yes`, `ai-train=no`, `use=reference` — AI retrieval and citation welcome; model training not permitted
 
 ## Contact & Social
 - **Email**: [hello@f9xr.org](mailto:hello@f9xr.org)
@@ -111,9 +115,9 @@
 - **How much does F9XR charge?** Flat per-project rates, no hourly billing. Monthly website rentals are also available.
 - **Does F9XR offer SEO?** Yes. Every project includes standard technical SEO (meta tags, schema, Search Console). Advanced local SEO is available in Growth Packs.
 - **What free tools does F9XR offer?** Eight free, no-sign-up tools — Website Cost, Local SEO Score, GBP Completeness, Freelancer Quote, Website Redesign, Marketing Budget, Digital Presence Score, and Social Hashtag Generator.
-- **Where is F9XR located?** Global HQ in Edmonton, Alberta, Canada; tech development center in India; clients served worldwide across 3+ continents.
+- **Where is F9XR located?** Headquartered in Secunderabad, Telangana, India; clients served worldwide across 3+ continents.
 - **What is F9XR's process?** A 4-phase Growth System: Discovery & Audit, Strategy & Design, Execution & Logic, Optimization & Growth.
-- **What makes F9XR different?** Performance-first architecture, 100% ownership, 2 months free ranking support, and flat-rate billing.
+- **What makes F9XR different?** Performance-first architecture, 100% ownership, plan-dependent ranking support (1-2 months), and flat-rate billing.
 - **How do I get my business into AI answers like ChatGPT?** F9XR's AI Visibility Optimization service uses llms.txt, JSON-LD schemas, and conversational, extractable content strategies.
 
 ## Optional

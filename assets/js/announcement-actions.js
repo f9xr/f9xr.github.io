@@ -23,7 +23,7 @@
     t.textContent = msg;
     t.setAttribute("role", "status");
     t.style.cssText =
-      "position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#3b82f6;color:#fff;padding:12px 24px;border-radius:9999px;font-weight:700;font-size:14px;z-index:9999;box-shadow:0 10px 30px rgba(0,0,0,0.4);transition:opacity .3s";
+      "position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#2563eb;color:#fff;padding:12px 24px;border-radius:9999px;font-weight:700;font-size:14px;z-index:9999;box-shadow:0 10px 30px rgba(0,0,0,0.4);transition:opacity .3s";
     document.body.appendChild(t);
     setTimeout(function () {
       t.style.opacity = "0";
