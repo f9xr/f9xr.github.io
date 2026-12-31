@@ -42,16 +42,21 @@ const HEAD_START = '<!-- partial:head-common:start -->';
 const HEAD_END = '<!-- partial:head-common:end -->';
 const FOOTER_START = '<!-- partial:footer:start -->';
 const FOOTER_END = '<!-- partial:footer:end -->';
-// Static footers kept on the two standalone pages; layout.js serves the
-// other pages at runtime from the same partial.
+const HEADER_START = '<!-- partial:header:start -->';
+const HEADER_END = '<!-- partial:header:end -->';
+// Static header + footer kept on the two standalone pages; layout.js serves
+// the other pages at runtime from the same partials.
 const FOOTER_PAGES = new Map([
-    ['index.html', { ctaHref: '#book' }],
-    ['404.html', { ctaHref: '/pages/contact.html#book' }],
+    ['index.html', { ctaHref: 'https://f9xr.org/pages/start.html' }],
+    ['404.html', { ctaHref: 'https://f9xr.org/pages/start.html' }],
 ]);
+const HEADER_PAGES = FOOTER_PAGES;
 const LAYOUT_JS = 'assets/js/layout.js';
 const LAYOUT_START = '/* partial:footer:start */';
 const LAYOUT_END = '/* partial:footer:end */';
-const LAYOUT_TOKENS = { ctaHref: '/pages/contact.html#book' };
+const LAYOUT_HEADER_START = '/* partial:header:start */';
+const LAYOUT_HEADER_END = '/* partial:header:end */';
+const LAYOUT_TOKENS = { ctaHref: 'https://f9xr.org/pages/start.html' };
 
 function read(file) {
     return readFileSync(join(ROOT, file), 'utf8').replace(/\r\n/g, '\n');
@@ -110,6 +115,7 @@ function listHtml(dir, out) {
 
 const headPartial = read('partials/head-common.html');
 const footerPartial = read('partials/footer.html');
+const headerPartial = read('partials/header.html');
 const pages = listHtml(ROOT, []).sort();
 const stale = [];
 const changed = [];
@@ -137,11 +143,23 @@ function syncRegion(file, start, end, expectedBody, required) {
 for (const file of pages) {
     if (EXCLUDED_PAGES.has(file)) continue;
     syncRegion(file, HEAD_START, HEAD_END, headPartial, true);
+    if (HEADER_PAGES.has(file)) {
+        const body = render(headerPartial, HEADER_PAGES.get(file), file);
+        syncRegion(file, HEADER_START, HEADER_END, body, true);
+    }
     if (FOOTER_PAGES.has(file)) {
         const body = render(footerPartial, FOOTER_PAGES.get(file), file);
         syncRegion(file, FOOTER_START, FOOTER_END, body, true);
     }
 }
+
+syncRegion(
+    LAYOUT_JS,
+    LAYOUT_HEADER_START,
+    LAYOUT_HEADER_END,
+    'var NAV_HTML = ' + JSON.stringify(render(headerPartial, LAYOUT_TOKENS, LAYOUT_JS)) + ';',
+    true,
+);
 
 syncRegion(
     LAYOUT_JS,

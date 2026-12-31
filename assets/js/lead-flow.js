@@ -486,6 +486,28 @@
     if (target.getAttribute('aria-invalid') === 'true') setError(step(), '');
   });
 
+  /* ---- ?package= prefill --------------------------------------------- */
+  /* The packages pages link here with ?package=<slug>. When that is present
+     we seed the message field so the brief arrives with the chosen package. */
+  var PKG_LABELS = {
+    'packages': 'F9XR Packages (Starter / Growth / Scale)',
+    'small-business': 'Small Business package',
+    'manufacturers': 'Manufacturers & B2B package'
+  };
+  (function prefillsFromQuery() {
+    var slug = '';
+    try {
+      slug = (new URLSearchParams(window.location.search).get('package') || '').toLowerCase().trim();
+    } catch (e) { return; }
+    if (!slug || slug.length > 40) return;
+    var label = PKG_LABELS[slug] || slug.replace(/[-_]+/g, ' ');
+    var msgEl = form.querySelector('[name="message"]');
+    if (msgEl && !msgEl.value.trim()) {
+      msgEl.value = 'I am interested in the ' + label + '.';
+      msgEl.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+  })();
+
   /* ---- boot ---------------------------------------------------------- */
 
   form.hidden = false;

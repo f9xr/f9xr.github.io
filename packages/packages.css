@@ -232,6 +232,22 @@
 .faq-content > div {
   overflow: hidden;
   min-height: 0;
+  /* the answer's padding-bottom would otherwise keep the collapsed row 24px tall */
+  transition: padding-bottom 0.32s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.faq-item:not(.open) .faq-content > div {
+  padding-bottom: 0;
+}
+
+.faq-item:not(.open) .faq-content {
+  visibility: hidden;
+  transition: grid-template-rows 0.32s cubic-bezier(0.23, 1, 0.32, 1), visibility 0s linear 0.32s;
+}
+
+.faq-item.open .faq-content {
+  visibility: visible;
+  transition: grid-template-rows 0.32s cubic-bezier(0.23, 1, 0.32, 1), visibility 0s linear 0s;
 }
 
 .faq-item.open {
