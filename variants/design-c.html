@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Variant C — Blueprint Console | F9XR Design Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+  :root{--void:#060a13;--panel:#0c1322;--line:rgba(96,165,250,.16);--text:#eef2f8;--dim:#93a1b8;--blue:#2563eb;--blue-light:#60a5fa;--mono:ui-monospace,'Cascadia Code','SFMono-Regular',Menlo,Consolas,monospace;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased;background:
+    linear-gradient(var(--line) 1px,transparent 1px) 0 0/48px 48px,
+    linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/48px 48px,
+    radial-gradient(900px 500px at 78% -8%,rgba(37,99,235,.34),transparent 65%),var(--void)}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+  .concept-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:12px 28px;background:rgba(6,10,19,.9);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);position:relative;z-index:2}
+  .concept-bar nav{display:flex;gap:16px;flex-wrap:wrap}
+  .concept-bar a{color:var(--dim)}
+  .concept-bar a.on,.concept-bar a:hover{color:var(--blue-light)}
+  .topline{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px 0;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+  .topline .brand{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:-.02em;color:var(--text);text-transform:none}
+  .topline .brand i{font-style:italic;color:var(--blue-light)}
+  .status{display:inline-flex;align-items:center;gap:8px}
+  .status::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 12px #22c55e}
+  .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;padding:14px 0 22px}
+  .tile{background:linear-gradient(180deg,rgba(15,23,42,.92),rgba(10,16,30,.92));border:1px solid var(--line);border-radius:20px;padding:26px;position:relative;overflow:hidden}
+  .tile.hero{grid-column:span 8;padding:38px;display:flex;flex-direction:column;justify-content:space-between;gap:34px}
+  .tile.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(closest-side,rgba(37,99,235,.45),transparent)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
+  .chip{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--blue-light);background:rgba(37,99,235,.1)}
+  h1{font-size:clamp(2.3rem,5vw,4.4rem);font-weight:800;line-height:.98;letter-spacing:-.04em;max-width:16ch;position:relative;z-index:1}
+  h1 em{font-style:italic;color:var(--blue-light)}
+  .hero-foot{display:flex;flex-wrap:wrap;gap:22px;align-items:center;position:relative;z-index:1}
+  .hero-foot p{max-width:42ch;color:var(--dim);font-size:1.02rem}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:12px;font-weight:800;font-size:.96rem;white-space:nowrap}
+  .btn-primary{background:var(--blue);color:#fff;box-shadow:0 16px 40px rgba(37,99,235,.4)}
+  .btn-ghost{border:1px solid var(--line);color:var(--text)}
+  .stat-grid{grid-column:span 4;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .tile.stat{display:flex;flex-direction:column;justify-content:space-between;min-height:150px}
+  .tile.stat b{font-size:clamp(1.9rem,3vw,2.6rem);font-weight:800;letter-spacing:-.05em;line-height:1}
+  .tile.stat span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+  .tile.wide{grid-column:span 4}
+  .tile h3{font-size:1.12rem;font-weight:800;letter-spacing:-.01em;margin-bottom:8px}
+  .tile p{font-size:.88rem;color:var(--dim)}
+  .tile .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-light);margin-bottom:14px;display:block}
+  .tile ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-family:var(--mono);font-size:11px;color:var(--dim)}
+  .tile li::before{content:"▸ ";color:var(--blue-light)}
+  .caption{font-family:var(--mono);font-size:10px;letter-spacing:.08em;color:var(--dim);opacity:.8;margin:4px 0 0}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:8px 0 26px}
+  .step{border:1px dashed var(--line);border-radius:16px;padding:20px;background:rgba(12,19,34,.55)}
+  .step .n{font-family:var(--mono);font-size:11px;color:var(--blue-light);letter-spacing:.16em}
+  .step h4{font-size:1rem;font-weight:800;margin:8px 0 6px}
+  .step p{font-size:.84rem;color:var(--dim)}
+  .mock-note{margin:22px 0 34px;padding:16px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(6,10,19,.7);font-family:var(--mono);font-size:11px;line-height:1.7;color:var(--dim)}
+  .mock-note b{color:var(--text)}
+  footer{border-top:1px solid var(--line);padding:20px 0 40px;font-family:var(--mono);font-size:11px;color:var(--dim)}
+  @media (max-width:980px){.tile.hero,.stat-grid,.tile.wide{grid-column:span 12}.steps{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="concept-bar">
+  <span>Design Variant C — Blueprint Console</span>
+  <nav aria-label="Variant navigation">
+    <a href="design-a.html">A · Carbon</a>
+    <a href="design-b.html">B · Editorial</a>
+    <a class="on" href="design-c.html">C · Console</a>
+    <a href="copy-options.html">Copy options</a>
+    <a href="index.html">All variants</a>
+  </nav>
+</div>
+<div class="wrap">
+  <div class="topline">
+    <div class="brand">F9XR <i>Team</i></div>
+    <div class="status">Accepting projects · Secunderabad, India</div>
+    <div>v2026.12</div>
+  </div>
+  <section class="bento" aria-label="Hero">
+    <div class="tile hero">
+      <div class="chips">
+        <span class="chip">Copy direction C · Quiet confidence</span>
+        <span class="chip">Websites</span>
+        <span class="chip">Local SEO</span>
+        <span class="chip">AI Automation</span>
+      </div>
+      <h1>Websites that get found. Pages that <em>convert.</em></h1>
+      <div class="hero-foot">
+        <p>Design, local SEO, and AI automation under one roof — for clinics, local businesses, and creators ready to grow.</p>
+        <a class="btn btn-primary" href="../pages/contact.html#book">Book Your Free Call →</a>
+        <a class="btn btn-ghost" href="../pages/portfolio.html">See the work</a>
+      </div>
+    </div>
+    <div class="stat-grid" role="list" aria-label="Self-reported project figures">
+      <div class="tile stat" role="listitem"><b>50+</b><span>Digital Projects</span></div>
+      <div class="tile stat" role="listitem"><b>15+</b><span>AI Integrations</span></div>
+      <div class="tile stat" role="listitem"><b>98%</b><span>Client Retention</span></div>
+      <div class="tile stat" role="listitem"><b>24/5</b><span>Priority Support</span></div>
+    </div>
+    <div class="tile wide">
+      <span class="k">01 · Build</span>
+      <h3>Website Ecosystems</h3>
+      <p>Conversion-led WordPress or custom builds — mobile-first, speed-optimized, designed to turn visitors into revenue.</p>
+      <ul><li>conversion-focused UX</li><li>lead capture logic</li><li>core web vitals tuning</li></ul>
+    </div>
+    <div class="tile wide">
+      <span class="k">02 · Rank</span>
+      <h3>Local SEO Dominance</h3>
+      <p>Google Business Profile optimization and local citations that put your business at the top of the map.</p>
+      <ul><li>GBP optimization</li><li>local citations</li><li>map-pack visibility</li></ul>
+    </div>
+    <div class="tile wide">
+      <span class="k">03 · Maintain</span>
+      <h3>Elite Tech Maintenance</h3>
+      <p>Uptime, backups, and security handled weekly so your digital asset remains a peak performer 24/7.</p>
+      <ul><li>weekly backups</li><li>security patching</li><li>uptime monitoring</li></ul>
+    </div>
+  </section>
+  <p class="caption">Self-reported figures from F9XR project records, reviewed December 2026. Not independently audited. Avatars omitted in this direction; illustrative proof only.</p>
+  <section class="steps" aria-label="Process">
+    <div class="step"><div class="n">(001)</div><h4>Discovery &amp; Audit</h4><p>Brand DNA, technical debt, and competitor landscape — find where visibility leaks.</p></div>
+    <div class="step"><div class="n">(002)</div><h4>Strategy &amp; Design</h4><p>Conversion funnels, user psychology, and modern aesthetics mapped before build.</p></div>
+    <div class="step"><div class="n">(003)</div><h4>Execution &amp; Logic</h4><p>Clean, scalable code with AI logic integrated for engagement and security.</p></div>
+    <div class="step"><div class="n">(004)</div><h4>Optimization &amp; Growth</h4><p>SEO indexing, Core Web Vitals tuning, and monitoring for long-term ROI.</p></div>
+  </section>
+  <p class="mock-note"><b>Mockup note:</b> design direction preview only, not a live page. Figures are the current homepage's self-reported numbers, relabeled. "Accepting projects" is a placeholder status line — swap or remove before any production use.</p>
+</div>
+<footer><div class="wrap">F9XR Team · Concept mockup for internal selection · noindex</div></footer>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Variant A — Refined Carbon | F9XR Design Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+  :root{--carbon:#212529;--snow:#f8f9fa;--platinum:#e9ecef;--blue:#2563eb;--blue-light:#60a5fa;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--carbon);color:var(--snow);line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+  .concept-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:12px 28px;background:#0e1114;border-bottom:1px solid rgba(255,255,255,.08);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .concept-bar nav{display:flex;gap:16px;flex-wrap:wrap}
+  .concept-bar a{color:rgba(255,255,255,.65)}
+  .concept-bar a.on,.concept-bar a:hover{color:var(--blue-light)}
+  .ticker{background:var(--blue);overflow:hidden;white-space:nowrap;padding:10px 0;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase}
+  .ticker span{display:inline-block;padding:0 22px;opacity:.95}
+  header.hero{padding:72px 0 56px;position:relative;overflow:hidden}
+  header.hero::after{content:"";position:absolute;inset:auto -10% -45% 45%;height:420px;background:radial-gradient(closest-side,rgba(37,99,235,.32),transparent);pointer-events:none}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--blue-light);margin-bottom:22px}
+  .eyebrow::before{content:"";width:34px;height:2px;background:var(--blue-light)}
+  h1{font-size:clamp(2.9rem,7.2vw,5.9rem);font-weight:800;line-height:.95;letter-spacing:-.04em;text-transform:uppercase;max-width:14ch}
+  h1 em{font-style:italic;color:transparent;-webkit-text-stroke:1px var(--snow)}
+  .lede{margin-top:26px;max-width:56ch;font-size:clamp(1.05rem,1.5vw,1.3rem);color:rgba(233,236,239,.74)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:800;font-size:1rem;transition:transform .2s}
+  .btn-primary{background:var(--blue);color:#fff;box-shadow:0 18px 44px rgba(37,99,235,.34)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.2);color:var(--snow)}
+  .btn:hover{transform:translateY(-2px)}
+  .proof-people{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:44px;font-size:12px;color:rgba(255,255,255,.55)}
+  .avatars{display:flex}
+  .avatars span{width:38px;height:38px;border-radius:50%;background:#343a40;border:2px solid var(--carbon);display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;color:var(--blue-light);margin-left:-8px}
+  .avatars span:first-child{margin-left:0}
+  .stats{margin:34px 0 0;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);display:grid;grid-template-columns:repeat(4,1fr)}
+  .stat{padding:28px 22px;border-left:1px solid rgba(255,255,255,.1)}
+  .stat:first-child{border-left:0}
+  .stat b{display:block;font-size:clamp(2rem,3.6vw,3rem);font-weight:800;letter-spacing:-.04em;line-height:1}
+  .stat span{display:block;margin-top:8px;font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:rgba(255,255,255,.55)}
+  .caption{font-size:11px;color:rgba(255,255,255,.42);margin-top:12px;letter-spacing:.04em}
+  section.services{padding:56px 0 72px}
+  .section-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:30px}
+  .section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;letter-spacing:-.03em;text-transform:uppercase;line-height:1}
+  .section-head p{max-width:46ch;color:rgba(233,236,239,.62);font-size:.98rem}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .card{border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:24px;background:rgba(255,255,255,.025);min-height:190px;display:flex;flex-direction:column;justify-content:space-between}
+  .card.feature{background:linear-gradient(160deg,rgba(37,99,235,.28),rgba(37,99,235,.04));border-color:rgba(96,165,250,.4)}
+  .tag{font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--blue-light)}
+  .card h3{font-size:1.28rem;font-weight:800;letter-spacing:-.02em;margin:10px 0 8px}
+  .card p{font-size:.9rem;color:rgba(233,236,239,.64)}
+  .mock-note{margin-top:26px;padding:16px 20px;border-radius:14px;background:#0e1114;border:1px solid rgba(255,255,255,.08);font-size:12px;color:rgba(255,255,255,.55);line-height:1.6}
+  .mock-note b{color:var(--snow)}
+  footer{padding:26px 0 44px;font-size:12px;color:rgba(255,255,255,.42);border-top:1px solid rgba(255,255,255,.08)}
+  @media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}.grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stat{border-left:0;border-top:1px solid rgba(255,255,255,.1)}.stat:first-child{border-top:0}}
+</style>
+</head>
+<body>
+<div class="concept-bar">
+  <span>Design Variant A — Refined Carbon</span>
+  <nav aria-label="Variant navigation">
+    <a class="on" href="design-a.html">A · Carbon</a>
+    <a href="design-b.html">B · Editorial</a>
+    <a href="design-c.html">C · Console</a>
+    <a href="copy-options.html">Copy options</a>
+    <a href="index.html">All variants</a>
+  </nav>
+</div>
+<div class="ticker" aria-hidden="true">
+  <span>Amazing Design</span><span>·</span><span>AI-Powered Solutions</span><span>·</span><span>Brand Growth</span><span>·</span><span>High Performance SEO</span><span>·</span><span>Modern Architectures</span>
+</div>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Copy direction A · Precision engineering</p>
+    <h1>Web Design &amp; <em>Local SEO.</em></h1>
+    <p class="lede">We architect high-converting websites, AI-integrated systems, and local search strategies that turn visitors into revenue.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="../pages/contact.html#book">Book Your Free Call →</a>
+      <a class="btn btn-ghost" href="../pages/portfolio.html">View Portfolio</a>
+    </div>
+    <div class="proof-people">
+      <div class="avatars" aria-hidden="true"><span>AS</span><span>SJ</span><span>MK</span><span>RS</span><span>+99</span></div>
+      <span>Illustrative client examples · names withheld pending client permission</span>
+    </div>
+    <div class="stats" role="list" aria-label="Self-reported project figures">
+      <div class="stat" role="listitem"><b>50+</b><span>Digital Projects</span></div>
+      <div class="stat" role="listitem"><b>15+</b><span>AI Agent Integrations</span></div>
+      <div class="stat" role="listitem"><b>98%</b><span>Global Client Retention</span></div>
+      <div class="stat" role="listitem"><b>24/5</b><span>Priority Care Support</span></div>
+    </div>
+    <p class="caption">Self-reported figures from F9XR project records, reviewed December 2026. Not independently audited.</p>
+  </div>
+</header>
+<section class="services">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The Engineering Suite.<br>Strategic Solutions.</h2>
+      <p>We don't just build sites; we architect high-converting digital assets designed to scale, secure, and dominate your market.</p>
+    </div>
+    <div class="grid">
+      <article class="card feature">
+        <div><span class="tag">Most popular</span><h3>Website Ecosystems</h3></div>
+        <p>Conversion engines on WordPress or custom frameworks. Mobile-first, speed-optimized, built to turn visitors into revenue.</p>
+      </article>
+      <article class="card">
+        <div><span class="tag">Local growth</span><h3>Local SEO Dominance</h3></div>
+        <p>Google Business Profile and local citations tuned to put your clinic, salon, or brand at the top of the map.</p>
+      </article>
+      <article class="card">
+        <div><span class="tag">Peace of mind</span><h3>Elite Tech Maintenance</h3></div>
+        <p>Uptime, backups, and security handled weekly so your digital asset stays a peak performer 24/7.</p>
+      </article>
+      <article class="card">
+        <div><span class="tag">Infrastructure</span><h3>Business Infrastructure</h3></div>
+        <p>Custom @yourbrand.com email, managed DNS security, and high-performance hosting on AWS or Bluehost.</p>
+      </article>
+    </div>
+    <p class="mock-note"><b>Mockup note:</b> this is a design direction preview, not a live page. The proof row and avatars are labeled placeholders kept from the current homepage; figures are self-reported and not independently verified. Production build would use the shared header, footer, and Tailwind partial system.</p>
+  </div>
+</section>
+<footer><div class="wrap">F9XR Team · Concept mockup for internal selection · noindex</div></footer>
+</body>
+</html>

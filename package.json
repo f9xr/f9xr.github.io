@@ -1,26 +1,34 @@
 {
-  "name": "f9xr.github.io",
+  "name": "f9xr-site",
   "version": "1.0.0",
-  "description": "> Architects of Digital Precision",
-  "main": "index.js",
+  "private": true,
+  "description": "Static site for F9XR Team: web design, local SEO and AI systems (f9xr.org).",
+  "author": "F9XR Team",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build:css": "npx tailwindcss -i ./src/input.css -o ./assets/css/tailwind.css -c ./assets/js/tailwind.config.js --minify",
     "refresh:data": "node scripts/refresh-directory-data.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "sync:partials": "node scripts/sync-partials.mjs",
+    "check:partials": "node scripts/sync-partials.mjs --check",
+    "sync:faq": "node scripts/sync-faq-schema.mjs",
+    "check:faq": "node scripts/sync-faq-schema.mjs --check",
+    "check": "node scripts/sync-partials.mjs --check && node scripts/sync-faq-schema.mjs --check && node scripts/check-quality.mjs",
+    "test": "node scripts/sync-partials.mjs --check && node scripts/sync-faq-schema.mjs --check && node scripts/check-quality.mjs"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/f9xr/f9xr.github.io.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/f9xr/f9xr.github.io/issues"
   },
   "homepage": "https://f9xr.org",
   "devDependencies": {
+    "parse5": "^7.3.0",
     "tailwindcss": "^3.4.17"
   }
 }

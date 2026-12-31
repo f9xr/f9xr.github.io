@@ -31,114 +31,14 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
     <link rel="manifest" href="/assets/site.webmanifest">
-<noscript></noscript>
     <link rel="stylesheet" href="/assets/css/tailwind.css">
 </head>
 <body style="background:#212529;color:#f8f9fa;font-family:sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
-<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:ring-4 focus:ring-accent-blue/50 transition-all">Skip to main content</a>
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:ring-4 focus:ring-accent-blue/50 transition-ui">Skip to main content</a>
     <div style="text-align:center;">
         <p style="font-size:1.2rem;margin-bottom:1rem;">Redirecting you to the error page...</p>
         <a href="/404.html" style="color:#2563eb;text-decoration:underline;">Click here if not redirected</a>
     </div>
     <script>window.location.href = '/404.html';</script>
-
-<script>
-// Smart Navbar: hide on scroll down, show on scroll up
-let lastScrollY$ = window.scrollY;
-const header$ = document.getElementById('main-header');
-if (header$) {
-    window.addEventListener('scroll', () => {
-        const currentScrollY$ = window.scrollY;
-        if (currentScrollY$ > lastScrollY$ && currentScrollY$ > 100) {
-            header$.classList.add('-translate-y-full');
-        } else {
-            header$.classList.remove('-translate-y-full');
-        }
-        lastScrollY$ = currentScrollY$;
-    });
-}
-</script>
-
-
-    <!-- Site-wide Search Modal -->
-    <div id="search-modal" role="dialog" aria-modal="true" aria-label="Site search" class="fixed inset-0 bg-carbon-black/90 backdrop-blur-xl z-[9000] invisible opacity-0 transition-opacity duration-300 flex flex-col items-center pt-24 px-4">
-        <div class="w-full max-w-3xl relative">
-            <button onclick="closeSearchModal()" aria-label="Close Search" class="absolute -top-12 right-0 text-white/50 hover:text-white text-2xl transition-colors"><i class="fa-solid fa-xmark"></i></button>
-            <div class="relative flex items-center bg-white/10 border border-white/20 rounded-2xl overflow-hidden focus-within:border-accent-blue transition-colors">
-                <i class="fa-solid fa-magnifying-glass text-white/50 text-xl ml-6"></i>
-                <input type="text" id="search-input" placeholder="Search pages, services, works..." class="w-full bg-transparent border-none text-white text-xl md:text-2xl py-6 pl-6 pr-14 placeholder-white/50" aria-label="Search pages, services and work" autocomplete="off">
-                <button type="button" onclick="clearSearchInput()" id="search-clear-btn" class="hidden absolute right-4 top-1/2 -translate-y-1/2 text-white/50 hover:text-white text-xl transition-colors z-10" aria-label="Clear search"><i class="fa-solid fa-xmark"></i></button>
-            </div>
-            <div id="search-results" class="mt-4 flex flex-col gap-2 max-h-[60vh] overflow-y-auto pr-2 custom-scrollbar">
-                <!-- Results injected here -->
-            </div>
-        </div>
-    </div>
-
-    <script src="./assets/js/search-index.js"></script>
-    <script>
-        const ROOT_PREFIX = "./"; 
-
-        function openSearchModal() {
-            const modal = document.getElementById('search-modal');
-            modal.classList.remove('invisible', 'opacity-0');
-            document.getElementById('search-clear-btn').classList.add('hidden');
-            setTimeout(() => document.getElementById('search-input').focus(), 100);
-            document.body.style.overflow = 'hidden';
-            renderSearchResults(""); 
-        }
-
-        function closeSearchModal() {
-            const modal = document.getElementById('search-modal');
-            modal.classList.add('invisible', 'opacity-0');
-            document.body.style.overflow = '';
-            document.getElementById('search-input').value = '';
-        }
-
-        function clearSearchInput() {
-            const input = document.getElementById('search-input');
-            input.value = '';
-            document.getElementById('search-clear-btn').classList.add('hidden');
-            renderSearchResults('');
-            input.focus();
-        }
-
-        document.getElementById('search-input').addEventListener('input', function(e) {
-            const val = e.target.value;
-            document.getElementById('search-clear-btn').classList.toggle('hidden', !val);
-            renderSearchResults(val.toLowerCase());
-        });
-
-        function renderSearchResults(query) {
-            function escapeHtml(value) {
-                return String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-            }
-            const resultsContainer = document.getElementById('search-results');
-            resultsContainer.innerHTML = '';
-
-            if(!query) return; 
-
-            const matches = SEARCH_INDEX.filter(item => item.title.toLowerCase().includes(query) || item.path.toLowerCase().includes(query));
-
-            if (matches.length === 0) {
-                resultsContainer.innerHTML = '<div class="text-white/50 text-center py-8">No results found for "' + escapeHtml(query) + '"</div>';
-                return;
-            }
-
-            matches.forEach(match => {
-                const el = document.createElement('a');
-                el.href = ROOT_PREFIX + match.path;
-                el.className = 'bg-white/5 border border-white/5 hover:border-accent-blue/50 hover:bg-white/10 transition-colors p-4 rounded-xl flex items-center justify-between group';
-                el.innerHTML = '<div class="text-white font-bold text-lg">' + escapeHtml(match.title) + '</div><i class="fa-solid fa-arrow-right text-white/50 group-hover:text-accent-blue-light group-hover:-rotate-45 transition-all"></i>';
-                resultsContainer.appendChild(el);
-            });
-        }
-
-        document.addEventListener('keydown', e => {
-            if (e.key === 'Escape') closeSearchModal();
-        });
-    </script>
-
-    <script src="/assets/js/a11y.js" defer></script>
 </body>
 </html>

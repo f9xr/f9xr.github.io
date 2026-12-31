@@ -1,0 +1,43 @@
+/* F9XR tools: shared calculator / FAQ styles (extracted from the 9 tools pages). */
+body{overflow-x:hidden}
+@keyframes vt-fade-out{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(-20px)}}
+@keyframes vt-fade-in{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)}}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vt-fade-out .35s ease-out forwards}
+::view-transition-new(root){animation:vt-fade-in .35s ease-in forwards}
+.field input,.field select{width:100%;padding:.7rem .7rem .7rem 2.1rem;border:1.5px solid rgba(255,255,255,.12);border-radius:12px;font-size:.9rem;font-family:inherit;font-weight:500;background:rgba(255,255,255,.05);color:#f8f9fa;transition:border-color .2s,box-shadow .2s;outline:0;-webkit-appearance:none;appearance:none}
+.field select{padding-right:2rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px}
+.field select option{background:#212529;color:#f8f9fa}
+.field input:focus,.field select:focus{border-color:#2563eb;box-shadow:0 0 0 3px rgba(37, 99, 235,.15);background:rgba(255,255,255,.08)}
+.field input.input-error{border-color:#ef4444;box-shadow:0 0 0 3px rgba(239,68,68,.15)}
+.field .error-msg{font-size: 0.75rem;color:#ef4444;font-weight:600;min-height:0;overflow:hidden;transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s, opacity .2s, transform .2s;max-height:0}
+.field .error-msg.show{max-height:20px;margin-top:.15rem}
+.hero-value{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#f8f9fa;letter-spacing:-.02em}
+.cost-scale{position:relative;height:36px;margin:1.25rem 0;border-radius:18px;background:linear-gradient(90deg,#059669,#84cc16,#eab308,#f97316,#ef4444);overflow:hidden}
+.cost-scale-fill{position:absolute;top:0;height:100%;border-radius:18px;background:#2563eb;opacity:.75;transition:left .6s cubic-bezier(.22,1,.36,1),width .6s cubic-bezier(.22,1,.36,1)}
+.cost-scale-dot{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:#2563eb;border:3px solid #fff;transform:translate(-50%,-50%);z-index:3;box-shadow:0 2px 8px rgba(0,0,0,.5);transition:left .6s cubic-bezier(.22,1,.36,1)}
+.cost-scale-labels{display:flex;justify-content:space-between;font-size: 0.75rem;font-weight:700;color:#9ca3af;text-transform:uppercase;letter-spacing:.04em;margin-top:.35rem}
+.cost-scale-labels span{flex:1;text-align:center}
+.cost-scale-labels span:first-child{text-align:left}
+.cost-scale-labels span:last-child{text-align:right}
+.breakdown-table{width:100%;border-collapse:collapse;font-size:.82rem;margin-bottom:1rem}
+.breakdown-table th{padding:.5rem .6rem;text-align:left;font-size: 0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#6b7280;border-bottom:1px solid rgba(255,255,255,.06)}
+.breakdown-table td{padding:.5rem .6rem;border-bottom:1px solid rgba(255,255,255,.04);color:#d1d5db;font-weight:500}
+.breakdown-table td:last-child{text-align:right;font-weight:700;color:#f8f9fa}
+.breakdown-table tr.bd-subtotal td{border-top:2px solid rgba(255,255,255,.1);font-weight:700;color:#f8f9fa}
+.breakdown-table tr.bd-total td{font-weight:800;color:#2563eb;border-top:2px solid #2563eb;font-size:.95rem}
+.breakdown-table .bd-na{color:#6b7280;font-style:italic}
+.faq-item{border-bottom:1px solid rgba(255,255,255,.06);padding:0;transition:background .3s,border-color .3s,transform .3s,box-shadow .3s;border-radius:10px}
+.faq-item:has(.faq-question.active){background:rgba(37, 99, 235,.04);border-radius:10px;margin:0 -.5rem;padding:0 .5rem;border-bottom-color:rgba(37, 99, 235,.15);transform:scale(1.008);box-shadow:0 0 30px rgba(37, 99, 235,.06)}
+.faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;padding:1rem .5rem;background:0;border:0;color:#f8f9fa;font-size:.9rem;font-weight:700;cursor:pointer;text-align:left;font-family:inherit;gap:1rem;border-radius:8px;transition:background .25s,color .25s}
+.faq-question:hover{color:#60a5fa;background:rgba(255,255,255,.03)}
+.faq-question:focus-visible{outline:2px solid rgba(37, 99, 235,.4);outline-offset:2px}
+.faq-question i{font-size: 0.75rem;transition:transform .4s cubic-bezier(.34,1.56,.64,1),background .3s,color .3s,box-shadow .3s;color:#6b7280;flex-shrink:0;width:22px;height:22px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.05)}
+.faq-question.active i{transform:rotate(180deg);color:#2563eb;background:rgba(37, 99, 235,.12);box-shadow:0 0 14px rgba(37, 99, 235,.15)}
+.faq-answer{max-height:0;overflow:hidden;visibility:hidden;transition:max-height .4s cubic-bezier(.22,1,.36,1),visibility 0s linear .4s;padding:0 .5rem}
+.faq-item:has(.faq-question.active) .faq-answer{visibility:visible;transition:max-height .4s cubic-bezier(.22,1,.36,1),visibility 0s linear 0s}
+.faq-answer-inner{padding:.85rem 1rem .85rem 1.1rem;font-size:.82rem;color:#d1d5db;line-height:1.75;font-weight:500;border-left:2px solid rgba(37, 99, 235,.18);background:rgba(0,0,0,.12);border-radius:0 0 8px 8px;margin-top:.35rem;opacity:0;transition:opacity .3s ease}
+.faq-item:has(.faq-question.active) .faq-answer-inner{opacity:1}
+@media(max-width:500px){.breakdown-table{font-size:.75rem}}
+.input-group-3{grid-template-columns:1fr}
+@media(min-width:500px){.input-group-3{grid-template-columns:1fr 1fr 1fr}}

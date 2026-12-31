@@ -20,7 +20,7 @@
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 1rem;
   padding: 1rem 1.25rem;
-  backdrop-filter: blur(12px);
+  backdrop-filter: blur(8px);
   transition: background 0.3s;
 }
 
@@ -97,7 +97,7 @@
   gap: 0.375rem;
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -106,7 +106,7 @@
 }
 
 .tx-badge i {
-  font-size: 0.5625rem;
+  font-size: 0.75rem;
   opacity: 0.8;
 }
 
@@ -215,7 +215,7 @@
   padding: 0.875rem 1rem;
   text-align: left;
   font-weight: 700;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: rgba(248, 249, 250, 0.6);
@@ -305,7 +305,7 @@
   background: rgba(255, 255, 255, 0.05);
   padding: 0.125rem 0.375rem;
   border-radius: 0.25rem;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 
 /* --- Date/Time --- */
@@ -322,7 +322,7 @@
 
 .tx-date span {
   display: block;
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   color: rgba(248, 249, 250, 0.35);
   margin-top: 0.0625rem;
 }
@@ -333,7 +333,7 @@
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 0.875rem;
   padding: 1rem 1.125rem;
-  transition: all 0.25s ease;
+  transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease, transform 0.25s ease;
   cursor: pointer;
 }
 
@@ -363,7 +363,7 @@
 }
 
 .tx-card__label {
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: rgba(248, 249, 250, 0.4);
@@ -377,7 +377,7 @@
 }
 
 .tx-card__meta {
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   color: rgba(248, 249, 250, 0.35);
   display: flex;
   gap: 0.5rem;
@@ -434,7 +434,7 @@
   font-size: 0.8125rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, opacity 0.2s, transform 0.2s;
   font-family: inherit;
 }
 
@@ -525,7 +525,7 @@
   border: 1px solid rgba(255, 255, 255, 0.06);
   color: rgba(248, 249, 250, 0.7);
   cursor: pointer;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, opacity 0.2s, transform 0.2s;
   font-family: inherit;
   user-select: none;
 }
@@ -630,7 +630,7 @@
 .tx-detail-item span:first-child {
   color: rgba(248, 249, 250, 0.4);
   text-transform: uppercase;
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   font-weight: 600;
 }
@@ -642,7 +642,7 @@
 }
 
 .tx-detail-item .tx-id {
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
 }
 
 /* --- Detail Row Toggle Button --- */
@@ -653,7 +653,7 @@
   cursor: pointer;
   padding: 0.25rem;
   border-radius: 0.25rem;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, opacity 0.2s, transform 0.2s;
   font-size: 0.75rem;
   display: inline-flex;
   align-items: center;
@@ -673,7 +673,7 @@
 
 .tx-detail-toggle i {
   transition: transform 0.3s ease;
-  font-size: 0.625rem;
+  font-size: 0.75rem;
 }
 
 .tx-detail-toggle.tx-detail-toggle--open i {
@@ -742,7 +742,7 @@
 
 .tx-timeline-item__date {
   color: rgba(248, 249, 250, 0.4);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   margin-bottom: 0.0625rem;
 }
 
@@ -753,7 +753,7 @@
 
 .tx-timeline-item__description {
   color: rgba(248, 249, 250, 0.5);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   margin-top: 0.125rem;
 }
 
@@ -775,8 +775,8 @@
   border: 1px solid rgba(255, 255, 255, 0.06);
   color: rgba(248, 249, 250, 0.4);
   cursor: pointer;
-  transition: all 0.2s;
-  font-size: 0.6875rem;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, opacity 0.2s, transform 0.2s;
+  font-size: 0.75rem;
   font-family: inherit;
 }
 
@@ -796,7 +796,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: #22c55e;
 }
@@ -849,7 +849,7 @@
   font-size: 0.8125rem;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, opacity 0.2s, transform 0.2s;
   font-family: inherit;
 }
 
@@ -871,13 +871,13 @@
   gap: 0.25rem;
   padding: 0.1875rem 0.5rem;
   border-radius: 0.25rem;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
   background: rgba(37, 99, 235, 0.1);
   border: 1px solid rgba(37, 99, 235, 0.2);
   color: #60a5fa;
   cursor: pointer;
-  transition: all 0.2s;
+  transition: color 0.2s, background-color 0.2s, border-color 0.2s, box-shadow 0.2s, opacity 0.2s, transform 0.2s;
   font-family: inherit;
 }
 
@@ -886,7 +886,7 @@
 }
 
 .tx-filter-tag i {
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   opacity: 0.7;
 }
 
@@ -935,7 +935,7 @@
   .tx-table td::before {
     content: attr(data-label);
     font-weight: 600;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     color: rgba(248, 249, 250, 0.4);
@@ -959,7 +959,7 @@
   .tx-pagination .tx-page {
     min-width: 2rem;
     height: 2rem;
-    font-size: 0.6875rem;
+    font-size: 0.75rem;
   }
 
   .tx-pagination .tx-page-info {
@@ -985,11 +985,11 @@
   }
 
   .tx-table td::before {
-    font-size: 0.625rem;
+    font-size: 0.75rem;
   }
 
   .tx-badge {
-    font-size: 0.625rem;
+    font-size: 0.75rem;
     padding: 0.2rem 0.5rem;
   }
 

@@ -148,6 +148,29 @@
       "displayName": "Local AI Map & Voice Optimization (L-GEO)",
       "type": "text/html",
       "url": "https://f9xr.org/services/local-ai-map-voice-optimization.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:packages:overview",
+      "displayName": "Growth Packages for Indian SMBs & Manufacturers",
+      "type": "text/html",
+      "url": "https://f9xr.org/packages/index.html",
+      "representativeQueries": [
+        "F9XR packages pricing INR",
+        "local SEO and GEO packages India",
+        "website and SEO retainer for manufacturers in India"
+      ]
+    },
+    {
+      "identifier": "urn:air:f9xr.org:packages:small-business",
+      "displayName": "Small Business Website, Local SEO & AI Packages",
+      "type": "text/html",
+      "url": "https://f9xr.org/packages/small-business.html"
+    },
+    {
+      "identifier": "urn:air:f9xr.org:packages:manufacturers",
+      "displayName": "B2B & Manufacturer Digital Growth Packages",
+      "type": "text/html",
+      "url": "https://f9xr.org/packages/manufacturers.html"
     }
   ]
 }

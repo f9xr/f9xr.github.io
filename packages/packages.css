@@ -1,0 +1,260 @@
+/* F9XR Packages — Scoped styles for /packages/
+   Pairs with assets/css/tailwind.css and the obsidian F9XR design system. */
+
+.pkg-glass {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.048) 0%, rgba(255, 255, 255, 0.016) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.pkg-tier-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(33, 37, 41, 0.68) 0%, rgba(10, 11, 14, 0.94) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 22px 55px -25px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  transition: transform 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    border-color 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+    box-shadow 0.35s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.pkg-tier-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+  pointer-events: none;
+}
+
+.pkg-tier-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(96, 165, 250, 0.48);
+  box-shadow: 0 28px 65px -20px rgba(37, 99, 235, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.pkg-tier-card--featured {
+  background: linear-gradient(165deg, rgba(37, 99, 235, 0.2) 0%, rgba(19, 24, 34, 0.9) 48%, rgba(8, 10, 14, 0.97) 100%);
+  border: 1px solid rgba(96, 165, 250, 0.68);
+  box-shadow: 0 30px 80px -20px rgba(37, 99, 235, 0.44), inset 0 1px 0 rgba(147, 197, 253, 0.28);
+}
+
+.pkg-tier-card--featured::before {
+  height: 3px;
+  background: linear-gradient(90deg, rgba(37, 99, 235, 0.2), #60a5fa, rgba(37, 99, 235, 0.2));
+}
+
+.pkg-tier-card--featured:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 34px 90px -18px rgba(37, 99, 235, 0.56), inset 0 1px 0 rgba(147, 197, 253, 0.36);
+}
+
+/* Pricing breakdown well inside cards */
+.pkg-price-box {
+  background: rgba(0, 0, 0, 0.46);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 1.25rem;
+}
+
+.pkg-tier-card--featured .pkg-price-box {
+  background: rgba(7, 12, 24, 0.7);
+  border-color: rgba(96, 165, 250, 0.28);
+}
+
+/* Segmented Billing Pill */
+.pkg-segment {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 9999px;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.pkg-segment-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: rgba(233, 236, 239, 0.72);
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.pkg-segment-btn[aria-pressed="true"] {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4);
+}
+
+/* Accessible SMM toggle switch */
+.pkg-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 56px;
+  height: 30px;
+  padding: 3px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pkg-switch[aria-checked="true"] {
+  background: #2563eb;
+  border-color: #60a5fa;
+  box-shadow: 0 0 22px rgba(37, 99, 235, 0.55);
+}
+
+.pkg-switch-thumb {
+  display: block;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #f8f9fa;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  transform: translateX(0);
+  transition: transform 0.25s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.pkg-switch[aria-checked="true"] .pkg-switch-thumb {
+  transform: translateX(26px);
+}
+
+/* SMM line item reveal inside pricing cards */
+.pkg-smm-item {
+  display: none;
+  background: rgba(37, 99, 235, 0.14);
+  border: 1px solid rgba(96, 165, 250, 0.4);
+  border-radius: 0.875rem;
+  padding: 0.75rem 0.875rem;
+}
+
+.smm-active .pkg-smm-item {
+  display: flex;
+  animation: pkgFadeIn 0.25s ease forwards;
+}
+
+@keyframes pkgFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Live price update pulse */
+@keyframes pkgPriceFlash {
+  0% {
+    color: #93c5fd;
+    transform: scale(1.04);
+  }
+  100% {
+    color: #ffffff;
+    transform: scale(1);
+  }
+}
+
+.pkg-price-updated {
+  display: inline-block;
+  animation: pkgPriceFlash 0.35s ease-out;
+}
+
+/* Comparison Matrix Table */
+.pkg-cmp-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.pkg-cmp-table th,
+.pkg-cmp-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  vertical-align: middle;
+}
+
+.pkg-cmp-table tbody tr:last-child td,
+.pkg-cmp-table tbody tr:last-child th {
+  border-bottom: 0;
+}
+
+.pkg-cmp-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.pkg-cmp-featured {
+  background: rgba(37, 99, 235, 0.09);
+}
+
+/* Section quick jump pills */
+.pkg-jump-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: rgba(233, 236, 239, 0.8);
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.pkg-jump-link:hover {
+  background: rgba(37, 99, 235, 0.2);
+  border-color: rgba(96, 165, 250, 0.5);
+  color: #ffffff;
+}
+
+/* FAQ smooth grid accordion */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.faq-item.open .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-content > div {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.faq-item.open {
+  border-color: rgba(96, 165, 250, 0.45);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.faq-item.open [data-pkg-faq-toggle] i {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pkg-tier-card,
+  .pkg-switch,
+  .pkg-switch-thumb,
+  .pkg-segment-btn,
+  .pkg-jump-link,
+  .faq-content,
+  .faq-item [data-pkg-faq-toggle] i {
+    transition: none !important;
+  }
+  .smm-active .pkg-smm-item,
+  .pkg-price-updated {
+    animation: none !important;
+  }
+}

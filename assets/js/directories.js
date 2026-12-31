@@ -94,7 +94,7 @@
     var container = document.getElementById(containerId);
     if (!container) return;
     if (!totalPages || totalPages <= 1) { container.innerHTML = ''; return; }
-    var btn = 'px-3.5 py-2 rounded-xl text-xs font-bold transition-all border cursor-pointer select-none ';
+    var btn = 'px-3.5 py-2 rounded-xl text-xs font-bold transition-ui border cursor-pointer select-none ';
     var idle = 'bg-white/5 border-white/10 text-white/70 hover:bg-white/10 hover:text-white';
     var active = 'bg-accent-blue border-accent-blue text-white shadow-[0_0_15px_rgba(37, 99, 235,0.4)]';
     var html = '<button type="button" data-page="' + (page - 1) + '" ' + (page === 1 ? 'disabled' : '') + ' aria-label="Previous page" class="' + btn + idle + ' disabled:opacity-30 disabled:cursor-not-allowed"><i class="fa-solid fa-chevron-left"></i></button>';
@@ -102,13 +102,13 @@
     var end = Math.min(totalPages, page + 2);
     if (start > 1) {
       html += '<button type="button" data-page="1" class="' + btn + idle + '">1</button>';
-      if (start > 2) html += '<span class="text-white/50 text-xs px-1 select-none">...</span>';
+      if (start > 2) html += '<span class="text-white/70 text-xs px-1 select-none">...</span>';
     }
     for (var i = start; i <= end; i++) {
       html += '<button type="button" data-page="' + i + '" ' + (i === page ? 'aria-current="page"' : '') + ' class="' + btn + (i === page ? active : idle) + '">' + i + '</button>';
     }
     if (end < totalPages) {
-      if (end < totalPages - 1) html += '<span class="text-white/50 text-xs px-1 select-none">...</span>';
+      if (end < totalPages - 1) html += '<span class="text-white/70 text-xs px-1 select-none">...</span>';
       html += '<button type="button" data-page="' + totalPages + '" class="' + btn + idle + '">' + totalPages + '</button>';
     }
     html += '<button type="button" data-page="' + (page + 1) + '" ' + (page === totalPages ? 'disabled' : '') + ' aria-label="Next page" class="' + btn + idle + ' disabled:opacity-30 disabled:cursor-not-allowed"><i class="fa-solid fa-chevron-right"></i></button>';

@@ -13,13 +13,34 @@ Disallow: /*?fbclid
 Disallow: /*?gclid
 Disallow: /*?utm_
 
-# AI policy: AI retrieval/reference is allowed; model training is not.
-# Keep these values consistent with the Cloudflare-managed robots section
-# served on the live domain (search=yes, ai-train=no, use=reference).
+# AI crawler policy: search and AI retrieval/citation are allowed;
+# model training is blocked. Keep these rules and the Content-Signal lines
+# in agreement. Search and retrieval agents (Googlebot, Bingbot,
+# OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot,
+# Perplexity-User) stay under the * group and are allowed.
 Content-Signal: search=yes
 Content-Signal: ai-input=yes
 Content-Signal: ai-train=no
 Content-Signal: use=reference
+
+# Training crawlers (blocked to match ai-train=no)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Claude-Web
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: ImagesiftBot
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: MistralAI-Training
+User-agent: KimiBot
+User-agent: Diffbot
+User-agent: omgili
+User-agent: ICC-Crawler
+Disallow: /
 
 Agentmap: https://f9xr.org/.well-known/ai-catalog.json
 
@@ -27,3 +48,4 @@ Sitemap: https://f9xr.org/sitemap.xml
 Sitemap: https://f9xr.org/articles/sitemap.xml
 Sitemap: https://f9xr.org/sitemap-image.xml
 Sitemap: https://f9xr.org/sitemap-video.xml
+Sitemap: https://f9xr.org/boredpup/sitemap.xml

@@ -1,0 +1,249 @@
+/* ==========================================================================
+   Membrane — interactive hero section
+   Full-viewport dark surface rendered on <canvas> with a spring mesh.
+   Standalone stylesheet: no Tailwind utility dependency, so the section can be
+   dropped into any page as-is.
+   ========================================================================== */
+
+.page-membrane {
+    background: #08080a;
+}
+
+.membrane {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: #08080a;
+    isolation: isolate;
+}
+
+/* ---- canvas -------------------------------------------------------------- */
+
+.membrane-canvas {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0; /* GSAP fades this in over 2s; JS sets it to 1 without GSAP */
+    will-change: opacity;
+}
+
+/* ---- content layer ------------------------------------------------------- */
+
+.membrane-content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+    text-align: center;
+    pointer-events: none;
+}
+
+.membrane-content a {
+    pointer-events: auto;
+}
+
+/* ---- award badge --------------------------------------------------------- */
+
+.membrane-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.membrane-laurel {
+    flex: none;
+    width: 36px;
+    height: 56px;
+    /* The source SVGs are black; invert turns them white, then dimmed to 40% */
+    filter: invert(1) opacity(0.4);
+}
+
+.membrane-laurel--left {
+    margin-right: -15px;
+}
+
+.membrane-laurel--right {
+    margin-left: -15px;
+}
+
+.membrane-badge-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.membrane-badge-label {
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.025em;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.membrane-stars {
+    display: flex;
+    gap: 2px;
+}
+
+.membrane-stars svg {
+    width: 13px;
+    height: 13px;
+    fill: rgba(255, 255, 255, 0.3);
+}
+
+@media (min-width: 768px) {
+    .membrane-laurel {
+        width: 44px;
+        height: 68px;
+    }
+
+    .membrane-badge-label {
+        font-size: 13px;
+    }
+}
+
+/* ---- title --------------------------------------------------------------- */
+
+.membrane-title {
+    margin: 28px 0 0;
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    font-weight: 500;
+    font-size: clamp(3.2rem, 8vw, 6.5rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #fff;
+}
+
+.membrane-dim {
+    color: rgba(255, 255, 255, 0.4);
+    transition: color 500ms ease;
+}
+
+.membrane-title:hover .membrane-dim {
+    color: #fff;
+}
+
+/* ---- subtitle ------------------------------------------------------------ */
+
+.membrane-subtitle {
+    margin: 20px 0 0;
+    max-width: 24rem;
+    font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 14px;
+    line-height: 1.625;
+    color: rgba(255, 255, 255, 0.58);
+}
+
+/* ---- buttons ------------------------------------------------------------- */
+
+.membrane-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+}
+
+.membrane-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 28px;
+    border: 1px solid transparent;
+    border-radius: 9999px;
+    font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: transform 250ms ease, box-shadow 250ms ease, border-color 250ms ease, color 250ms ease;
+}
+
+.membrane-btn--primary {
+    background: #fff;
+    color: #08080a;
+}
+
+.membrane-btn--primary:hover {
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+    transform: scale(1.02);
+}
+
+.membrane-btn--primary:active {
+    transform: scale(0.98);
+}
+
+.membrane-btn--ghost {
+    background: #18181b;
+    border-color: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.membrane-btn--ghost:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ---- social proof -------------------------------------------------------- */
+
+.membrane-social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 36px;
+}
+
+.membrane-avatars {
+    display: flex;
+    align-items: center;
+}
+
+.membrane-avatars img {
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+    border: 1.5px solid #08080a;
+    object-fit: cover;
+    display: block;
+}
+
+.membrane-avatars img + img {
+    margin-left: -8px;
+}
+
+.membrane-social-text {
+    margin: 0;
+    font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.membrane-social-count {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* ---- focus visibility ---------------------------------------------------- */
+
+.membrane-btn:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+/* ---- reduced motion ------------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+    .membrane-canvas {
+        opacity: 1;
+    }
+
+    .membrane-btn,
+    .membrane-dim {
+        transition: none;
+    }
+}

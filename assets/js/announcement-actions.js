@@ -122,4 +122,12 @@
     var file = d.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60) || "f9xr-announcement";
     doc.save(file + ".pdf");
   };
+
+
+  document.addEventListener("click", function (e) {
+    var t = e.target.closest && e.target.closest("[data-announcement-copy],[data-announcement-pdf]");
+    if (!t) return;
+    if (t.hasAttribute("data-announcement-copy")) window.copyAnnouncement();
+    else window.downloadAnnouncementPdf();
+  });
 })();

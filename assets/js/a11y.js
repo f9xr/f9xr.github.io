@@ -13,11 +13,14 @@
     function syncDisclosures() {
         each(document.querySelectorAll('.faq-item'), function (item, i) {
             var btn = item.querySelector('button');
-            var panel = item.querySelector('.faq-content');
+            var panel = item.querySelector('.faq-content, .faq-answer');
             if (!btn || !panel) return;
             if (!panel.id) panel.id = 'faq-panel-' + i;
             btn.setAttribute('aria-controls', panel.id);
-            btn.setAttribute('aria-expanded', item.classList.contains('open') ? 'true' : 'false');
+            // Two open-state conventions exist: .faq-item.open (panel animated by
+            // ui.js) and .active on the button (tool-page FAQ styling).
+            var isOpen = item.classList.contains('open') || btn.classList.contains('active');
+            btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
 
         each(document.querySelectorAll('.process-item'), function (item, i) {

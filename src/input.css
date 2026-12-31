@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Explicit transition utility replacing `transition-all` (performance audit).
+   Lives in the components layer so Tailwind `duration-*` utilities still win.
+   Default 150ms matches Tailwind's own transition utilities. */
+@layer components {
+  .transition-ui {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, translate, scale, rotate, filter, backdrop-filter;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+  }
+}
+
 /* Global responsive hardening (desktop + mobile audit fixes) */
 html,
 body {
@@ -60,6 +71,7 @@ h3 {
 
 /* Raise sub-12px utility text to a readable floor (audit: tiny type).
    These arbitrary sizes set only font-size, so we override only font-size. */
+.text-\[8px\],
 .text-\[9px\],
 .text-\[10px\],
 .text-\[11px\],
@@ -105,6 +117,12 @@ h3 {
   animation-play-state: paused !important;
 }
 
+/* Offscreen / hidden-tab animation pause (performance audit). Applied by ui.js. */
+.anim-paused,
+.anim-paused * {
+  animation-play-state: paused !important;
+}
+
 /* Decorative stroke headings must stay visible in forced-colors mode. */
 @media (forced-colors: active) {
   .text-stroke,
@@ -128,4 +146,66 @@ p {
 p a,
 li a {
   padding-block: 3px;
+}
+
+/* --- Shared component + utility styles --- */
+/* Extracted verbatim from the identical per-page <style> blocks so they ship
+   once in the cached bundle. Page-specific overrides still win via later styles. */
+.text-stroke { -webkit-text-stroke: 1px #f8f9fa; color: transparent; }
+
+.text-stroke-sm { -webkit-text-stroke: 1px rgba(248, 249, 250, 0.8); }
+
+::-webkit-scrollbar { width: 8px; }
+
+::-webkit-scrollbar-track { background: #212529; }
+
+::-webkit-scrollbar-thumb { background: #495057; border-radius: 10px; }
+
+.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none}
+
+.no-scrollbar::-webkit-scrollbar{display:none}
+
+.reveal { opacity: 0; transform: translateY(30px); transition: color 0.8s ease-out, background-color 0.8s ease-out, border-color 0.8s ease-out, box-shadow 0.8s ease-out, opacity 0.8s ease-out, transform 0.8s ease-out; }
+
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+@keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+.animate-marquee { display: flex; animation: marquee 30s linear infinite; }
+
+.animate-marquee:hover { animation-play-state: paused; }
+
+@keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-15px) rotate(1deg)}}
+
+.animate-float { animation: float 6s ease-in-out infinite; }
+
+@keyframes headerSlideDown{from{opacity:0;transform:translateY(-1rem)}to{opacity:1;transform:translateY(0)}}
+
+.animate-header-entry{animation:headerSlideDown .8s cubic-bezier(.16,1,.3,1) forwards}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+
+.animate-fade{animation:fadeUp .5s ease forwards}
+
+.service-card { background: rgba(52, 58, 64, 0.3); border: 1px solid rgba(255, 255, 255, 0.05); transition: color 0.5s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1), transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+
+.service-card:hover { border-color: #2563eb; background: rgba(52, 58, 64, 0.5); transform: translateY(-10px); }
+
+.feature-card { background: rgba(52, 58, 64, 0.3); border: 1px solid rgba(255, 255, 255, 0.05); transition: color 0.4s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1), transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+
+.feature-card:hover { border-color: #2563eb; background: rgba(52, 58, 64, 0.5); transform: translateY(-5px); }
+
+#mobile-menu a { transform: translateX(-20px); transition: transform 0.5s ease, color 0.3s ease; }
+
+#mobile-menu.opacity-100 a { transform: translateX(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+  .animate-marquee {
+    animation: none;
+  }
 }

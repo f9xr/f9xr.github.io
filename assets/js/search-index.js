@@ -52,5 +52,10 @@ var SEARCH_INDEX = [
   {"title": "Corporate Social Responsibility | F9XR Team", "path": "pages/corporate-social-responsibility.html"},
   {"title": "Short-Form Video Clipping & Repurposing Service | F9XR Team", "path": "services/clipping-service.html"},
   {"title": "Premium Technical Audit, Scorecard & Intelligence Report | F9XR Team", "path": "services/audit-scorecard-intelligence-report.html"},
-  {"title": "Local AI Map & Voice Optimization (L-GEO) | F9XR Team", "path": "services/local-ai-map-voice-optimization.html"}
+  {"title": "Local AI Map & Voice Optimization (L-GEO) | F9XR Team", "path": "services/local-ai-map-voice-optimization.html"},
+  {"title": "Growth Packages for Indian SMBs & Manufacturers | F9XR Team", "path": "packages/index.html"},
+  {"title": "Small Business Website, Local SEO & AI Packages | F9XR Team", "path": "packages/small-business.html"},
+  {"title": "B2B & Manufacturer Digital Growth Packages | F9XR Team", "path": "packages/manufacturers.html"},
+  {"title": "Start a Project | One-Question-at-a-Time Lead Form | F9XR Team", "path": "pages/start.html"},
+  {"title": "Membrane — Touch the Invisible | Interactive Canvas Hero | F9XR Team", "path": "pages/membrane.html"}
 ];

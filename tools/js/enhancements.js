@@ -438,7 +438,7 @@
     var bm = BENCHMARKS[toolKey];
     if (!bm) { c.style.display = 'none'; return; }
     c.style.display = '';
-    var html = '<div class="f9xr-benchmarks-inner"><h4 class="f9xr-benchmarks-title">' + bm.title + '</h4><div class="f9xr-benchmarks-grid">';
+    var html = '<div class="f9xr-benchmarks-inner"><h3 class="f9xr-benchmarks-title">' + bm.title + '</h3><div class="f9xr-benchmarks-grid">';
     for (var i = 0; i < bm.data.length; i++) {
       html += '<div class="f9xr-bench-item"><span class="f9xr-bench-lbl">' + bm.data[i][0] + '</span><span class="f9xr-bench-val">' + bm.data[i][1] + '</span></div>';
     }

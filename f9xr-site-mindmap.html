@@ -1,432 +1,2051 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="robots" content="noindex, nofollow">
-<title>F9XR Team &mdash; Site Architecture & Gap Analysis Mind Map</title>
-<meta name="description" content="Interactive site architecture and gap-analysis mind map for f9xr.org by F9XR Team.">
-<link rel="canonical" href="https://f9xr.org/f9xr-site-mindmap.html">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f8fafc">
+    <title>F9XR Team &mdash; Site Architecture &amp; Gap Analysis Mind Map</title>
+    <meta name="description" content="Interactive site architecture and gap-analysis mind map for f9xr.org by F9XR Team.">
+    <link rel="canonical" href="https://f9xr.org/f9xr-site-mindmap.html">
 
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://f9xr.org/f9xr-site-mindmap.html">
-<meta property="og:title" content="F9XR Team &mdash; Site Architecture & Gap Analysis Mind Map">
-<meta property="og:description" content="Interactive site architecture and gap-analysis mind map for f9xr.org by F9XR Team.">
-<meta property="og:image" content="https://f9xr.org/assets/og-image.webp">
-<meta property="og:image:type" content="image/webp">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="F9XR Team Site Architecture Mind Map">
-<meta property="og:locale" content="en_US">
-<meta property="og:site_name" content="F9XR Team">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://f9xr.org/f9xr-site-mindmap.html">
+    <meta property="og:title" content="F9XR Team &mdash; Site Architecture &amp; Gap Analysis Mind Map">
+    <meta property="og:description" content="Interactive site architecture and gap-analysis mind map for f9xr.org by F9XR Team.">
+    <meta property="og:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="F9XR Team Site Architecture Mind Map">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="F9XR Team">
 
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:url" content="https://f9xr.org/f9xr-site-mindmap.html">
-<meta name="twitter:title" content="F9XR Team &mdash; Site Architecture & Gap Analysis Mind Map">
-<meta name="twitter:description" content="Interactive site architecture and gap-analysis mind map for f9xr.org by F9XR Team.">
-<meta name="twitter:image" content="https://f9xr.org/assets/og-image.webp">
-<meta name="twitter:image:alt" content="F9XR Team Site Architecture Mind Map">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-html,body{width:100%;height:100%;overflow:hidden;font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#fff;touch-action:none;user-select:none;-webkit-user-select:none}
-#bg{position:fixed;inset:0;z-index:0;background-image:radial-gradient(#d1d5db 1px,transparent 1px);background-size:28px 28px}
-#vp{position:fixed;inset:0;z-index:1;overflow:hidden}
-#world{position:absolute;left:0;top:0;transform-origin:0 0}
-#svg{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;z-index:1}
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://f9xr.org/f9xr-site-mindmap.html">
+    <meta name="twitter:title" content="F9XR Team &mdash; Site Architecture &amp; Gap Analysis Mind Map">
+    <meta name="twitter:description" content="Interactive site architecture and gap-analysis mind map for f9xr.org by F9XR Team.">
+    <meta name="twitter:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta name="twitter:image:alt" content="F9XR Team Site Architecture Mind Map">
 
-.nd{position:absolute;z-index:5;cursor:pointer;transition:filter .15s,transform .15s}
-.nd:hover{z-index:50;filter:brightness(1.02);transform:scale(1.04)}
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="shortcut icon" href="/assets/favicon.ico">
+    <link rel="manifest" href="/assets/site.webmanifest">
 
-.nd-root{width:140px;height:70px;border-radius:20px;background:linear-gradient(135deg,#1e293b,#334155);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 32px rgba(30,41,59,.25),0 0 0 3px #e2e8f0;z-index:20}
-.nd-root h2{font-size:17px;font-weight:800;color:#fff;letter-spacing:-.5px}
-.nd-root span{font-size:9px;color:#94a3b8;letter-spacing:1.5px;margin-top:2px}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap"
+            rel="stylesheet">
+    </noscript>
 
-.nd-silo{height:50px;min-width:105px;border-radius:25px;padding:0 20px;display:flex;align-items:center;gap:8px;z-index:15;box-shadow:0 4px 20px rgba(0,0,0,.12)}
-.nd-silo b{font-size:15px;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.2)}
-.nd-silo em{font-style:normal;font-size:10px;color:rgba(255,255,255,.75);background:rgba(0,0,0,.15);border-radius:10px;padding:2px 8px;font-weight:700}
+    <style>
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-.nd-pillar{min-width:150px;padding:10px 16px;background:#fff;border-radius:12px;text-align:center;z-index:12;box-shadow:0 3px 16px rgba(0,0,0,.08)}
-.nd-pillar .tag{font-size:8px;font-weight:800;letter-spacing:1px;text-transform:uppercase}
-.nd-pillar .nm{font-size:12px;font-weight:700;color:#1e293b;margin-top:3px;line-height:1.3}
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --ink: #0f172a;
+            --ink-2: #334155;
+            --muted: #475569;
+            --line: #e2e8f0;
+            --line-strong: #cbd5e1;
+            --accent: #2563eb;
+            --accent-dark: #1d4ed8;
+            --green: #15803d;
+            --green-dark: #14532d;
+            --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+            --shadow-sm: 0 2px 8px rgba(15, 23, 42, .06);
+            --shadow-md: 0 6px 18px rgba(15, 23, 42, .12);
+            --shadow-lg: 0 10px 28px rgba(15, 23, 42, .22);
+        }
 
-.nd-hub{min-width:115px;padding:10px 14px;background:#fff;border-radius:12px;text-align:center;z-index:10;box-shadow:0 3px 14px rgba(0,0,0,.07)}
-.nd-hub .nm{font-size:13px;font-weight:700}
-.nd-hub .ct{font-size:10px;color:#64748b;margin-top:2px}
-.nd-hub .lk{display:inline-block;font-size:8px;font-weight:700;padding:3px 8px;border-radius:5px;margin-top:4px}
-.nd-hub .gaps-badge{display:inline-block;font-size:8px;font-weight:700;padding:2px 7px;border-radius:5px;margin-top:3px;background:#dcfce7;color:#15803d;margin-left:3px}
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
 
-/* Existing post node */
-.nd-post{max-width:155px;padding:8px 11px;background:#fff;border-radius:10px;z-index:6;box-shadow:0 2px 10px rgba(0,0,0,.06)}
-.nd-post .row{display:flex;align-items:flex-start;gap:5px}
-.nd-post .dot{width:7px;height:7px;border-radius:50%;margin-top:3px;flex-shrink:0}
-.nd-post .nm{font-size:11px;font-weight:500;color:#1e293b;line-height:1.35}
-.nd-post .go{font-size:8px;font-weight:700;margin-top:3px;display:block}
-.nd-post .wrn{font-size:8px;color:#92400e;margin-top:3px;background:#fef3c7;padding:2px 6px;border-radius:4px;display:inline-block}
-/* Link pills on posts */
-.nd-post .link-pills{display:flex;flex-wrap:wrap;gap:2px;margin-top:4px}
-.nd-post .lp{font-size:7px;font-weight:700;padding:1px 5px;border-radius:3px;background:#eff6ff;color:#2563eb;white-space:nowrap}
+        body {
+            font-family: var(--font);
+            font-size: 14px;
+            line-height: 1.4;
+            color: var(--ink);
+            background: var(--bg);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
 
-/* GAP node &mdash; suggested new content */
-.nd-gap{max-width:155px;padding:8px 11px;border-radius:10px;z-index:6;background:#f0fdf4;border:2px dashed #22c55e80;box-shadow:0 2px 10px rgba(34,197,94,.1)}
-.nd-gap .row{display:flex;align-items:flex-start;gap:5px}
-.nd-gap .plus{width:16px;height:16px;border-radius:50%;background:#22c55e;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;line-height:1}
-.nd-gap .nm{font-size:11px;font-weight:600;color:#15803d;line-height:1.35}
-.nd-gap .kw{font-size:8px;color:#4ade80;font-family:monospace;margin-top:3px;display:block}
-.nd-gap .pri{font-size:7px;font-weight:800;padding:2px 6px;border-radius:4px;margin-top:3px;display:inline-block;text-transform:uppercase;letter-spacing:.5px}
-.nd-gap .pri-high{background:#fef2f2;color:#dc2626}
-.nd-gap .pri-med{background:#fffbeb;color:#d97706}
-.nd-gap .pri-low{background:#f0fdf4;color:#16a34a}
+        button {
+            font-family: inherit;
+        }
 
-#bar{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid #e5e7eb;padding:10px 14px}
-#bar h1{font-size:14px;font-weight:800;color:#0f172a;letter-spacing:-.3px}
-#bar p{font-size:10px;color:#64748b;line-height:1.5;margin-top:2px}
-#bar .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:5px;align-items:center}
-#bar .legend .it{display:flex;align-items:center;gap:3px;font-size:9px;color:#64748b}
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
 
-.ctrl{position:fixed;z-index:200;display:flex;gap:5px}
-.ctrl button{width:44px;height:44px;border-radius:12px;border:1.5px solid #e2e8f0;background:#fff;font-size:20px;font-weight:600;color:#334155;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(0,0,0,.06)}
-.ctrl button:active{background:#f1f5f9}
-#zCtrl{bottom:20px;right:14px;flex-direction:column}
-#zLbl{position:fixed;bottom:26px;left:14px;z-index:200;background:#fff;border:1.5px solid #e2e8f0;border-radius:8px;padding:5px 12px;font-size:11px;color:#64748b;font-weight:700;box-shadow:0 1px 6px rgba(0,0,0,.05)}
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
 
-/* Toggle for gaps */
-#gapToggle{position:fixed;top:auto;bottom:76px;right:14px;z-index:200;background:#22c55e;color:#fff;border:none;border-radius:12px;padding:8px 12px;font-size:11px;font-weight:700;cursor:pointer;box-shadow:0 3px 12px rgba(34,197,94,.3);display:flex;align-items:center;gap:5px}
-#gapToggle.off{background:#94a3b8}
-</style>
+        .skip-link {
+            position: fixed;
+            top: -64px;
+            left: 12px;
+            z-index: 500;
+            padding: 10px 16px;
+            border-radius: 10px;
+            background: var(--ink);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: top .15s ease;
+        }
+
+        .skip-link:focus {
+            top: 12px;
+        }
+
+        /* ---------- Header ---------- */
+        #bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 200;
+            padding: 12px 20px;
+            background: rgba(255, 255, 255, .94);
+            border-bottom: 1px solid var(--line);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+        }
+
+        .bar-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .bar-copy {
+            min-width: 0;
+        }
+
+        #bar h1 {
+            font-size: 18px;
+            font-weight: 800;
+            line-height: 1.25;
+            letter-spacing: -.02em;
+            color: var(--ink);
+        }
+
+        #bar .sub {
+            margin-top: 3px;
+            max-width: 82ch;
+            font-size: 13px;
+            line-height: 1.5;
+            color: var(--muted);
+        }
+
+        #gapToggle {
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            min-height: 44px;
+            padding: 0 16px;
+            border: 1.5px solid transparent;
+            border-radius: 12px;
+            background: var(--green);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 700;
+            white-space: nowrap;
+            cursor: pointer;
+            box-shadow: 0 3px 10px rgba(21, 128, 61, .25);
+            transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
+        }
+
+        #gapToggle svg {
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+        }
+
+        #gapToggle:hover {
+            background: #166534;
+        }
+
+        #gapToggle.is-off {
+            background: var(--surface);
+            color: var(--ink-2);
+            border-color: var(--line-strong);
+            box-shadow: var(--shadow-sm);
+        }
+
+        #gapToggle.is-off:hover {
+            background: #f8fafc;
+            border-color: #94a3b8;
+        }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 16px;
+            margin-top: 8px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .legend li {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.4;
+            color: var(--muted);
+        }
+
+        .swatch {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .swatch-silo {
+            width: 20px;
+            height: 11px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #075985, #5b21b6, #166534, #991b1b, #334155);
+        }
+
+        .swatch-page {
+            width: 15px;
+            height: 12px;
+            border-radius: 3px;
+            border: 1.5px solid #64748b;
+            background: #ffffff;
+        }
+
+        .swatch-gap {
+            width: 15px;
+            height: 12px;
+            border-radius: 3px;
+            border: 1.5px dashed var(--green);
+            background: #f0fdf4;
+        }
+
+        .swatch-link {
+            width: 20px;
+            height: 13px;
+            border-radius: 3px;
+            background: #eff6ff;
+            color: var(--accent-dark);
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 13px;
+        }
+
+        .swatch-warn {
+            width: 15px;
+            height: 15px;
+            border-radius: 4px;
+            background: #fef3c7;
+            color: #92400e;
+            font-size: 12px;
+            font-weight: 800;
+            line-height: 15px;
+        }
+
+        /* ---------- Canvas ---------- */
+        #mindmap {
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            outline: none;
+        }
+
+        #bg {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            background-color: var(--bg);
+            background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
+            background-size: 26px 26px;
+            pointer-events: none;
+        }
+
+        #vp {
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            overflow: hidden;
+            touch-action: none;
+            user-select: none;
+            -webkit-user-select: none;
+            overscroll-behavior: none;
+            cursor: grab;
+        }
+
+        #vp.is-dragging {
+            cursor: grabbing;
+        }
+
+        #world {
+            position: absolute;
+            left: 0;
+            top: 0;
+            transform-origin: 0 0;
+            will-change: transform;
+        }
+
+        #svg {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 1px;
+            height: 1px;
+            overflow: visible;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        #nodes {
+            position: absolute;
+            left: 0;
+            top: 0;
+            z-index: 2;
+        }
+
+        /* ---------- Nodes ---------- */
+        .nd {
+            position: absolute;
+            left: 0;
+            top: 0;
+            z-index: 5;
+            translate: -50% -50%;
+            display: flex;
+            flex-direction: column;
+            appearance: none;
+            -webkit-appearance: none;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            background: none;
+            font: inherit;
+            color: var(--ink);
+            text-align: left;
+            text-decoration: none;
+            cursor: pointer;
+            transition: scale .15s ease, box-shadow .15s ease, border-color .15s ease, background-color .15s ease;
+        }
+
+        a.nd {
+            -webkit-user-drag: none;
+        }
+
+        .nd-root .root-name,
+        .nd-root .root-sub {
+            color: inherit;
+        }
+
+        .nd:hover {
+            z-index: 50;
+        }
+
+        .nd:focus-visible {
+            z-index: 100;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+
+            .nd-root:hover,
+            .nd-silo:hover,
+            .nd-pillar:hover,
+            .nd-hub:hover,
+            .nd-post:hover {
+                scale: 1.03;
+            }
+        }
+
+        /* Root */
+        .nd-root {
+            width: 148px;
+            min-height: 64px;
+            padding: 10px 12px;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            color: #ffffff;
+            box-shadow: var(--shadow-lg), 0 0 0 3px var(--line);
+            z-index: 20;
+        }
+
+        .nd-root .root-name {
+            font-size: 18px;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -.02em;
+        }
+
+        .nd-root .root-sub {
+            margin-top: 3px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: .12em;
+            color: #cbd5e1;
+        }
+
+        /* Silo */
+        .nd-silo {
+            width: 216px;
+            min-height: 48px;
+            padding: 8px 12px 8px 16px;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            border-radius: 24px;
+            background: var(--silo, #334155);
+            color: #ffffff;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, .14);
+            z-index: 15;
+        }
+
+        .nd-silo[aria-expanded="true"] {
+            box-shadow: 0 6px 18px rgba(15, 23, 42, .16), 0 0 0 3px var(--line-strong);
+        }
+
+        .nd-silo .silo-name {
+            min-width: 0;
+            overflow: hidden;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.2;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            text-shadow: 0 1px 1px rgba(0, 0, 0, .16);
+        }
+
+        .nd-silo .silo-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+
+        .nd-silo .count {
+            padding: 5px 8px;
+            border-radius: 999px;
+            background: rgba(0, 0, 0, .24);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1;
+            white-space: nowrap;
+        }
+
+        .nd-silo .chev,
+        .nd-hub .chev {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+            transition: transform .15s ease;
+        }
+
+        .nd-silo[aria-expanded="true"] .chev,
+        .nd-hub[aria-expanded="true"] .chev {
+            transform: rotate(90deg);
+        }
+
+        /* Pillar (link) */
+        .nd-pillar {
+            width: 184px;
+            min-height: 56px;
+            padding: 8px 12px;
+            justify-content: center;
+            gap: 2px;
+            border: 2px solid var(--silo);
+            border-radius: 12px;
+            background: var(--surface);
+            box-shadow: var(--shadow-sm);
+            z-index: 12;
+        }
+
+        .nd-pillar .tag-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+        }
+
+        .nd-pillar .tag {
+            font-size: 12px;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: .05em;
+            text-transform: uppercase;
+            color: var(--silo);
+        }
+
+        .nd-pillar .ext {
+            font-size: 12px;
+            line-height: 1;
+            color: var(--silo);
+        }
+
+        .nd-pillar .nm {
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 1.3;
+            color: var(--ink);
+        }
+
+        .nd-pillar:hover {
+            background: #f8fafc;
+        }
+
+        /* Hub (branch button) */
+        .nd-hub {
+            width: 208px;
+            min-height: 52px;
+            padding: 8px 12px;
+            gap: 2px;
+            border: 1px solid var(--line-strong);
+            border-left: 5px solid var(--silo);
+            border-radius: 12px;
+            background: var(--surface);
+            box-shadow: var(--shadow-sm);
+            z-index: 10;
+        }
+
+        .nd-hub:hover {
+            border-color: var(--silo);
+            border-left-color: var(--silo);
+        }
+
+        .nd-hub .hub-name {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.25;
+            color: var(--silo);
+        }
+
+        .nd-hub .chev {
+            color: var(--muted);
+        }
+
+        .nd-hub .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4px 6px;
+            margin-top: 2px;
+        }
+
+        .nd-hub .ct {
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.35;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        .nd-hub .lk {
+            padding: 2px 6px;
+            border-radius: 6px;
+            background: #f1f5f9;
+            background: color-mix(in srgb, var(--silo) 8%, #ffffff);
+            color: var(--silo);
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        .nd-hub .gaps-badge {
+            padding: 2px 6px;
+            border-radius: 6px;
+            background: #dcfce7;
+            color: #166534;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1.35;
+            white-space: nowrap;
+        }
+
+        /* Existing page (link) */
+        .nd-post {
+            width: 240px;
+            min-height: 48px;
+            padding: 8px 10px 8px 12px;
+            gap: 4px;
+            border: 1px solid var(--line-strong);
+            border-left: 4px solid var(--silo);
+            border-radius: 10px;
+            background: var(--surface);
+            box-shadow: 0 2px 8px rgba(15, 23, 42, .05);
+            z-index: 6;
+        }
+
+        .nd-post:hover {
+            border-color: var(--silo);
+            box-shadow: 0 6px 16px rgba(15, 23, 42, .1);
+        }
+
+        .nd-post.is-warn {
+            background: #fffbeb;
+            border-color: #f59e0b;
+            border-left-color: var(--silo);
+        }
+
+        .nd-post.is-warn:hover {
+            border-color: #b45309;
+            border-left-color: var(--silo);
+        }
+
+        .nd-post .nm {
+            font-size: 13px;
+            font-weight: 600;
+            line-height: 1.35;
+            color: var(--ink);
+        }
+
+        .nd-post .wrn {
+            padding: 4px 6px;
+            border-radius: 6px;
+            background: #fef3c7;
+            color: #78350f;
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.35;
+        }
+
+        .nd-post .wrn b {
+            font-weight: 800;
+        }
+
+        .nd-post .link-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .nd-post .lp {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            max-width: 100%;
+            padding: 2px 6px;
+            border-radius: 5px;
+            background: #eff6ff;
+            color: var(--accent-dark);
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 1.35;
+            overflow-wrap: anywhere;
+        }
+
+        .nd-post .go {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            margin-top: 1px;
+            color: var(--accent-dark);
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        /* Suggested gap (static card) */
+        .nd-gap {
+            width: 240px;
+            min-height: 48px;
+            padding: 8px 10px;
+            gap: 4px;
+            border: 2px dashed var(--green);
+            border-radius: 10px;
+            background: #f0fdf4;
+            box-shadow: var(--shadow-sm);
+            cursor: default;
+            z-index: 6;
+        }
+
+        .nd-gap .row {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .nd-gap .plus {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+            border-radius: 50%;
+            background: var(--green);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .nd-gap .nm {
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--green-dark);
+        }
+
+        .nd-gap .kw {
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.35;
+            color: #166534;
+            overflow-wrap: anywhere;
+        }
+
+        .nd-gap .kw b {
+            font-weight: 800;
+        }
+
+        .nd-gap .pri {
+            align-self: flex-start;
+            padding: 2px 7px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: 800;
+            line-height: 1.3;
+            letter-spacing: .03em;
+            text-transform: uppercase;
+        }
+
+        .pri-high {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .pri-med {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .pri-low {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        /* ---------- Controls ---------- */
+        #zoomBar {
+            position: fixed;
+            left: 50%;
+            bottom: 14px;
+            z-index: 210;
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            padding: 5px;
+            transform: translateX(-50%);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: rgba(255, 255, 255, .96);
+            box-shadow: 0 6px 24px rgba(15, 23, 42, .12);
+            -webkit-backdrop-filter: blur(8px);
+            backdrop-filter: blur(8px);
+        }
+
+        #zoomBar button {
+            width: 44px;
+            height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 0;
+            border-radius: 11px;
+            background: transparent;
+            color: var(--ink-2);
+            cursor: pointer;
+            transition: background-color .15s ease, color .15s ease;
+        }
+
+        #zoomBar button:hover {
+            background: #f1f5f9;
+            color: var(--ink);
+        }
+
+        #zoomBar button:active {
+            background: #e2e8f0;
+        }
+
+        #zoomBar svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        #zLbl {
+            min-width: 52px;
+            padding: 0 4px;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            color: var(--muted);
+        }
+
+        .noscript {
+            position: fixed;
+            left: 50%;
+            bottom: 84px;
+            z-index: 220;
+            width: min(92vw, 460px);
+            padding: 12px 16px;
+            transform: translateX(-50%);
+            border: 1px solid var(--line-strong);
+            border-radius: 12px;
+            background: var(--surface);
+            box-shadow: var(--shadow-md);
+            color: var(--ink-2);
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .noscript a {
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        @media (max-width: 720px) {
+            #bar {
+                padding: 10px 12px;
+            }
+
+            .bar-row {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            #bar h1 {
+                font-size: 16px;
+            }
+
+            #bar .sub {
+                font-size: 12px;
+            }
+
+            #gapToggle {
+                padding: 0 14px;
+            }
+
+            .legend {
+                gap: 4px 12px;
+                margin-top: 6px;
+            }
+
+            #zoomBar {
+                bottom: 10px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .001ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .001ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        @media (forced-colors: active) {
+
+            .nd-root,
+            .nd-silo,
+            .nd-pillar,
+            .nd-hub,
+            .nd-post,
+            .nd-gap {
+                border: 1px solid CanvasText !important;
+                box-shadow: none !important;
+            }
+
+            .nd-silo,
+            #gapToggle {
+                background: ButtonFace !important;
+                color: ButtonText !important;
+                border-color: ButtonText !important;
+            }
+
+            .nd-silo .silo-name,
+            .nd-silo .count {
+                color: ButtonText !important;
+                text-shadow: none;
+                background: transparent;
+            }
+
+            .nd-silo .count {
+                border: 1px solid ButtonText;
+            }
+
+            .nd-gap {
+                border-style: dashed !important;
+            }
+
+            .swatch {
+                border: 1px solid CanvasText;
+            }
+        }
+    </style>
 </head>
+
 <body>
-<div id="bg"></div>
+    <a class="skip-link" href="#mindmap">Skip to mind map</a>
 
-<div id="bar">
-  <h1>f9xr.org &mdash; Site Architecture + Gap Analysis</h1>
-  <p>Tap <b>silo</b> &rarr; branches &middot; Tap <b>hub</b> &rarr; posts + suggested gaps &middot; Tap <b>post</b> &rarr; open page</p>
-  <div class="legend">
-    <div class="it"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#7c3aed"></span> Existing</div>
-    <div class="it"><span style="display:inline-block;width:10px;height:10px;border-radius:5px;border:2px dashed #22c55e;background:#f0fdf4"></span> <b style="color:#15803d">NEW Gap</b></div>
-    <div class="it"><span style="display:inline-block;width:14px;height:9px;border-radius:3px;background:#eff6ff;font-size:6px;color:#2563eb;text-align:center;line-height:9px;font-weight:700">&rarr;</span> Link targets</div>
-    <div class="it"><span style="color:#f59e0b;font-weight:700">⚠</span> URL issue</div>
-  </div>
-</div>
+    <header id="bar">
+        <div class="bar-row">
+            <div class="bar-copy">
+                <h1>f9xr.org &mdash; Site Architecture &amp; Gap Analysis</h1>
+                <p class="sub">Select a silo to reveal its branches, then a branch to show pages and suggested gaps.
+                    Open any page card to visit it. Drag or use arrow keys to pan; scroll, pinch, or use + / - to zoom.</p>
+            </div>
+            <button id="gapToggle" type="button" aria-pressed="true" title="Toggle suggested gap cards">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path fill="currentColor"
+                        d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Zm7 12l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z" />
+                </svg>
+                <span id="gapToggleLabel">Gaps shown</span>
+            </button>
+        </div>
+        <ul class="legend" aria-label="Map legend">
+            <li><span class="swatch swatch-silo" aria-hidden="true"></span>Silo (select to expand)</li>
+            <li><span class="swatch swatch-page" aria-hidden="true"></span>Branch / page</li>
+            <li><span class="swatch swatch-gap" aria-hidden="true"></span>Suggested gap</li>
+            <li><span class="swatch swatch-link" aria-hidden="true">&rarr;</span>Link target</li>
+            <li><span class="swatch swatch-warn" aria-hidden="true">!</span>Inbound-link note</li>
+        </ul>
+    </header>
 
-<div id="vp"><div id="world"><svg id="svg"></svg></div></div>
+    <main id="mindmap" tabindex="-1" aria-describedby="map-help">
+        <div id="bg" aria-hidden="true"></div>
+        <div id="vp">
+            <div id="world">
+                <svg id="svg" aria-hidden="true" focusable="false"></svg>
+                <div id="nodes"></div>
+            </div>
+        </div>
 
-<div class="ctrl" id="zCtrl">
-  <button onclick="Z(1)">+</button>
-  <button onclick="Z(-1)">−</button>
-  <button onclick="RESET()">↺</button>
-</div>
-<div id="zLbl">42%</div>
-<button id="gapToggle" onclick="toggleGaps()">✦ Gaps ON</button>
+        <p id="map-help" class="sr-only">
+            Interactive site architecture map. Use Tab to move through silos, branches, and page links. Press Enter or
+            Space on a silo or branch to expand or collapse it. Press Enter on a page link to open it in a new tab.
+            Drag or use the arrow keys to pan, use plus and minus to zoom, and press 0 to fit the map to the screen.
+        </p>
 
-<script>
-const B="https://f9xr.org";
-let showGaps=true;
+        <div id="zoomBar" role="group" aria-label="Map view controls">
+            <button type="button" id="zoomOut" aria-label="Zoom out" title="Zoom out (-)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    aria-hidden="true" focusable="false">
+                    <path d="M5 12h14" />
+                </svg>
+            </button>
+            <output id="zLbl" aria-label="Zoom level">100%</output>
+            <button type="button" id="zoomIn" aria-label="Zoom in" title="Zoom in (+)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    aria-hidden="true" focusable="false">
+                    <path d="M12 5v14M5 12h14" />
+                </svg>
+            </button>
+            <button type="button" id="fitBtn" aria-label="Fit map to screen" title="Fit map to screen (0)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5" />
+                </svg>
+            </button>
+            <button type="button" id="resetBtn" aria-label="Reset map and collapse branches"
+                title="Reset map">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M3 12a9 9 0 1 0 2.64-6.36" />
+                    <path d="M3 4v5h5" />
+                </svg>
+            </button>
+        </div>
 
-const SL=[
-{id:"about",n:"About",c:"#0284c7",p:{t:"About F9XR Team",u:"/pages/about.html"},b:[
-{h:"Team & Values",lk:"\u2192 About + Home",ps:[
-{t:"Expert Bio",u:"/pages/expert-bio.html",ln:["About Pillar","Contact"]},
-{t:"Corporate Social Responsibility",u:"/pages/corporate-social-responsibility.html",ln:["About Pillar","Legals"],w:"Added to sitemap 08-2026"},
-],gaps:[
-{t:"Meet the Team Page",kw:"f9xr team members",pri:"high"},
-{t:"Our Process / Methodology Page",kw:"f9xr working process",pri:"med"},
-{t:"Careers / Join F9XR",kw:"f9xr careers",pri:"low"},
-]},
-{h:"Engage",lk:"\u2192 About + Home",ps:[
-{t:"Contact",u:"/pages/contact.html",ln:["About Pillar","Services Pillar"]},
-{t:"Partners",u:"/pages/partners.html",ln:["About Pillar","Announcements"]},
-],gaps:[
-{t:"Client Testimonials Page",kw:"f9xr client reviews",pri:"high"},
-{t:"Request a Free Audit",kw:"free website audit request",pri:"high"},
-]},
-]},
+        <div id="sr-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 
-{id:"services",n:"Services",c:"#7c3aed",p:{t:"Digital Services",u:"/pages/services.html"},b:[
-{h:"Overview",lk:"\u2192 Services Pillar",ps:[
-{t:"Services Index",u:"/pages/services.html",ln:["Services Pillar"]},
-],gaps:[
-{t:"Service Pricing Guide",kw:"f9xr service pricing",pri:"med"},
-]},
-{h:"Web & Local SEO",lk:"\u2192 Services Pillar + Tools",ps:[
-{t:"Website Rentals",u:"/services/website-rentals.html",ln:["Services Pillar","Website Cost Tool"]},
-{t:"Google Business Optimization",u:"/services/google-business-optimization.html",ln:["Services Pillar","GBP Checker"]},
-{t:"AI Visibility Optimization",u:"/services/ai-visibility-optimization.html",ln:["Services Pillar","SEO Auditor Case Study"]},
-{t:"Data Management",u:"/services/data-management.html",ln:["Services Pillar"]},
-],gaps:[
-{t:"Local SEO Case Study",kw:"local seo results f9xr",pri:"high"},
-{t:"E-commerce Development Service",kw:"ecommerce website design",pri:"med"},
-]},
-{h:"Growth & Brand",lk:"\u2192 Services Pillar",ps:[
-{t:"Social Media Posting",u:"/services/social-media-posting.html",ln:["Services Pillar","Hashtag Tool"]},
-{t:"Talent & Brand Management",u:"/services/talent-brand-management.html",ln:["Services Pillar"],w:"Orphan \u2014 only sitemap link"},
-{t:"Indian Professionals",u:"/services/indian-professionals.html",ln:["Services Pillar","Freelancer Quote"]},
-{t:"We Do For You",u:"/services/we-do-for-you.html",ln:["Services Pillar","Directories Silo"]},
-],gaps:[
-{t:"Content Marketing Service",kw:"content writing service",pri:"med"},
-{t:"Reputation Management Service",kw:"online reputation management",pri:"med"},
-]},
-{h:"Automation",lk:"\u2192 Services Pillar",ps:[
-{t:"Discord Bot Development",u:"/services/discord-bot-development.html",ln:["Services Pillar"]},
-{t:"Telegram Bot Development",u:"/services/telegram-bot-development.html",ln:["Services Pillar"]},
-],gaps:[
-{t:"AI Chatbot Service",kw:"ai chatbot for business",pri:"high"},
-{t:"WhatsApp Bot Service",kw:"whatsapp bot for business",pri:"med"},
-]},
-]},
+        <noscript>
+            <div class="noscript">This interactive map needs JavaScript. You can browse every page in the
+                <a href="/pages/sitemap.html">HTML sitemap</a>.</div>
+        </noscript>
+    </main>
 
-{id:"showcase",n:"Showcase",c:"#16a34a",p:{t:"Portfolio",u:"/pages/portfolio.html"},b:[
-{h:"Projects",lk:"\u2192 Showcase + About",ps:[
-{t:"Projects Gallery",u:"/pages/projects.html",ln:["Showcase Pillar","Contact"]},
-],gaps:[
-{t:"Client Success Metrics Page",kw:"f9xr portfolio results",pri:"med"},
-]},
-]},
+    <script>
+        (function () {
+            'use strict';
 
-{id:"cases",n:"Case Studies",c:"#ea580c",p:{t:"Case Studies Index",u:"/case-studies/index.html"},b:[
-{h:"SEO & Audits",lk:"\u2192 Case Studies + Services",ps:[
-{t:"SEO Codebase Auditor Skill",u:"/case-studies/seo-audit-report-skill.html",ln:["Case Studies Pillar","Skill Listing Directory","AI Visibility Service"]},
-],gaps:[
-{t:"Local Business SEO Case Study",kw:"local seo case study",pri:"high"},
-]},
-{h:"Dashboards",lk:"\u2192 Case Studies + Projects",ps:[
-{t:"SkyLimit AR Dashboard",u:"/case-studies/skylimit-ar-dashboard.html",ln:["Case Studies Pillar","Projects"]},
-],gaps:[
-{t:"E-commerce Case Study",kw:"ecommerce project case study",pri:"med"},
-]},
-]},
+            var BASE = 'https://f9xr.org';
 
-{id:"tools",n:"Tools",c:"#dc2626",p:{t:"Tools Index",u:"/tools/index.html"},b:[
-{h:"Estimators & Quotes",lk:"\u2192 Tools + Services",ps:[
-{t:"Website Cost",u:"/tools/website-cost.html",ln:["Website Rentals Service"]},
-{t:"Redesign Calculator",u:"/tools/redesign-calculator.html",ln:["Services Pillar"]},
-{t:"Marketing Budget",u:"/tools/marketing-budget.html",ln:["Services Pillar"]},
-{t:"Freelancer Quote",u:"/tools/freelancer-quote.html",ln:["Contact","Indian Professionals"]},
-],gaps:[
-{t:"SEO Cost Calculator",kw:"seo pricing calculator",pri:"high"},
-]},
-{h:"SEO Checkers",lk:"\u2192 Tools + Local SEO",ps:[
-{t:"Local SEO Score",u:"/tools/local-seo-score.html",ln:["GBP Optimization Service"]},
-{t:"GBP Checker",u:"/tools/gbp-checker.html",ln:["GBP Optimization Service"]},
-{t:"Digital Presence",u:"/tools/digital-presence.html",ln:["Services Pillar"]},
-],gaps:[
-{t:"Website Speed Test Tool",kw:"free website speed test",pri:"med"},
-{t:"Backlink Checker Tool",kw:"free backlink checker",pri:"med"},
-]},
-{h:"Content",lk:"\u2192 Tools + Social Media",ps:[
-{t:"Hashtag Generator",u:"/tools/hashtag-generator.html",ln:["Social Media Posting Service"]},
-],gaps:[
-{t:"Keyword Research Tool",kw:"free keyword tool",pri:"med"},
-]},
-]},
+            /* Site architecture mapped against sitemap.xml (Dec 2026). */
+            var DATA = [
+                {
+                    id: 'about', name: 'About', color: '#075985',
+                    pillar: { title: 'About F9XR Team', url: '/pages/about.html' },
+                    branches: [
+                        {
+                            name: 'Team & Story', links: 'About + Home',
+                            posts: [
+                                { title: 'Expert Bio', url: '/pages/expert-bio.html', links: ['About Pillar', 'Contact'] },
+                                { title: 'Why Choose F9XR', url: '/pages/why-us.html', links: ['About Pillar', 'Packages'] },
+                                {
+                                    title: 'Corporate Social Responsibility', url: '/pages/corporate-social-responsibility.html',
+                                    links: ['About Pillar', 'Legals'], warn: 'Only 1 inbound link (About); added to sitemap Aug 2026'
+                                },
+                                {
+                                    title: 'Publications & Press', url: '/pages/publications.html',
+                                    links: ['Content Creation', 'Services Pillar'], warn: 'Only 1 inbound link (Content Creation service)'
+                                }
+                            ],
+                            gaps: [
+                                { title: 'Meet the Team Page', kw: 'f9xr team members', pri: 'high' },
+                                { title: 'Our Process / Methodology Page', kw: 'f9xr working process', pri: 'med' },
+                                { title: 'Careers / Join F9XR', kw: 'f9xr careers', pri: 'low' }
+                            ]
+                        },
+                        {
+                            name: 'Engage', links: 'About + Home',
+                            posts: [
+                                { title: 'Contact', url: '/pages/contact.html', links: ['About Pillar', 'Services Pillar'] },
+                                { title: 'Partners', url: '/pages/partners.html', links: ['About Pillar', 'Announcements'] },
+                                { title: 'HTML Sitemap', url: '/pages/sitemap.html', links: ['Home'] }
+                            ],
+                            gaps: [
+                                { title: 'Client Testimonials Page', kw: 'f9xr client reviews', pri: 'high' },
+                                { title: 'Request a Free Audit', kw: 'free website audit request', pri: 'high' }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: 'services', name: 'Services', color: '#5b21b6',
+                    pillar: { title: 'Digital Services', url: '/pages/services.html' },
+                    branches: [
+                        {
+                            name: 'Web & Local SEO', links: 'Services Pillar + Tools',
+                            posts: [
+                                { title: 'Website Rentals', url: '/services/website-rentals.html', links: ['Services Pillar', 'Website Cost Tool'] },
+                                { title: 'Google Business Optimization', url: '/services/google-business-optimization.html', links: ['Services Pillar', 'GBP Checker'] },
+                                {
+                                    title: 'Local AI Map & Voice Optimization', url: '/services/local-ai-map-voice-optimization.html',
+                                    links: ['Services Pillar', 'Local SEO Score'], warn: 'Only 1 inbound link (Services index)'
+                                },
+                                { title: 'AI Visibility Optimization', url: '/services/ai-visibility-optimization.html', links: ['Services Pillar', 'SEO Auditor Case Study'] },
+                                {
+                                    title: 'Audit & Scorecard Intelligence Report', url: '/services/audit-scorecard-intelligence-report.html',
+                                    links: ['Services Pillar', 'Contact'], warn: 'Only 1 inbound link (Services index)'
+                                },
+                                { title: 'Data Management', url: '/services/data-management.html', links: ['Services Pillar'] }
+                            ],
+                            gaps: [
+                                { title: 'Local SEO Case Study', kw: 'local seo results f9xr', pri: 'high' },
+                                { title: 'E-commerce Development Service', kw: 'ecommerce website design', pri: 'med' }
+                            ]
+                        },
+                        {
+                            name: 'Growth & Brand', links: 'Services Pillar',
+                            posts: [
+                                { title: 'Social Media Posting', url: '/services/social-media-posting.html', links: ['Services Pillar', 'Hashtag Tool'] },
+                                { title: 'Talent & Brand Management', url: '/services/talent-brand-management.html', links: ['Services Pillar'] },
+                                { title: 'Indian Professionals', url: '/services/indian-professionals.html', links: ['Services Pillar', 'Freelancer Quote'] },
+                                { title: 'We Do For You', url: '/services/we-do-for-you.html', links: ['Services Pillar', 'Directories Silo'] }
+                            ],
+                            gaps: [
+                                { title: 'Reputation Management Service', kw: 'online reputation management', pri: 'med' }
+                            ]
+                        },
+                        {
+                            name: 'Content & Media', links: 'Services Pillar + Tools',
+                            posts: [
+                                {
+                                    title: 'Content Creation & Editorial Operations', url: '/services/content-creation-editorial-operations.html',
+                                    links: ['Services Pillar', 'Publications']
+                                },
+                                { title: 'Short-Form Video Clipping', url: '/services/clipping-service.html', links: ['Services Pillar', 'Social Media Posting'] }
+                            ],
+                            gaps: []
+                        },
+                        {
+                            name: 'Automation & Build', links: 'Services Pillar',
+                            posts: [
+                                { title: 'Discord Bot Development', url: '/services/discord-bot-development.html', links: ['Services Pillar'] },
+                                { title: 'Telegram Bot Development', url: '/services/telegram-bot-development.html', links: ['Services Pillar'] },
+                                { title: 'Mini Games Development', url: '/services/mini-games-development.html', links: ['Services Pillar', 'Projects'] }
+                            ],
+                            gaps: [
+                                { title: 'AI Chatbot Service', kw: 'ai chatbot for business', pri: 'high' },
+                                { title: 'WhatsApp Bot Service', kw: 'whatsapp bot for business', pri: 'med' }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: 'showcase', name: 'Showcase', color: '#166534',
+                    pillar: { title: 'Portfolio', url: '/pages/portfolio.html' },
+                    branches: [
+                        {
+                            name: 'Projects', links: 'Showcase + About',
+                            posts: [
+                                { title: 'Projects Gallery', url: '/pages/projects.html', links: ['Showcase Pillar', 'Contact'] }
+                            ],
+                            gaps: [
+                                { title: 'Client Success Metrics Page', kw: 'f9xr portfolio results', pri: 'med' }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: 'cases', name: 'Case Studies', color: '#9a3412',
+                    pillar: { title: 'Case Studies Index', url: '/case-studies/index.html' },
+                    branches: [
+                        {
+                            name: 'SEO & Audits', links: 'Case Studies + Services',
+                            posts: [
+                                {
+                                    title: 'SEO Codebase Auditor Skill', url: '/case-studies/seo-audit-report-skill.html',
+                                    links: ['Case Studies Pillar', 'Skill Listing Directory', 'AI Visibility Service']
+                                }
+                            ],
+                            gaps: [
+                                { title: 'Local Business SEO Case Study', kw: 'local seo case study', pri: 'high' }
+                            ]
+                        },
+                        {
+                            name: 'Dashboards', links: 'Case Studies + Projects',
+                            posts: [
+                                { title: 'SkyLimit AR Dashboard', url: '/case-studies/skylimit-ar-dashboard.html', links: ['Case Studies Pillar', 'Projects'] }
+                            ],
+                            gaps: [
+                                { title: 'E-commerce Case Study', kw: 'ecommerce project case study', pri: 'med' }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: 'tools', name: 'Tools', color: '#991b1b',
+                    pillar: { title: 'Tools Index', url: '/tools/index.html' },
+                    branches: [
+                        {
+                            name: 'Estimators & Quotes', links: 'Tools + Services',
+                            posts: [
+                                { title: 'Website Cost', url: '/tools/website-cost.html', links: ['Website Rentals Service'] },
+                                { title: 'Redesign Calculator', url: '/tools/redesign-calculator.html', links: ['Services Pillar'] },
+                                { title: 'Marketing Budget', url: '/tools/marketing-budget.html', links: ['Services Pillar'] },
+                                { title: 'Freelancer Quote', url: '/tools/freelancer-quote.html', links: ['Contact', 'Indian Professionals'] }
+                            ],
+                            gaps: [
+                                { title: 'SEO Cost Calculator', kw: 'seo pricing calculator', pri: 'high' }
+                            ]
+                        },
+                        {
+                            name: 'SEO Checkers', links: 'Tools + Local SEO',
+                            posts: [
+                                { title: 'Local SEO Score', url: '/tools/local-seo-score.html', links: ['GBP Optimization Service'] },
+                                { title: 'GBP Checker', url: '/tools/gbp-checker.html', links: ['GBP Optimization Service'] },
+                                { title: 'Digital Presence', url: '/tools/digital-presence.html', links: ['Services Pillar'] }
+                            ],
+                            gaps: [
+                                { title: 'Website Speed Test Tool', kw: 'free website speed test', pri: 'med' },
+                                { title: 'Backlink Checker Tool', kw: 'free backlink checker', pri: 'med' }
+                            ]
+                        },
+                        {
+                            name: 'Content', links: 'Tools + Social Media',
+                            posts: [
+                                { title: 'Hashtag Generator', url: '/tools/hashtag-generator.html', links: ['Social Media Posting Service'] }
+                            ],
+                            gaps: [
+                                { title: 'Keyword Research Tool', kw: 'free keyword tool', pri: 'med' }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: 'packages', name: 'Packages', color: '#3730a3',
+                    pillar: { title: 'Growth Packages', url: '/packages/index.html' },
+                    branches: [
+                        {
+                            name: 'Plans', links: 'Packages + Services',
+                            posts: [
+                                { title: 'Small Business', url: '/packages/small-business.html', links: ['Packages Pillar', 'Services Pillar'] },
+                                { title: 'Manufacturers', url: '/packages/manufacturers.html', links: ['Packages Pillar', 'Services Pillar'] }
+                            ],
+                            gaps: [
+                                { title: 'Enterprise Packages Page', kw: 'enterprise web design packages', pri: 'med' }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: 'dirs', name: 'Directories', color: '#115e59',
+                    pillar: { title: 'Directories Index', url: '/directories/index.html' },
+                    branches: [
+                        {
+                            name: 'Backlinks', links: 'Directories + We Do For You',
+                            posts: [
+                                { title: 'Free Backlink Creation Sites', url: '/directories/free-backlink-creation-sites.html', links: ['We Do For You Service'] },
+                                { title: 'Forum Posting Sites', url: '/directories/forum-posting-sites.html', links: ['We Do For You Service'] },
+                                { title: 'Web 2.0 Submission Sites', url: '/directories/web2-submission-sites.html', links: ['We Do For You Service'] }
+                            ],
+                            gaps: [
+                                { title: 'Guest Posting Sites', kw: 'guest posting sites list', pri: 'high' }
+                            ]
+                        },
+                        {
+                            name: 'Listings & Portals', links: 'Directories + Local SEO',
+                            posts: [
+                                { title: 'Business Listing Sites', url: '/directories/business-listing-sites.html', links: ['GBP Optimization Service'] },
+                                { title: 'PDF Submission Portals', url: '/directories/pdf-submission-portals.html', links: ['We Do For You Service'] },
+                                { title: 'Product Launch Directories', url: '/directories/product-launch-directories.html', links: ['We Do For You Service'] },
+                                { title: 'Project Submission Sites', url: '/directories/project-submission-sites.html', links: ['We Do For You Service'] }
+                            ],
+                            gaps: [
+                                { title: 'Niche Directory List', kw: 'niche directories list', pri: 'low' }
+                            ]
+                        },
+                        {
+                            name: 'Skills & AI Tools', links: 'Directories + AI Services',
+                            posts: [
+                                { title: 'Skill Listing Directory', url: '/directories/skill-listing-directory.html', links: ['SEO Auditor Case Study'] },
+                                { title: 'AI Tools Directory', url: '/directories/ai-tools.html', links: ['AI Visibility Service', 'Skill Listing Directory'] }
+                            ],
+                            gaps: []
+                        }
+                    ]
+                },
+                {
+                    id: 'news', name: 'Announcements', color: '#9d174d',
+                    pillar: { title: 'Announcements Index', url: '/announcements/index.html' },
+                    branches: [
+                        {
+                            name: 'News', links: 'Announcements + Partners',
+                            posts: [
+                                { title: 'SponsorLanes Partnership', url: '/announcements/f9xr-sponsorlanes-partnership.html', links: ['Partners'] },
+                                {
+                                    title: 'SEO Codebase Auditor Skill Launch', url: '/announcements/f9xr-launches-seo-codebase-auditor-skill.html',
+                                    links: ['SEO Auditor Case Study', 'Skill Listing Directory']
+                                }
+                            ],
+                            gaps: [
+                                { title: 'More Product Launch Announcements', kw: 'f9xr announcements', pri: 'low' }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    id: 'legal', name: 'Legals', color: '#334155',
+                    pillar: { title: 'Terms of Service', url: '/legals/terms.html' },
+                    branches: [
+                        {
+                            name: 'Policies', links: 'Legals + Contact',
+                            posts: [
+                                { title: 'Privacy Policy', url: '/legals/privacy.html', links: ['Terms'] },
+                                { title: 'Refund Policy', url: '/legals/refund.html', links: ['Terms', 'Contact'] },
+                                { title: 'Shipping Policy', url: '/legals/shipping.html', links: ['Terms', 'Contact'] }
+                            ],
+                            gaps: [
+                                { title: 'Cookie Policy', kw: 'f9xr cookie policy', pri: 'low' },
+                                { title: 'Accessibility Statement', kw: 'f9xr accessibility statement', pri: 'low' }
+                            ]
+                        },
+                        {
+                            name: 'Agreements', links: 'Legals + Contact',
+                            posts: [
+                                { title: 'Client Agreement', url: '/legals/agreement.html', links: ['Terms'] },
+                                { title: 'Freelancer Terms', url: '/legals/freelancer.html', links: ['Terms', 'Freelancer Quote Tool'] }
+                            ],
+                            gaps: []
+                        }
+                    ]
+                }
+            ];
 
-{id:"dirs",n:"Directories",c:"#0d9488",p:{t:"Directories Index",u:"/directories/index.html"},b:[
-{h:"Backlinks",lk:"\u2192 Directories + We Do For You",ps:[
-{t:"Free Backlink Creation Sites",u:"/directories/free-backlink-creation-sites.html",ln:["We Do For You Service"]},
-{t:"Forum Posting Sites",u:"/directories/forum-posting-sites.html",ln:["We Do For You Service"]},
-{t:"Web 2.0 Submission Sites",u:"/directories/web2-submission-sites.html",ln:["We Do For You Service"]},
-],gaps:[
-{t:"Guest Posting Sites",kw:"guest posting sites list",pri:"high"},
-]},
-{h:"Listings & Portals",lk:"\u2192 Directories + Local SEO",ps:[
-{t:"Business Listing Sites",u:"/directories/business-listing-sites.html",ln:["GBP Optimization Service"]},
-{t:"PDF Submission Portals",u:"/directories/pdf-submission-portals.html",ln:["We Do For You Service"]},
-{t:"Product Launch Directories",u:"/directories/product-launch-directories.html",ln:["We Do For You Service"]},
-{t:"Project Submission Sites",u:"/directories/project-submission-sites.html",ln:["We Do For You Service"]},
-],gaps:[
-{t:"Niche Directory List",kw:"niche directories list",pri:"low"},
-]},
-{h:"Skills",lk:"\u2192 Directories + AI Services",ps:[
-{t:"Skill Listing Directory",u:"/directories/skill-listing-directory.html",ln:["SEO Auditor Case Study"]},
-],gaps:[
-{t:"AI Tool Directories List",kw:"ai tool submission sites",pri:"med"},
-]},
-]},
+            var CHEV = '<svg class="chev" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+            var COL_WIDTH = { root: 148, silo: 216, pillar: 184, hub: 208, post: 240, gap: 240 };
+            var MIN_ZOOM = 0.15;
+            var MAX_ZOOM = 2.5;
+            var FIT_MAX_ZOOM = 1.2;
+            /* Auto-fit never shrinks nodes below a readable, 24px-target size. */
+            var FIT_MIN_ZOOM = 0.55;
+            var currentFitFloor = FIT_MIN_ZOOM;
+            var DEFAULT_EXPANDED = window.innerWidth >= 760 ? ['services'] : [];
 
-{id:"news",n:"Announcements",c:"#db2777",p:{t:"Announcements Index",u:"/announcements/index.html"},b:[
-{h:"News",lk:"\u2192 Announcements + Partners",ps:[
-{t:"SponsorLanes Partnership",u:"/announcements/f9xr-sponsorlanes-partnership.html",ln:["Partners"],w:"Low inbound links"},
-{t:"SEO Codebase Auditor Skill Launch",u:"/announcements/f9xr-launches-seo-codebase-auditor-skill.html",ln:["SEO Auditor Case Study","Skill Listing Directory"]},
-],gaps:[
-{t:"More Product Launch Announcements",kw:"f9xr announcements",pri:"low"},
-]},
-]},
+            var vp = document.getElementById('vp');
+            var world = document.getElementById('world');
+            var svg = document.getElementById('svg');
+            var nodesLayer = document.getElementById('nodes');
+            var bar = document.getElementById('bar');
+            var zoomBar = document.getElementById('zoomBar');
+            var zLbl = document.getElementById('zLbl');
+            var statusEl = document.getElementById('sr-status');
+            var gapBtn = document.getElementById('gapToggle');
+            var gapLabel = document.getElementById('gapToggleLabel');
 
-{id:"legal",n:"Legals",c:"#475569",p:{t:"Terms of Service",u:"/legals/terms.html"},b:[
-{h:"Policies",lk:"\u2192 Legals + Contact",ps:[
-{t:"Privacy Policy",u:"/legals/privacy.html",ln:["Terms"]},
-{t:"Refund Policy",u:"/legals/refund.html",ln:["Terms","Contact"]},
-{t:"Shipping Policy",u:"/legals/shipping.html",ln:["Terms","Contact"]},
-],gaps:[
-{t:"Cookie Policy",kw:"f9xr cookie policy",pri:"low"},
-{t:"Accessibility Statement",kw:"f9xr accessibility statement",pri:"low"},
-]},
-{h:"Agreements",lk:"\u2192 Legals + Contact",ps:[
-{t:"Client Agreement",u:"/legals/agreement.html",ln:["Terms"]},
-{t:"Freelancer Terms",u:"/legals/freelancer.html",ln:["Terms","Freelancer Quote Tool"]},
-],gaps:[
-]},
-]},
-];
+            var state = {
+                expandedSilos: new Set(DEFAULT_EXPANDED),
+                expandedHubs: new Set(),
+                showGaps: true
+            };
 
-// ═══════ ENGINE ═══════
-let exS=new Set(["services"]),exH=new Set(),nPos={},edgeArr=[],chMap={};
-let pan={x:0,y:0},zm=0.42,drag=null,moved=0,pinchD=0,pinchZ=0;
-const R1=370,R2=280,R3=190;
-const svgEl=document.getElementById('svg'),world=document.getElementById('world');
-const OFF={root:[-70,-35],silo:[-56,-25],pillar:[-80,-32],hub:[-62,-38],post:[-75,-28],gap:[-75,-28]};
+            var zm = 1;
+            var pan = { x: 0, y: 0 };
+            var tree = null;
+            var visibleNodes = [];
+            var nodeById = new Map();
+            var userMoved = false;
+            var activePointers = new Map();
+            var drag = null;
+            var pinch = null;
+            var suppressClick = false;
+            var announceTimer = 0;
+            var totalGaps = DATA.reduce(function (sum, silo) {
+                return sum + silo.branches.reduce(function (acc, branch) {
+                    return acc + (branch.gaps ? branch.gaps.length : 0);
+                }, 0);
+            }, 0);
 
-function allItems(hub){return [...hub.ps,...(showGaps&&hub.gaps?hub.gaps.map(g=>({...g,isGap:true})):[])]}
+            function esc(value) {
+                return String(value).replace(/[&<>"']/g, function (ch) {
+                    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+                });
+            }
 
-function layout(){
-  const p={},e=[],ch={};
-  p.root=nPos.root||{x:0,y:0};ch.root=[];
-  const n=SL.length,st=2*Math.PI/n;
-  SL.forEach((s,i)=>{
-    const a=-Math.PI/2+st*i,sx=Math.cos(a)*R1,sy=Math.sin(a)*R1;
-    p[s.id]=nPos[s.id]||{x:sx,y:sy};ch.root.push(s.id);ch[s.id]=[];
-    e.push({f:'root',t:s.id,c:s.c,w:5});
-    if(exS.has(s.id)){
-      const pid=s.id+'_p';
-      p[pid]=nPos[pid]||{x:p[s.id].x+Math.cos(a)*130,y:p[s.id].y+Math.sin(a)*130};
-      ch[s.id].push(pid);ch[pid]=[];
-      e.push({f:s.id,t:pid,c:s.c,w:3,d:1});
-      const hubs=s.b,sp=Math.min(st*.82,Math.PI*.6),hSt=hubs.length>1?sp/(hubs.length-1):0,hA=a-sp/2;
-      hubs.forEach((hub,hi)=>{
-        const ha=hubs.length>1?hA+hSt*hi:a,hid=s.id+'-'+hi;
-        p[hid]=nPos[hid]||{x:p[s.id].x+Math.cos(ha)*R2,y:p[s.id].y+Math.sin(ha)*R2};
-        ch[s.id].push(hid);ch[hid]=[];
-        e.push({f:s.id,t:hid,c:s.c,w:3.5});
-        if(exH.has(hid)){
-          const items=allItems(hub);
-          const pSp=Math.min(hSt||st*.5,Math.PI*.45),pSt=items.length>1?pSp/(items.length-1):0,pA=ha-pSp/2;
-          items.forEach((item,pi)=>{
-            const pa=items.length>1?pA+pSt*pi:ha,postId=hid+'-'+pi;
-            p[postId]=nPos[postId]||{x:p[hid].x+Math.cos(pa)*R3,y:p[hid].y+Math.sin(pa)*R3};
-            ch[hid].push(postId);ch[postId]=[];
-            e.push({f:hid,t:postId,c:item.isGap?'#22c55e':s.c,w:item.isGap?1.5:2,d:item.isGap?1:0});
-          });
-        }
-      });
-    }
-  });
-  nPos=p;edgeArr=e;chMap=ch;
-}
+            function plural(count, word) {
+                return count + ' ' + word + (count === 1 ? '' : 's');
+            }
 
-function desc(id){const r=[],k=chMap[id]||[];k.forEach(c=>{r.push(c);r.push(...desc(c))});return r}
+            function clamp(value, min, max) {
+                return Math.max(min, Math.min(max, value));
+            }
 
-function meta(id){
-  if(id==='root')return{tp:'root'};
-  for(const s of SL){
-    if(s.id===id)return{tp:'silo',s};
-    if(id===s.id+'_p')return{tp:'pillar',s};
-    for(let i=0;i<s.b.length;i++){
-      const h=s.id+'-'+i;
-      if(id===h)return{tp:'hub',s,h:s.b[i],hi:i};
-      const items=allItems(s.b[i]);
-      for(let j=0;j<items.length;j++){
-        if(id===h+'-'+j){
-          const item=items[j];
-          return item.isGap?{tp:'gap',s,g:item}:{tp:'post',s,p:item};
-        }
-      }
-    }
-  }
-  return null;
-}
+            function announce(message) {
+                window.clearTimeout(announceTimer);
+                statusEl.textContent = '';
+                announceTimer = window.setTimeout(function () {
+                    statusEl.textContent = message;
+                }, 60);
+            }
 
-function bz(x1,y1,x2,y2){const dx=x2-x1;return`M${x1} ${y1}C${x1+dx*.45} ${y1} ${x2-dx*.45} ${y2} ${x2} ${y2}`}
+            function syncGapToggle() {
+                gapBtn.setAttribute('aria-pressed', String(state.showGaps));
+                gapBtn.classList.toggle('is-off', !state.showGaps);
+                gapBtn.title = state.showGaps ? 'Hide suggested gap cards' : 'Show suggested gap cards';
+                gapLabel.textContent = state.showGaps ? 'Gaps shown (' + totalGaps + ')' : 'Gaps hidden';
+            }
 
-function drawRopes(){
-  let h='';
-  edgeArr.forEach(e=>{
-    const a=nPos[e.f],b=nPos[e.t];if(!a||!b)return;
-    const d=bz(a.x,a.y,b.x,b.y);
-    h+=`<path d="${d}" stroke="${e.c}" stroke-width="${e.w+8}" fill="none" stroke-linecap="round" opacity=".07"/>`;
-    h+=`<path d="${d}" stroke="${e.c}" stroke-width="${e.w}" fill="none" stroke-linecap="round" opacity="${e.d?.35:.55}"${e.d?' stroke-dasharray="8 5"':''}/>`;
-    h+=`<circle cx="${a.x}" cy="${a.y}" r="${Math.min(e.w*.6,3)}" fill="${e.c}" opacity=".3"/>`;
-    h+=`<circle cx="${b.x}" cy="${b.y}" r="${Math.min(e.w*.6,3)}" fill="${e.c}" opacity=".3"/>`;
-  });
-  svgEl.innerHTML=h;
-}
+            /* ---------- Build tree & DOM ---------- */
+            function buildTree() {
+                var root = { id: 'root', kind: 'root', depth: 0, children: [] };
+                DATA.forEach(function (silo) {
+                    var siloNode = {
+                        id: 's:' + silo.id, kind: 'silo', silo: silo, depth: 1, parent: root, children: []
+                    };
+                    root.children.push(siloNode);
+                    if (!state.expandedSilos.has(silo.id)) return;
+                    siloNode.expanded = true;
 
-function drawNodes(){
-  world.querySelectorAll('.nd').forEach(e=>e.remove());
-  Object.keys(nPos).forEach(id=>{
-    const p=nPos[id],m=meta(id);if(!m)return;
-    const d=document.createElement('div');d.className='nd';d.dataset.nid=id;
-    const o=OFF[m.tp]||[-50,-20];
+                    siloNode.children.push({
+                        id: 'p:' + silo.id, kind: 'pillar', silo: silo, pillar: silo.pillar,
+                        depth: 2, parent: siloNode, children: []
+                    });
 
-    if(m.tp==='root'){
-      d.className+=' nd-root';
-      d.innerHTML='<h2>F9XR</h2><span>TEAM \u00B7 SITEMAP</span>';
-    }else if(m.tp==='silo'){
-      d.className+=' nd-silo';
-      const ct=m.s.b.reduce((a,b)=>a+b.ps.length,0);
-      const gc=m.s.b.reduce((a,b)=>a+(b.gaps?b.gaps.length:0),0);
-      d.style.background=m.s.c;d.style.boxShadow='0 4px 24px '+m.s.c+'40'+(exS.has(id)?',0 0 0 4px '+m.s.c+'50':'');
-      d.innerHTML=`<b>${m.s.n}</b><em>${ct}${showGaps&&gc?' +'+gc:''}</em>`;
-    }else if(m.tp==='pillar'){
-      d.className+=' nd-pillar';const w=m.s.p.t.startsWith('⚠');
-      d.style.border='3px solid '+(w?'#f59e0b':m.s.c);if(w)d.style.background='#fffbeb';
-      d.innerHTML=`<div class="tag" style="color:${w?'#b45309':m.s.c}">${w?'⚠ MISSING PILLAR':'★ PILLAR PAGE'}</div><div class="nm">${m.s.p.t}</div>`;
-    }else if(m.tp==='hub'){
-      d.className+=' nd-hub';const gc=m.h.gaps?m.h.gaps.length:0;
-      d.style.borderLeft='5px solid '+m.s.c;d.style.boxShadow='0 3px 14px rgba(0,0,0,.07)'+(exH.has(id)?',0 0 0 3px '+m.s.c+'30':'');
-      d.innerHTML=`<div class="nm" style="color:${m.s.c}">${m.h.h}</div><div class="ct">${m.h.ps.length} posts</div>${m.h.lk?`<div class="lk" style="background:${m.s.c}12;color:${m.s.c}">${m.h.lk}</div>`:''}${showGaps&&gc?`<div class="gaps-badge">+${gc} gaps</div>`:''}`;
-    }else if(m.tp==='post'){
-      d.className+=' nd-post';const w=m.p.w;
-      d.style.border='1.5px solid '+(w?'#fbbf24':m.s.c+'28');if(w)d.style.background='#fffbeb';
-      let lnk='';
-      if(m.p.ln&&m.p.ln.length){lnk='<div class="link-pills">'+m.p.ln.map(l=>'<span class="lp">\u2192'+l+'</span>').join('')+'</div>';}
-      d.innerHTML=`<div class="row"><span class="dot" style="background:${m.s.c}"></span><span class="nm">${m.p.t}</span></div>${w?'<div class="wrn">⚠ '+w+'</div>':''}${lnk}<span class="go" style="color:${m.s.c}">↗ Open</span>`;
-    }else if(m.tp==='gap'){
-      d.className+=' nd-gap';
-      const pc=m.g.pri==='high'?'pri-high':m.g.pri==='med'?'pri-med':'pri-low';
-      d.innerHTML=`<div class="row"><span class="plus">+</span><span class="nm">${m.g.t}</span></div><span class="kw">🎯 ${m.g.kw}</span><span class="pri ${pc}">${m.g.pri} priority</span>`;
-    }
-    d.style.left=(p.x+o[0])+'px';d.style.top=(p.y+o[1])+'px';
-    world.appendChild(d);
-  });
-}
+                    silo.branches.forEach(function (branch, bi) {
+                        var hubId = 'h:' + silo.id + ':' + bi;
+                        var hubNode = {
+                            id: hubId, kind: 'hub', silo: silo, branch: branch, depth: 2, parent: siloNode, children: []
+                        };
+                        siloNode.children.push(hubNode);
+                        if (!state.expandedHubs.has(hubId)) return;
+                        hubNode.expanded = true;
+                        branch.posts.forEach(function (post, pi) {
+                            hubNode.children.push({
+                                id: hubId + ':p' + pi, kind: 'post', silo: silo, post: post,
+                                depth: 3, parent: hubNode, children: []
+                            });
+                        });
+                        if (state.showGaps && branch.gaps) {
+                            branch.gaps.forEach(function (gap, gi) {
+                                hubNode.children.push({
+                                    id: hubId + ':g' + gi, kind: 'gap', silo: silo, gap: gap,
+                                    depth: 3, parent: hubNode, children: []
+                                });
+                            });
+                        }
+                    });
+                });
+                return root;
+            }
 
-function updateTransform(){const vw=innerWidth,vh=innerHeight;world.style.transform=`translate(${vw/2+pan.x}px,${vh/2+pan.y}px) scale(${zm})`;document.getElementById('zLbl').textContent=Math.round(zm*100)+'%'}
-function render(){layout();drawRopes();drawNodes();updateTransform()}
+            function createNodeElement(node) {
+                var el;
+                var silo = node.silo;
+                var openNewTab = '<span class="sr-only"> (opens in a new tab)</span>';
 
-function gp(e){const t=e.touches?e.touches[0]:e;return{x:t.clientX,y:t.clientY}}
-document.getElementById('vp').addEventListener('pointerdown',function(e){
-  const nd=e.target.closest('.nd');const pp=gp(e);moved=0;
-  if(nd){const snap={};for(const k in nPos)snap[k]={...nPos[k]};drag={tp:'node',id:nd.dataset.nid,sx:pp.x,sy:pp.y,snap}}
-  else{drag={tp:'pan',sx:pp.x-pan.x,sy:pp.y-pan.y}}
-});
-document.addEventListener('pointermove',function(e){
-  if(!drag)return;const pp=gp(e);
-  if(drag.tp==='pan'){const nx=pp.x-drag.sx,ny=pp.y-drag.sy;moved+=Math.abs(nx-pan.x)+Math.abs(ny-pan.y);pan.x=nx;pan.y=ny;updateTransform()}
-  else{const dx=(pp.x-drag.sx)/zm,dy=(pp.y-drag.sy)/zm;moved+=Math.abs(dx)+Math.abs(dy);
-    const ids=[drag.id,...desc(drag.id)],snap=drag.snap;
-    ids.forEach(nid=>{if(snap[nid])nPos[nid]={x:snap[nid].x+dx,y:snap[nid].y+dy}});
-    drawRopes();
-    ids.forEach(nid=>{const el=world.querySelector(`[data-nid="${nid}"]`);if(!el||!nPos[nid])return;const p=nPos[nid],m=meta(nid),o=OFF[m.tp]||[-50,-20];el.style.left=(p.x+o[0])+'px';el.style.top=(p.y+o[1])+'px'});
-  }
-});
-document.addEventListener('pointerup',function(){
-  if(!drag)return;const d=drag;drag=null;
-  if(moved<10){const m=meta(d.id);if(!m)return;
-    if(m.tp==='silo'){if(exS.has(d.id)){exS.delete(d.id);m.s.b.forEach((_,i)=>exH.delete(d.id+'-'+i))}else exS.add(d.id);render()}
-    else if(m.tp==='hub'){exH.has(d.id)?exH.delete(d.id):exH.add(d.id);render()}
-    else if(m.tp==='pillar'&&m.s.p.u){window.open(B+m.s.p.u,'_blank')}
-    else if(m.tp==='post'&&m.p.u){window.open(B+m.p.u,'_blank')}
-  }
-});
-document.getElementById('vp').addEventListener('touchstart',function(e){if(e.touches.length===2){e.preventDefault();pinchD=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);pinchZ=zm}},{passive:false});
-document.addEventListener('touchmove',function(e){if(e.touches.length===2&&pinchD){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);zm=Math.max(.12,Math.min(2.5,pinchZ*(d/pinchD)));updateTransform()}},{passive:false});
-document.addEventListener('touchend',()=>{pinchD=0});
+                if (node.kind === 'root') {
+                    el = document.createElement('a');
+                    el.className = 'nd nd-root';
+                    el.href = BASE + '/';
+                    el.target = '_blank';
+                    el.rel = 'noopener noreferrer';
+                    el.dataset.nid = node.id;
+                    el.innerHTML = '<span class="root-name">F9XR</span><span class="root-sub">TEAM &middot; SITEMAP</span>' + openNewTab;
+                    return el;
+                }
 
-function Z(dir){zm=Math.max(.12,Math.min(2.5,zm+dir*.1));updateTransform()}
-function RESET(){pan={x:0,y:0};zm=.42;exS=new Set(["services"]);exH=new Set();nPos={};render()}
-function toggleGaps(){showGaps=!showGaps;document.getElementById('gapToggle').textContent=showGaps?'✦ Gaps ON':'✦ Gaps OFF';document.getElementById('gapToggle').className=showGaps?'':'off';nPos={};exH=new Set();render()}
+                if (node.kind === 'silo') {
+                    var expanded = state.expandedSilos.has(silo.id);
+                    var pageCount = silo.branches.reduce(function (a, b) { return a + b.posts.length; }, 0);
+                    var gapCount = silo.branches.reduce(function (a, b) { return a + (b.gaps ? b.gaps.length : 0); }, 0);
+                    el = document.createElement('button');
+                    el.type = 'button';
+                    el.className = 'nd nd-silo';
+                    el.dataset.nid = node.id;
+                    el.style.setProperty('--silo', silo.color);
+                    el.setAttribute('aria-expanded', String(expanded));
+                    el.setAttribute('aria-label', silo.name + ' silo, ' + plural(pageCount, 'page') +
+                        (gapCount ? ', ' + plural(gapCount, 'suggested gap') : ''));
+                    el.innerHTML = '<span class="silo-name">' + esc(silo.name) + '</span>' +
+                        '<span class="silo-meta"><span class="count" aria-hidden="true">' + pageCount +
+                        (state.showGaps && gapCount ? ' +' + gapCount : '') + '</span>' + CHEV + '</span>';
+                    return el;
+                }
 
-render();
-</script>
+                if (node.kind === 'pillar') {
+                    el = document.createElement('a');
+                    el.className = 'nd nd-pillar';
+                    el.href = BASE + node.pillar.url;
+                    el.target = '_blank';
+                    el.rel = 'noopener noreferrer';
+                    el.dataset.nid = node.id;
+                    el.style.setProperty('--silo', silo.color);
+                    el.innerHTML = '<span class="tag-row"><span class="tag">Pillar page</span>' +
+                        '<span class="ext" aria-hidden="true">&#8599;</span></span>' +
+                        '<span class="nm">' + esc(node.pillar.title) + '</span>' + openNewTab;
+                    return el;
+                }
+
+                if (node.kind === 'hub') {
+                    var branch = node.branch;
+                    var isExpanded = state.expandedHubs.has(node.id);
+                    var visibleGaps = state.showGaps && branch.gaps ? branch.gaps.length : 0;
+                    el = document.createElement('button');
+                    el.type = 'button';
+                    el.className = 'nd nd-hub';
+                    el.dataset.nid = node.id;
+                    el.style.setProperty('--silo', silo.color);
+                    el.setAttribute('aria-expanded', String(isExpanded));
+                    el.setAttribute('aria-label', branch.name + ' branch, ' + plural(branch.posts.length, 'page') +
+                        (visibleGaps ? ', ' + plural(visibleGaps, 'suggested gap') : '') +
+                        (branch.links ? ', links to ' + branch.links : ''));
+                    var meta = '<span class="ct">' + plural(branch.posts.length, 'page') + '</span>';
+                    if (branch.links) meta += '<span class="lk"><span aria-hidden="true">&rarr;</span> ' + esc(branch.links) + '</span>';
+                    if (visibleGaps) meta += '<span class="gaps-badge">+' + visibleGaps + ' gap' + (visibleGaps === 1 ? '' : 's') + '</span>';
+                    el.innerHTML = '<span class="hub-name"><span>' + esc(branch.name) + '</span>' + CHEV + '</span>' +
+                        '<span class="meta-row">' + meta + '</span>';
+                    return el;
+                }
+
+                if (node.kind === 'post') {
+                    var post = node.post;
+                    el = document.createElement('a');
+                    el.className = 'nd nd-post' + (post.warn ? ' is-warn' : '');
+                    el.href = BASE + post.url;
+                    el.target = '_blank';
+                    el.rel = 'noopener noreferrer';
+                    el.dataset.nid = node.id;
+                    el.style.setProperty('--silo', silo.color);
+                    var html = '<span class="nm">' + esc(post.title) + '</span>';
+                    if (post.warn) html += '<span class="wrn"><b>Note:</b> ' + esc(post.warn) + '</span>';
+                    if (post.links && post.links.length) {
+                        html += '<span class="link-pills"><span class="sr-only">Links to: </span>' +
+                            post.links.map(function (link) {
+                                return '<span class="lp"><span aria-hidden="true">&rarr;</span> ' + esc(link) + '</span>';
+                            }).join('') + '</span>';
+                    }
+                    html += '<span class="go">Open page <span aria-hidden="true">&#8599;</span>' + openNewTab + '</span>';
+                    el.innerHTML = html;
+                    return el;
+                }
+
+                /* gap card: informational, not interactive */
+                el = document.createElement('div');
+                el.className = 'nd nd-gap';
+                el.dataset.nid = node.id;
+                var gap = node.gap;
+                el.innerHTML = '<span class="row"><span class="plus" aria-hidden="true">+</span>' +
+                    '<span class="nm"><span class="sr-only">Suggested gap: </span>' + esc(gap.title) + '</span></span>' +
+                    '<span class="kw"><b>Keyword:</b> ' + esc(gap.kw) + '</span>' +
+                    '<span class="pri pri-' + esc(gap.pri) + '">' + esc(gap.pri) + ' priority</span>';
+                return el;
+            }
+
+            /* ---------- Layout (left-to-right tidy tree) ---------- */
+            function layoutY(node, depth) {
+                if (!node.children.length) {
+                    node._span = node.h;
+                    node._relY = node.h / 2;
+                    return node._span;
+                }
+                var vGap = depth === 0 ? 20 : depth === 1 ? 14 : 10;
+                var childrenSpan = 0;
+                node.children.forEach(function (child, index) {
+                    var span = layoutY(child, depth + 1);
+                    child._span = span;
+                    childrenSpan += span + (index < node.children.length - 1 ? vGap : 0);
+                });
+                var span = Math.max(childrenSpan, node.h);
+                var cursor = (span - childrenSpan) / 2;
+                node.children.forEach(function (child) {
+                    child._top = cursor;
+                    cursor += child._span + vGap;
+                });
+                var first = node.children[0]._top + node.children[0]._relY;
+                var lastChild = node.children[node.children.length - 1];
+                var last = lastChild._top + lastChild._relY;
+                node._span = span;
+                node._relY = (first + last) / 2;
+                return span;
+            }
+
+            function applyAbsoluteY(node, top) {
+                node.absY = top + node._relY;
+                node.children.forEach(function (child) {
+                    applyAbsoluteY(child, top + child._top);
+                });
+            }
+
+            function drawEdges() {
+                var paths = '';
+                visibleNodes.forEach(function (node) {
+                    if (!node.parent) return;
+                    var parent = node.parent;
+                    var x1 = parent.x + parent.w / 2;
+                    var y1 = parent.y;
+                    var x2 = node.x - node.w / 2;
+                    var y2 = node.y;
+                    var mx = (x1 + x2) / 2;
+                    var color = node.kind === 'gap' ? '#15803d' : (node.silo ? node.silo.color : '#334155');
+                    var opacity = node.kind === 'gap' ? '0.75' : '0.45';
+                    var dash = node.kind === 'gap' ? ' stroke-dasharray="6 5"' : '';
+                    paths += '<path d="M' + x1.toFixed(1) + ' ' + y1.toFixed(1) +
+                        ' C' + mx.toFixed(1) + ' ' + y1.toFixed(1) +
+                        ' ' + mx.toFixed(1) + ' ' + y2.toFixed(1) +
+                        ' ' + x2.toFixed(1) + ' ' + y2.toFixed(1) +
+                        '" fill="none" stroke="' + color + '" stroke-width="2" stroke-linecap="round" opacity="' +
+                        opacity + '"' + dash + '/>';
+                });
+                svg.innerHTML = paths;
+            }
+
+            function layoutVisibleNodes() {
+                /* Measure before positioning so variable-height cards never collide. */
+                visibleNodes.forEach(function (node) {
+                    node.w = node.el.offsetWidth;
+                    node.h = node.el.offsetHeight;
+                });
+
+                var maxW = {};
+                visibleNodes.forEach(function (node) {
+                    maxW[node.depth] = Math.max(maxW[node.depth] || 0, node.w);
+                });
+                var hGap = [48, 56, 52];
+                var xByDepth = { 0: 0 };
+                var cursorX = 0;
+                for (var depth = 1; depth <= 3; depth++) {
+                    if (!maxW[depth]) continue;
+                    cursorX += maxW[depth - 1] / 2 + hGap[depth - 1] + maxW[depth] / 2;
+                    xByDepth[depth] = cursorX;
+                }
+
+                layoutY(tree, 0);
+                applyAbsoluteY(tree, 0);
+                var shift = -tree.absY;
+
+                visibleNodes.forEach(function (node) {
+                    node.x = xByDepth[node.depth];
+                    node.y = node.absY + shift;
+                    node.el.style.left = node.x + 'px';
+                    node.el.style.top = node.y + 'px';
+                });
+
+                drawEdges();
+            }
+
+            function render(options) {
+                options = options || {};
+                tree = buildTree();
+                nodesLayer.innerHTML = '';
+                nodeById = new Map();
+                visibleNodes = [];
+
+                (function mount(node) {
+                    node.el = createNodeElement(node);
+                    nodesLayer.appendChild(node.el);
+                    nodeById.set(node.id, node);
+                    visibleNodes.push(node);
+                    node.children.forEach(mount);
+                })(tree);
+
+                layoutVisibleNodes();
+
+                if (options.fit) {
+                    userMoved = false;
+                    fitView(FIT_MIN_ZOOM);
+                } else {
+                    updateTransform();
+                }
+
+                if (options.focusId) {
+                    var focusNode = nodeById.get(options.focusId);
+                    if (focusNode && focusNode.el) {
+                        centerOnSubtree(focusNode);
+                        focusNode.el.focus({ preventScroll: true });
+                    }
+                }
+                if (options.announce) announce(options.announce);
+            }
+
+            /* ---------- View transform ---------- */
+            function updateTransform() {
+                world.style.transform = 'translate(' + (window.innerWidth / 2 + pan.x) + 'px,' +
+                    (window.innerHeight / 2 + pan.y) + 'px) scale(' + zm + ')';
+                zLbl.textContent = Math.round(zm * 100) + '%';
+            }
+
+            function fitView(minZoom) {
+                if (!visibleNodes.length) return;
+                if (typeof minZoom !== 'number') minZoom = MIN_ZOOM;
+                currentFitFloor = minZoom;
+                var minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+                visibleNodes.forEach(function (node) {
+                    minX = Math.min(minX, node.x - node.w / 2);
+                    maxX = Math.max(maxX, node.x + node.w / 2);
+                    minY = Math.min(minY, node.y - node.h / 2);
+                    maxY = Math.max(maxY, node.y + node.h / 2);
+                });
+                var top = bar.getBoundingClientRect().bottom + 18;
+                var bottom = zoomBar.getBoundingClientRect().top - 18;
+                var availW = Math.max(120, window.innerWidth - 48);
+                var availH = Math.max(120, bottom - top);
+                var boxW = Math.max(1, maxX - minX);
+                var boxH = Math.max(1, maxY - minY);
+                zm = clamp(Math.min(availW / boxW, availH / boxH), minZoom, FIT_MAX_ZOOM);
+                var cx = (minX + maxX) / 2;
+                var cy = (minY + maxY) / 2;
+                pan.x = window.innerWidth / 2 - window.innerWidth / 2 - cx * zm;
+                pan.y = (top + availH / 2) - window.innerHeight / 2 - cy * zm;
+                updateTransform();
+            }
+
+            function zoomAt(clientX, clientY, factor) {
+                var next = clamp(zm * factor, MIN_ZOOM, MAX_ZOOM);
+                if (next === zm) return;
+                var worldX = (clientX - window.innerWidth / 2 - pan.x) / zm;
+                var worldY = (clientY - window.innerHeight / 2 - pan.y) / zm;
+                zm = next;
+                pan.x = clientX - window.innerWidth / 2 - worldX * zm;
+                pan.y = clientY - window.innerHeight / 2 - worldY * zm;
+                userMoved = true;
+                updateTransform();
+            }
+
+            function viewCenter() {
+                var top = bar.getBoundingClientRect().bottom;
+                var bottom = zoomBar.getBoundingClientRect().top;
+                return { x: window.innerWidth / 2, y: top + Math.max(40, bottom - top) / 2 };
+            }
+
+            function subtreeBox(node) {
+                var box = {
+                    minX: node.x - node.w / 2, maxX: node.x + node.w / 2,
+                    minY: node.y - node.h / 2, maxY: node.y + node.h / 2
+                };
+                node.children.forEach(function (child) {
+                    var cb = subtreeBox(child);
+                    box.minX = Math.min(box.minX, cb.minX);
+                    box.maxX = Math.max(box.maxX, cb.maxX);
+                    box.minY = Math.min(box.minY, cb.minY);
+                    box.maxY = Math.max(box.maxY, cb.maxY);
+                });
+                return box;
+            }
+
+            /* After expanding a branch, bring the whole expanded group into view when it fits. */
+            function centerOnSubtree(node) {
+                var box = subtreeBox(node);
+                var top = bar.getBoundingClientRect().bottom + 14;
+                var bottom = zoomBar.getBoundingClientRect().top - 14;
+                var left = 16;
+                var right = window.innerWidth - 16;
+                var availW = right - left;
+                var availH = bottom - top;
+                var boxW = (box.maxX - box.minX) * zm;
+                var boxH = (box.maxY - box.minY) * zm;
+                if (boxW > availW || boxH > availH) {
+                    ensureNodeVisible(node);
+                    return;
+                }
+                var cx = window.innerWidth / 2 + pan.x + ((box.minX + box.maxX) / 2) * zm;
+                var cy = window.innerHeight / 2 + pan.y + ((box.minY + box.maxY) / 2) * zm;
+                var dx = (left + right) / 2 - cx;
+                var dy = (top + bottom) / 2 - cy;
+                if (dx || dy) {
+                    pan.x += dx;
+                    pan.y += dy;
+                    userMoved = true;
+                    updateTransform();
+                }
+            }
+
+            function ensureNodeVisible(node) {
+                var sx = window.innerWidth / 2 + pan.x + node.x * zm;
+                var sy = window.innerHeight / 2 + pan.y + node.y * zm;
+                var halfW = node.w * zm / 2;
+                var halfH = node.h * zm / 2;
+                var top = bar.getBoundingClientRect().bottom + 12;
+                var bottom = zoomBar.getBoundingClientRect().top - 12;
+                var left = 16;
+                var right = window.innerWidth - 16;
+                var dx = 0, dy = 0;
+                if (sx - halfW < left) dx = left - (sx - halfW);
+                else if (sx + halfW > right) dx = right - (sx + halfW);
+                if (sy - halfH < top) dy = top - (sy - halfH);
+                else if (sy + halfH > bottom) dy = bottom - (sy + halfH);
+                if (dx || dy) {
+                    pan.x += dx;
+                    pan.y += dy;
+                    userMoved = true;
+                    updateTransform();
+                }
+            }
+
+            /* ---------- Node activation ---------- */
+            function activateNode(node) {
+                if (node.kind === 'silo') {
+                    var silo = node.silo;
+                    var wasOpen = state.expandedSilos.has(silo.id);
+                    if (wasOpen) {
+                        state.expandedSilos.delete(silo.id);
+                        silo.branches.forEach(function (_, bi) {
+                            state.expandedHubs.delete('h:' + silo.id + ':' + bi);
+                        });
+                    } else {
+                        state.expandedSilos.add(silo.id);
+                    }
+                    render({
+                        fit: true,
+                        focusId: node.id,
+                        announce: wasOpen
+                            ? silo.name + ' collapsed.'
+                            : silo.name + ' expanded. ' + silo.branches.length +
+                                (silo.branches.length === 1 ? ' branch' : ' branches') + ' shown.'
+                    });
+                } else if (node.kind === 'hub') {
+                    var hubId = node.id;
+                    var branch = node.branch;
+                    var hubWasOpen = state.expandedHubs.has(hubId);
+                    if (hubWasOpen) state.expandedHubs.delete(hubId);
+                    else state.expandedHubs.add(hubId);
+                    var itemCount = branch.posts.length + (state.showGaps && branch.gaps ? branch.gaps.length : 0);
+                    render({
+                        fit: true,
+                        focusId: hubId,
+                        announce: hubWasOpen
+                            ? branch.name + ' collapsed.'
+                            : branch.name + ' expanded. ' + plural(itemCount, 'item') + ' shown.'
+                    });
+                }
+            }
+
+            nodesLayer.addEventListener('click', function (event) {
+                if (suppressClick) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    suppressClick = false;
+                    return;
+                }
+                var el = event.target.closest ? event.target.closest('.nd') : null;
+                if (!el) return;
+                var node = nodeById.get(el.dataset.nid);
+                if (!node) return;
+                if (node.kind === 'silo' || node.kind === 'hub') {
+                    event.preventDefault();
+                    activateNode(node);
+                }
+                /* Links (root, pillar, post) fall through to native navigation. */
+            });
+
+            nodesLayer.addEventListener('dragstart', function (event) {
+                event.preventDefault();
+            });
+
+            nodesLayer.addEventListener('focusin', function (event) {
+                var el = event.target.closest ? event.target.closest('.nd') : null;
+                if (!el) return;
+                var node = nodeById.get(el.dataset.nid);
+                if (node) ensureNodeVisible(node);
+            });
+
+            /* ---------- Pointer pan, node drag, pinch ---------- */
+            function startPinch() {
+                var pts = Array.from(activePointers.values());
+                if (pts.length < 2) return;
+                var midX = (pts[0].x + pts[1].x) / 2;
+                var midY = (pts[0].y + pts[1].y) / 2;
+                var dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+                pinch = {
+                    startDist: dist,
+                    startZm: zm,
+                    worldX: (midX - window.innerWidth / 2 - pan.x) / zm,
+                    worldY: (midY - window.innerHeight / 2 - pan.y) / zm
+                };
+                drag = null;
+                vp.classList.remove('is-dragging');
+            }
+
+            vp.addEventListener('pointerdown', function (event) {
+                if (event.pointerType === 'mouse' && event.button !== 0) return;
+                activePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+                suppressClick = false;
+
+                if (activePointers.size === 2) {
+                    startPinch();
+                    return;
+                }
+                if (activePointers.size > 2) return;
+
+                var el = event.target.closest ? event.target.closest('.nd') : null;
+                if (el) {
+                    var node = nodeById.get(el.dataset.nid);
+                    if (!node) return;
+                    var snapshot = new Map();
+                    (function collect(current) {
+                        snapshot.set(current, { x: current.x, y: current.y });
+                        current.children.forEach(collect);
+                    })(node);
+                    drag = {
+                        type: 'node', node: node, snapshot: snapshot,
+                        startX: event.clientX, startY: event.clientY, moved: false
+                    };
+                } else {
+                    drag = {
+                        type: 'pan', startX: event.clientX, startY: event.clientY,
+                        startPan: { x: pan.x, y: pan.y }, moved: false
+                    };
+                    vp.classList.add('is-dragging');
+                }
+            });
+
+            document.addEventListener('pointermove', function (event) {
+                var tracked = activePointers.get(event.pointerId);
+                if (!tracked) return;
+                tracked.x = event.clientX;
+                tracked.y = event.clientY;
+
+                if (pinch && activePointers.size >= 2) {
+                    var pts = Array.from(activePointers.values());
+                    var midX = (pts[0].x + pts[1].x) / 2;
+                    var midY = (pts[0].y + pts[1].y) / 2;
+                    var dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+                    zm = clamp(pinch.startZm * (dist / pinch.startDist), MIN_ZOOM, MAX_ZOOM);
+                    pan.x = midX - window.innerWidth / 2 - pinch.worldX * zm;
+                    pan.y = midY - window.innerHeight / 2 - pinch.worldY * zm;
+                    userMoved = true;
+                    updateTransform();
+                    return;
+                }
+                if (!drag) return;
+
+                if (drag.type === 'pan') {
+                    var dx = event.clientX - drag.startX;
+                    var dy = event.clientY - drag.startY;
+                    if (Math.abs(dx) > 3 || Math.abs(dy) > 3) drag.moved = true;
+                    if (!drag.moved) return;
+                    pan.x = drag.startPan.x + dx;
+                    pan.y = drag.startPan.y + dy;
+                    userMoved = true;
+                    updateTransform();
+                } else if (drag.type === 'node') {
+                    var screenDx = event.clientX - drag.startX;
+                    var screenDy = event.clientY - drag.startY;
+                    if (Math.hypot(screenDx, screenDy) > 4) drag.moved = true;
+                    if (!drag.moved) return;
+                    var worldDx = screenDx / zm;
+                    var worldDy = screenDy / zm;
+                    drag.snapshot.forEach(function (pos, node) {
+                        node.x = pos.x + worldDx;
+                        node.y = pos.y + worldDy;
+                        node.el.style.left = node.x + 'px';
+                        node.el.style.top = node.y + 'px';
+                    });
+                    drawEdges();
+                    userMoved = true;
+                }
+            });
+
+            function endPointer(event) {
+                if (!activePointers.has(event.pointerId)) return;
+                activePointers.delete(event.pointerId);
+
+                if (pinch) {
+                    if (activePointers.size < 2) {
+                        pinch = null;
+                        suppressClick = true;
+                        window.setTimeout(function () { suppressClick = false; }, 0);
+                    } else {
+                        startPinch();
+                    }
+                    return;
+                }
+                if (!drag) return;
+                var finished = drag;
+                drag = null;
+                vp.classList.remove('is-dragging');
+                if (finished.moved) {
+                    suppressClick = true;
+                    window.setTimeout(function () { suppressClick = false; }, 0);
+                }
+            }
+
+            document.addEventListener('pointerup', endPointer);
+            document.addEventListener('pointercancel', endPointer);
+
+            vp.addEventListener('wheel', function (event) {
+                event.preventDefault();
+                var delta = event.deltaY;
+                if (event.deltaMode === 1) delta *= 16;
+                delta = clamp(delta, -300, 300);
+                zoomAt(event.clientX, event.clientY, Math.exp(-delta * 0.0012));
+            }, { passive: false });
+
+            /* ---------- Controls ---------- */
+            document.getElementById('zoomIn').addEventListener('click', function () {
+                var c = viewCenter();
+                zoomAt(c.x, c.y, 1.25);
+            });
+            document.getElementById('zoomOut').addEventListener('click', function () {
+                var c = viewCenter();
+                zoomAt(c.x, c.y, 0.8);
+            });
+            document.getElementById('fitBtn').addEventListener('click', function () {
+                userMoved = false;
+                fitView(MIN_ZOOM);
+                announce('Map fitted to screen.');
+            });
+            document.getElementById('resetBtn').addEventListener('click', function () {
+                state.expandedSilos = new Set(DEFAULT_EXPANDED);
+                state.expandedHubs = new Set();
+                state.showGaps = true;
+                syncGapToggle();
+                userMoved = false;
+                render({ fit: true, announce: 'Map reset. Default view restored.' });
+            });
+            gapBtn.addEventListener('click', function () {
+                state.showGaps = !state.showGaps;
+                syncGapToggle();
+                render({
+                    fit: true,
+                    announce: state.showGaps ? 'Suggested gaps shown.' : 'Suggested gaps hidden.'
+                });
+            });
+
+            document.addEventListener('keydown', function (event) {
+                var target = event.target;
+                if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' ||
+                    target.tagName === 'SELECT' || target.isContentEditable)) return;
+                if (event.ctrlKey || event.metaKey || event.altKey) return;
+
+                var key = event.key;
+                if (key === '+' || key === '=') {
+                    var cIn = viewCenter();
+                    zoomAt(cIn.x, cIn.y, 1.25);
+                    event.preventDefault();
+                } else if (key === '-' || key === '_') {
+                    var cOut = viewCenter();
+                    zoomAt(cOut.x, cOut.y, 0.8);
+                    event.preventDefault();
+                } else if (key === '0') {
+                    userMoved = false;
+                    fitView(MIN_ZOOM);
+                    announce('Map fitted to screen.');
+                    event.preventDefault();
+                } else if (key === 'ArrowLeft' || key === 'ArrowRight' || key === 'ArrowUp' || key === 'ArrowDown') {
+                    var inMap = document.activeElement === document.body || vp.contains(document.activeElement);
+                    if (!inMap) return;
+                    var step = event.shiftKey ? 120 : 48;
+                    if (key === 'ArrowLeft') pan.x += step;
+                    else if (key === 'ArrowRight') pan.x -= step;
+                    else if (key === 'ArrowUp') pan.y += step;
+                    else pan.y -= step;
+                    userMoved = true;
+                    updateTransform();
+                    event.preventDefault();
+                }
+            });
+
+            var resizeRaf = 0;
+            window.addEventListener('resize', function () {
+                window.cancelAnimationFrame(resizeRaf);
+                resizeRaf = window.requestAnimationFrame(function () {
+                    if (!userMoved) fitView(currentFitFloor);
+                    else updateTransform();
+                });
+            });
+
+            /* ---------- Init ---------- */
+            syncGapToggle();
+            render({ fit: true });
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(function () {
+                    layoutVisibleNodes();
+                    if (!userMoved) fitView(currentFitFloor);
+                    else updateTransform();
+                });
+            }
+        })();
+    </script>
     <script src="/assets/js/a11y.js" defer></script>
 </body>
+
 </html>

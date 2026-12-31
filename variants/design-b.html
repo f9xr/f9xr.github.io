@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Variant B — Editorial Snow | F9XR Design Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#16191d;--paper:#f8f9fa;--rule:#d7dce1;--muted:#5b6570;--blue:#2563eb;--blue-soft:#dbe7ff;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+  .concept-bar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:12px 28px;background:var(--ink);color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .concept-bar nav{display:flex;gap:16px;flex-wrap:wrap}
+  .concept-bar a{color:rgba(255,255,255,.65)}
+  .concept-bar a.on,.concept-bar a:hover{color:#93c5fd}
+  .masthead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:22px 0;border-bottom:1px solid var(--ink)}
+  .brand{font-weight:800;letter-spacing:-.03em;font-size:1.35rem;text-transform:uppercase}
+  .brand i{font-style:italic;color:var(--blue)}
+  .masthead nav{display:flex;gap:22px;font-size:13px;font-weight:600;color:var(--muted)}
+  .masthead nav a:hover{color:var(--ink)}
+  .hero{padding:70px 0 46px;display:grid;grid-template-columns:1.45fr .8fr;gap:48px;align-items:end}
+  .kicker{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--blue);margin-bottom:20px}
+  h1{font-size:clamp(3rem,7.4vw,6.4rem);font-weight:800;line-height:.93;letter-spacing:-.055em}
+  h1 em{font-style:italic;font-weight:800;color:var(--blue)}
+  h1 .underline{background:linear-gradient(transparent 82%,var(--blue-soft) 82%)}
+  .aside{border-left:1px solid var(--ink);padding-left:26px}
+  .aside p{font-size:1.08rem;color:var(--muted);max-width:34ch}
+  .aside .cta{margin-top:26px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-weight:800;font-size:.98rem;border:1px solid var(--ink);transition:transform .18s,background .18s,color .18s}
+  .btn-solid{background:var(--ink);color:#fff}
+  .btn-solid:hover{background:var(--blue);border-color:var(--blue);transform:translateY(-2px)}
+  .btn-line:hover{background:var(--ink);color:#fff}
+  .proof{margin-top:16px;border-top:1px solid var(--ink);display:grid;grid-template-columns:repeat(4,1fr)}
+  .proof .item{padding:26px 22px 22px;border-right:1px solid var(--rule)}
+  .proof .item:last-child{border-right:0}
+  .proof b{display:block;font-size:clamp(2.1rem,4vw,3.4rem);font-weight:800;letter-spacing:-.05em;line-height:.95}
+  .proof span{display:block;margin-top:8px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .footnote{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted);padding:12px 0 0;letter-spacing:.02em}
+  .index{padding:64px 0 72px}
+  .index h2{font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-.04em;line-height:1;margin-bottom:8px}
+  .index .sub{color:var(--muted);max-width:56ch;margin-bottom:28px}
+  .rows{border-top:1px solid var(--ink)}
+  .row{display:grid;grid-template-columns:72px 1.1fr 1.4fr auto;gap:22px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--rule)}
+  .row .num{font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--blue)}
+  .row h3{font-size:clamp(1.3rem,2.1vw,1.9rem);font-weight:800;letter-spacing:-.03em}
+  .row p{font-size:.95rem;color:var(--muted);max-width:52ch}
+  .row .go{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+  .row .go::after{content:" →"}
+  .row:hover{background:#fff}
+  .mock-note{margin-top:30px;padding:16px 20px;border:1px dashed var(--rule);border-radius:12px;font-size:12px;color:var(--muted);line-height:1.6;background:#fff}
+  .mock-note b{color:var(--ink)}
+  footer{border-top:1px solid var(--ink);padding:22px 0 40px;font-size:12px;color:var(--muted)}
+  @media (max-width:900px){.hero{grid-template-columns:1fr;gap:30px}.aside{border-left:0;border-top:1px solid var(--ink);padding:24px 0 0}.proof{grid-template-columns:repeat(2,1fr)}.proof .item:nth-child(2){border-right:0}.proof .item:nth-child(n+3){border-top:1px solid var(--rule)}.row{grid-template-columns:56px 1fr;gap:8px 16px}.row p,.row .go{grid-column:2}}
+  @media (max-width:560px){.proof{grid-template-columns:1fr}.proof .item{border-right:0;border-top:1px solid var(--rule)}.proof .item:first-child{border-top:0}}
+</style>
+</head>
+<body>
+<div class="concept-bar">
+  <span>Design Variant B — Editorial Snow</span>
+  <nav aria-label="Variant navigation">
+    <a href="design-a.html">A · Carbon</a>
+    <a class="on" href="design-b.html">B · Editorial</a>
+    <a href="design-c.html">C · Console</a>
+    <a href="copy-options.html">Copy options</a>
+    <a href="index.html">All variants</a>
+  </nav>
+</div>
+<div class="wrap">
+  <div class="masthead">
+    <div class="brand">F9XR <i>Team</i></div>
+    <nav aria-label="Mock navigation">
+      <a href="../pages/services.html">Services</a>
+      <a href="../pages/portfolio.html">Work</a>
+      <a href="../tools/index.html">Tools</a>
+      <a href="../pages/contact.html#book">Contact</a>
+    </nav>
+  </div>
+  <header class="hero">
+    <div>
+      <p class="kicker">Copy direction B · Problem-first clarity</p>
+      <h1>Your website should be <em>earning.</em> <span class="underline">Not leaking.</span></h1>
+    </div>
+    <div class="aside">
+      <p>Slow pages, invisible local rankings, and confusing journeys cost you customers every hour. We find the leaks, then rebuild them into a measurable growth engine.</p>
+      <div class="cta">
+        <a class="btn btn-solid" href="../pages/contact.html#book">Get a Free Website Audit →</a>
+        <a class="btn btn-line" href="../pages/portfolio.html">See our work</a>
+      </div>
+    </div>
+  </header>
+  <div class="proof" role="list" aria-label="Self-reported project figures">
+    <div class="item" role="listitem"><b>50+</b><span>Digital Projects</span></div>
+    <div class="item" role="listitem"><b>15+</b><span>AI Agent Integrations</span></div>
+    <div class="item" role="listitem"><b>98%</b><span>Global Client Retention</span></div>
+    <div class="item" role="listitem"><b>24/5</b><span>Priority Care Support</span></div>
+  </div>
+  <p class="footnote"><span>Self-reported figures from F9XR project records, reviewed December 2026. Not independently audited.</span><span>Client avatars omitted in this direction; illustrative proof only.</span></p>
+  <section class="index">
+    <h2>What we build.</h2>
+    <p class="sub">Four disciplines, one accountable team. Every engagement starts with an audit of where your current setup loses visibility and revenue.</p>
+    <div class="rows">
+      <div class="row">
+        <span class="num">01</span>
+        <h3>Website Ecosystems</h3>
+        <p>Conversion-led sites on WordPress or custom frameworks — mobile-first, speed-optimized, built to turn visitors into revenue.</p>
+        <a class="go" href="../services/website-rentals.html">Explore</a>
+      </div>
+      <div class="row">
+        <span class="num">02</span>
+        <h3>Local SEO Dominance</h3>
+        <p>Google Business Profile optimization and local citations that put your clinic, salon, or brand at the top of the map.</p>
+        <a class="go" href="../services/google-business-optimization.html">Explore</a>
+      </div>
+      <div class="row">
+        <span class="num">03</span>
+        <h3>Elite Tech Maintenance</h3>
+        <p>Uptime monitoring, backups, and security handled weekly so your digital asset stays a peak performer around the clock.</p>
+        <a class="go" href="../services/data-management.html">Explore</a>
+      </div>
+      <div class="row">
+        <span class="num">04</span>
+        <h3>Business Infrastructure</h3>
+        <p>Custom @yourbrand.com email, managed DNS security, and high-performance hosting on AWS or Bluehost.</p>
+        <a class="go" href="../pages/services.html">Explore</a>
+      </div>
+    </div>
+    <p class="mock-note"><b>Mockup note:</b> design direction preview only, not a live page. The proof row uses the current homepage's self-reported figures, relabeled for honesty. Links point at the existing site; production adoption would reuse the shared header/footer partials.</p>
+  </section>
+</div>
+<footer><div class="wrap">F9XR Team · Concept mockup for internal selection · noindex</div></footer>
+</body>
+</html>

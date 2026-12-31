@@ -151,7 +151,7 @@
   .llm-cta__subtext { font-size: 0.75rem; margin-bottom: 0.2rem; }
   .llm-cta__divider { margin: 0.5rem auto 0.85rem; }
   .llm-cta__actions { gap: 0.45rem; }
-  .llm-cta__btn { padding: 0.45rem 0.85rem; font-size: 0.72rem; }
+  .llm-cta__btn { padding: 0.45rem 0.85rem; font-size: 0.75rem; }
   .llm-cta__btn-icon { width: 16px; height: 16px; }
   .llm-cta__accent { display: none !important; }
 }

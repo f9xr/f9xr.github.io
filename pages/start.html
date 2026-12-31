@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- partial:head-common:start -->
+    <!-- Managed by scripts/sync-partials.mjs from partials/head-common.html. Edit the partial, not the generated copy. -->
+    <meta name="theme-color" content="#212529">
+    <meta name="author" content="F9XR Team">
+    <meta property="og:site_name" content="F9XR Team">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta name="twitter:site" content="@f9xrteam">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="shortcut icon" href="/assets/favicon.ico">
+    <link rel="manifest" href="/assets/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link href="/.well-known/api-catalog" rel="api-catalog" type="application/linkset+json">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+    <script src="/assets/js/consent.js" defer></script>
+    <!-- partial:head-common:end -->
+
+    <!-- === PRIMARY SEO META TAGS === -->
+    <title>Start a Project | F9XR Team — One Question at a Time</title>
+    <meta name="description"
+        content="Tell us about your project in under two minutes. One question per screen, hit Enter to move on — we read every brief and reply within 24 hours.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://f9xr.org/pages/start.html">
+    <link rel="dns-prefetch" href="https://formspree.io">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://f9xr.org/pages/start.html">
+    <meta property="og:title" content="Start a Project | F9XR Team">
+    <meta property="og:description"
+        content="A conversational project brief: one question per screen, Enter to advance, no forms to fight. We reply within 24 hours.">
+    <meta property="og:image:alt" content="Start a Project with F9XR Team">
+
+    <meta name="twitter:url" content="https://f9xr.org/pages/start.html">
+    <meta name="twitter:title" content="Start a Project | F9XR Team">
+    <meta name="twitter:description"
+        content="A conversational project brief: one question per screen, Enter to advance. We reply within 24 hours.">
+    <meta name="twitter:image:alt" content="Start a Project with F9XR Team">
+
+    <!-- === SCHEMA MARKUP === -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Start a Project — F9XR Team",
+      "description": "Conversational one-question-at-a-time project brief for F9XR Team. Collects the details we need to reply with a plan and a quote.",
+      "url": "https://f9xr.org/pages/start.html",
+      "isPartOf": { "@type": "WebSite", "name": "F9XR Team", "url": "https://f9xr.org/" },
+      "publisher": {
+        "@type": "Organization",
+        "name": "F9XR Team",
+        "logo": "https://f9xr.org/logo.webp"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": "https://f9xr.org/pages/start.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://f9xr.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Start a Project", "item": "https://f9xr.org/pages/start.html" }
+      ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <style>
+        body { -webkit-font-smoothing: antialiased; }
+
+        /* Conversational flow: one question per screen. */
+        .flow-card {
+            background: rgba(52, 58, 64, 0.22);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: 2.5rem;
+            box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.8);
+        }
+
+        .step-label {
+            display: block;
+            font-size: 1.5rem;
+            line-height: 1.2;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            font-style: italic;
+            color: #f8f9fa;
+            margin-bottom: 0.35rem;
+        }
+
+        @media (min-width: 768px) {
+            .step-label { font-size: 2rem; }
+        }
+
+        .step-hint {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 500;
+            font-style: italic;
+            color: rgba(233, 236, 239, 0.65);
+            margin-bottom: 1.75rem;
+        }
+
+        .field-input {
+            width: 100%;
+            border-radius: 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(10, 10, 10, 0.5);
+            padding: 1.15rem 1.5rem;
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: #f8f9fa;
+            transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+        }
+
+        .field-input::placeholder { color: rgba(233, 236, 239, 0.28); }
+
+        .field-input:focus {
+            outline: none;
+            border-color: #2563eb;
+            background: rgba(10, 10, 10, 0.78);
+            box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+        }
+
+        .field-input[aria-invalid="true"] {
+            border-color: #ef4444;
+            box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.12);
+        }
+
+        textarea.field-input { resize: vertical; min-height: 9rem; line-height: 1.6; }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            min-height: 56px;
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            border: 0;
+            background: #f8f9fa;
+            color: #212529;
+            font-size: 0.95rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: transform 0.15s, background-color 0.2s, color 0.2s, opacity 0.2s;
+        }
+
+        .btn-primary:hover { background: #2563eb; color: #ffffff; }
+        .btn-primary:active { transform: scale(0.97); }
+        .btn-primary[disabled] { opacity: 0.7; cursor: wait; }
+
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            min-height: 48px;
+            padding: 0.75rem 1rem;
+            border-radius: 9999px;
+            background: transparent;
+            border: 0;
+            color: rgba(233, 236, 239, 0.65);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .btn-ghost:hover { color: #ffffff; }
+
+        .kbd {
+            display: none;
+            padding: 0.15rem 0.45rem;
+            border-radius: 0.4rem;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            font-size: 0.6rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            opacity: 0.6;
+        }
+
+        @media (min-width: 768px) { .kbd { display: inline-block; } }
+
+        .choice {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.65rem;
+            min-height: 52px;
+            padding: 0.85rem 1.4rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: rgba(10, 10, 10, 0.45);
+            color: #e9ecef;
+            font-size: 0.95rem;
+            font-weight: 700;
+            cursor: pointer;
+            text-align: left;
+            transition: border-color 0.2s, background-color 0.2s, color 0.2s, transform 0.15s;
+        }
+
+        .choice:hover { border-color: rgba(37, 99, 235, 0.6); background: rgba(37, 99, 235, 0.12); }
+        .choice:active { transform: scale(0.97); }
+
+        .choice.is-selected {
+            border-color: #2563eb;
+            background: #2563eb;
+            color: #ffffff;
+        }
+
+        .choice .tick { opacity: 0; transition: opacity 0.2s; font-size: 0.75rem; }
+        .choice.is-selected .tick { opacity: 1; }
+
+        .step-error {
+            margin-top: 0.9rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+            font-style: italic;
+            color: #f87171;
+        }
+
+        .step-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 2rem;
+        }
+
+        [data-step] { animation: flow-step-in 0.34s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+        @keyframes flow-step-in {
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: none; }
+        }
+
+        .summary-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 0.9rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+        }
+
+        .summary-row dt {
+            font-size: 0.65rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: rgba(233, 236, 239, 0.55);
+        }
+
+        .summary-row dd { font-size: 1rem; font-weight: 600; color: #f8f9fa; word-break: break-word; }
+
+        @media (prefers-reduced-motion: reduce) {
+            [data-step] { animation: none; }
+        }
+    </style>
+</head>
+
+<body class="text-bright-snow font-sans selection:bg-accent-blue selection:text-white min-h-screen flex flex-col">
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:ring-4 focus:ring-accent-blue/50 transition-ui">Skip to main content</a>
+
+    <div class="fixed inset-0 -z-50 h-full w-full bg-black" aria-hidden="true">
+        <div
+            class="absolute bottom-0 left-0 right-0 top-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_24px]">
+        </div>
+        <div
+            class="absolute left-1/2 top-[-10%] h-[1000px] w-[1000px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle_400px_at_50%_300px,rgba(37,99,235,0.18),transparent)]">
+        </div>
+    </div>
+
+    <div id="nav-container"></div>
+
+    <main id="main-content" class="pt-32 pb-20 px-6 flex-grow w-full">
+        <div class="max-w-3xl mx-auto">
+
+            <header class="mb-10 text-center reveal">
+                <span class="text-accent-blue-light font-black uppercase tracking-[0.4em] text-xs mb-4 block">
+                    Let's Build Something Great
+                </span>
+                <h1 class="text-4xl md:text-6xl font-black tracking-tighter leading-[0.95] uppercase italic mb-5">
+                    Start a <span class="text-stroke">Project.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-platinum/70 font-medium italic leading-relaxed max-w-2xl mx-auto">
+                    One question per screen. Press <strong class="text-white not-italic">Enter</strong> to move on,
+                    <strong class="text-white not-italic">Backspace</strong> to go back. Takes about two minutes and we
+                    reply within 24 hours.
+                </p>
+            </header>
+
+            <!-- Progress -->
+            <div class="mb-8 reveal" data-progress>
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-[10px] font-black uppercase tracking-[0.3em] text-platinum/60"
+                        data-progress-label>Step 1 of 8</span>
+                    <span class="text-[10px] font-black uppercase tracking-[0.3em] text-accent-blue-light"
+                        data-progress-pct>0%</span>
+                </div>
+                <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden" role="progressbar"
+                    aria-label="Form progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+                    data-progress-track>
+                    <div class="h-full w-0 bg-accent-blue rounded-full transition-all duration-500"
+                        data-progress-bar></div>
+                </div>
+            </div>
+
+            <noscript>
+                <div class="mb-8 p-6 rounded-3xl border border-white/10 bg-white/5 text-center">
+                    <p class="font-bold mb-2">This quick flow needs JavaScript.</p>
+                    <p class="text-platinum/70 text-sm">No problem — use the
+                        <a href="contact.html" class="text-accent-blue-light underline">classic contact form</a> instead.
+                    </p>
+                </div>
+            </noscript>
+
+            <div class="flow-card p-6 md:p-12 reveal" data-flow-card>
+                <form id="lead-flow" action="https://formspree.io/f/xwkazyon" method="POST" novalidate hidden>
+                    <!-- Honeypot + routing metadata -->
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <input type="hidden" name="_subject" value="New project brief — F9XR Team">
+
+                    <!-- 0 · Welcome -->
+                    <section data-step="welcome" aria-label="Welcome">
+                        <h2 class="step-label">Hi there 👋</h2>
+                        <p class="step-hint">
+                            We'll ask eight quick things about your project — a name, a way to reach you, and what you
+                            want built. Nothing is sent until you review it.
+                        </p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Start</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <a href="contact.html" class="btn-ghost">Use the classic form instead</a>
+                        </div>
+                    </section>
+
+                    <!-- 1 · Name -->
+                    <section data-step="name" data-field="name" hidden>
+                        <label class="step-label" for="lf-name">01 · What's your name?</label>
+                        <span class="step-hint">First name is fine — we just like knowing who we're writing to.</span>
+                        <input id="lf-name" name="name" type="text" class="field-input" placeholder="Aditi Sharma"
+                            autocomplete="name" autocapitalize="words" aria-describedby="lf-name-error">
+                        <p class="step-error" id="lf-name-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Continue</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 2 · Email -->
+                    <section data-step="email" data-field="email" hidden>
+                        <label class="step-label" for="lf-email">02 · Where should we reply?</label>
+                        <span class="step-hint">This is the address we send your plan and quote to.</span>
+                        <input id="lf-email" name="email" type="email" class="field-input" placeholder="you@company.com"
+                            autocomplete="email" inputmode="email" aria-describedby="lf-email-error">
+                        <p class="step-error" id="lf-email-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Continue</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 3 · Phone -->
+                    <section data-step="phone" data-field="phone" hidden>
+                        <label class="step-label" for="lf-phone">03 · WhatsApp or phone number?</label>
+                        <span class="step-hint">Faster replies and quick clarifications — no cold calls, we promise.</span>
+                        <input id="lf-phone" name="phone" type="tel" class="field-input" placeholder="+91 91234 42431"
+                            autocomplete="tel" inputmode="tel" aria-describedby="lf-phone-error">
+                        <p class="step-error" id="lf-phone-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Continue</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 4 · Business (optional) -->
+                    <section data-step="business" data-field="business" data-optional="true" hidden>
+                        <label class="step-label" for="lf-business">04 · What's the business called?</label>
+                        <span class="step-hint">A brand name or website is enough. Not sure yet? Skip this one.</span>
+                        <input id="lf-business" name="business" type="text" class="field-input"
+                            placeholder="Your brand or website" autocomplete="organization" aria-describedby="lf-business-error">
+                        <p class="step-error" id="lf-business-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Continue</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-skip>Skip</button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 5 · Services (multi-select) -->
+                    <section data-step="services" data-field="services" hidden>
+                        <span class="step-label" id="lf-services-label">05 · What do you need help with?</span>
+                        <span class="step-hint">Pick everything that applies — you can combine them.</span>
+                        <div class="flex flex-wrap gap-3" role="group" aria-labelledby="lf-services-label"
+                            data-choice-group="services" data-multi="true">
+                            <button type="button" class="choice" role="checkbox" aria-checked="false" data-choice="Website design & development">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Website design &amp; development
+                            </button>
+                            <button type="button" class="choice" role="checkbox" aria-checked="false" data-choice="Local SEO & Google Business Profile">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Local SEO &amp; Google Business Profile
+                            </button>
+                            <button type="button" class="choice" role="checkbox" aria-checked="false" data-choice="AI visibility (AEO / GEO)">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> AI visibility (AEO / GEO)
+                            </button>
+                            <button type="button" class="choice" role="checkbox" aria-checked="false" data-choice="Content & social media">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Content &amp; social media
+                            </button>
+                            <button type="button" class="choice" role="checkbox" aria-checked="false" data-choice="Automation, bots & dashboards">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Automation, bots &amp; dashboards
+                            </button>
+                            <button type="button" class="choice" role="checkbox" aria-checked="false" data-choice="Website rental (pay monthly)">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Website rental (pay monthly)
+                            </button>
+                            <button type="button" class="choice" role="checkbox" aria-checked="false" data-choice="Not sure yet — need advice">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Not sure yet — need advice
+                            </button>
+                        </div>
+                        <p class="step-error" id="lf-services-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Continue</span>
+                                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 6 · Budget (single choice) -->
+                    <section data-step="budget" data-field="budget" hidden>
+                        <span class="step-label" id="lf-budget-label">06 · What's your budget range?</span>
+                        <span class="step-hint">A rough band is fine — it helps us recommend the right scope.</span>
+                        <div class="flex flex-wrap gap-3" role="radiogroup" aria-labelledby="lf-budget-label"
+                            data-choice-group="budget">
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="Under ₹25,000">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Under ₹25,000
+                            </button>
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="₹25,000 – ₹75,000">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> ₹25,000 – ₹75,000
+                            </button>
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="₹75,000 – ₹2,00,000">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> ₹75,000 – ₹2,00,000
+                            </button>
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="₹2,00,000+">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> ₹2,00,000+
+                            </button>
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="Not sure yet">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Not sure yet
+                            </button>
+                        </div>
+                        <p class="step-error" id="lf-budget-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Continue</span>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 7 · Timeline (single choice) -->
+                    <section data-step="timeline" data-field="timeline" hidden>
+                        <span class="step-label" id="lf-timeline-label">07 · When do you want to start?</span>
+                        <span class="step-hint">We take on a limited number of projects each month.</span>
+                        <div class="flex flex-wrap gap-3" role="radiogroup" aria-labelledby="lf-timeline-label"
+                            data-choice-group="timeline">
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="As soon as possible">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> As soon as possible
+                            </button>
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="In 2–4 weeks">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> In 2–4 weeks
+                            </button>
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="In 1–3 months">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> In 1–3 months
+                            </button>
+                            <button type="button" class="choice" role="radio" aria-checked="false" data-choice="Just exploring for now">
+                                <i class="fa-solid fa-check tick" aria-hidden="true"></i> Just exploring for now
+                            </button>
+                        </div>
+                        <p class="step-error" id="lf-timeline-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Continue</span>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 8 · Message (optional) -->
+                    <section data-step="message" data-field="message" data-optional="true" hidden>
+                        <label class="step-label" for="lf-message">08 · Anything else we should know?</label>
+                        <span class="step-hint">Goals, deadlines, links, current site — whatever helps us prepare.
+                            <strong class="text-white not-italic">Shift + Enter</strong> adds a new line.</span>
+                        <textarea id="lf-message" name="message" class="field-input" rows="5"
+                            placeholder="We're a 2-clinic dental group in Hyderabad. Our site is slow and we don't show up on Google Maps…"
+                            aria-describedby="lf-message-error"></textarea>
+                        <p class="step-error" id="lf-message-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="button" class="btn-primary" data-next>
+                                <span>Review my brief</span>
+                                <span class="kbd">Enter</span>
+                            </button>
+                            <button type="button" class="btn-ghost" data-skip>Skip</button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                    </section>
+
+                    <!-- 9 · Review & send -->
+                    <section data-step="review" hidden>
+                        <span class="step-label">Almost there — check your brief</span>
+                        <span class="step-hint">Tap any answer to change it. Nothing has been sent yet.</span>
+                        <dl id="lead-summary" class="mb-2"></dl>
+                        <div class="flex justify-center pt-6">
+                            <div class="h-captcha" data-sitekey="11e84a4e-d1da-4988-b18a-c22c3dd46a24" data-theme="dark"></div>
+                        </div>
+                        <p class="step-error" id="lf-submit-error" data-error role="alert" hidden></p>
+                        <div class="step-actions">
+                            <button type="submit" class="btn-primary" id="lead-submit">
+                                <span>Send my brief</span>
+                                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                            </button>
+                            <button type="button" class="btn-ghost" data-back>Back</button>
+                        </div>
+                        <p class="mt-6 text-[10px] font-black uppercase tracking-widest text-platinum/60 italic">
+                            <i class="fas fa-lock text-accent-blue-light mr-2" aria-hidden="true"></i> Secure HTTPS
+                            submission • 100% data privacy
+                        </p>
+                    </section>
+
+                    <!-- 10 · Done -->
+                    <section data-step="done" hidden>
+                        <div class="text-center py-4">
+                            <div
+                                class="w-16 h-16 mx-auto mb-6 rounded-full bg-accent-blue/15 border border-accent-blue/40 flex items-center justify-center text-accent-blue-light text-2xl">
+                                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                            </div>
+                            <h2 class="step-label">Thanks<span data-done-name></span> — brief received.</h2>
+                            <p class="step-hint mx-auto max-w-xl">
+                                A human reads every brief. You'll hear from us within 24 hours (Mon–Sat,
+                                10:00–19:00 IST) at the email you gave us.
+                            </p>
+                            <div class="step-actions justify-center">
+                                <a href="https://wa.me/message/X3KGWTAJ6Z6NB1" target="_blank" rel="noopener noreferrer"
+                                    class="btn-primary" style="text-decoration:none">
+                                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                    <span>Chat while you wait</span>
+                                </a>
+                                <button type="button" class="btn-ghost" data-restart>Send another brief</button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <p id="flow-announce" class="sr-only" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <p class="mt-10 text-center text-sm text-platinum/60 font-medium italic reveal">
+                Prefer to talk first? <a href="contact.html#book"
+                    class="text-accent-blue-light hover:text-white font-bold transition-colors">Book a free 30-minute
+                    call</a> or write to <a href="mailto:hello@f9xr.org"
+                    class="text-accent-blue-light hover:text-white font-bold transition-colors">hello@f9xr.org</a>.
+            </p>
+
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Site-wide Search Modal -->
+    <div id="search-modal-container"></div>
+
+    <script src="../assets/js/contact-form.js"></script>
+<script src="../assets/js/layout.js"></script>
+    <script src="../assets/js/lead-flow.js" defer></script>
+    <script src="/assets/js/ui.js" defer></script>
+    <script src="/assets/js/a11y.js" defer></script>
+</body>
+
+</html>

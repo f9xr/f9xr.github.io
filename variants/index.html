@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>F9XR Design &amp; Copy Variants — Internal Selection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+<style>
+  :root{--carbon:#212529;--snow:#f8f9fa;--blue:#2563eb;--blue-light:#60a5fa;--line:rgba(255,255,255,.1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--carbon);color:var(--snow);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:56px 28px 72px}
+  .kicker{font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--blue-light);margin-bottom:16px}
+  h1{font-size:clamp(2.2rem,5vw,4rem);font-weight:800;letter-spacing:-.04em;line-height:.98;text-transform:uppercase}
+  h1 em{font-style:italic;color:transparent;-webkit-text-stroke:1px var(--snow)}
+  .lede{margin-top:18px;max-width:64ch;color:rgba(233,236,239,.7)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+  .card{border:1px solid var(--line);border-radius:20px;padding:26px;background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:12px;transition:transform .18s,border-color .18s}
+  .card:hover{transform:translateY(-4px);border-color:rgba(96,165,250,.55)}
+  .swatch{height:86px;border-radius:14px;border:1px solid var(--line);position:relative;overflow:hidden}
+  .swatch span{position:absolute;bottom:10px;left:12px;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+  .sw-a{background:linear-gradient(135deg,#212529 55%,#2563eb 55%)}.sw-a span{color:#fff}
+  .sw-b{background:linear-gradient(135deg,#f8f9fa 55%,#2563eb 55%)}.sw-b span{color:#16191d}
+  .sw-c{background:linear-gradient(135deg,#060a13 55%,#1d4ed8 55%)}.sw-c span{color:#eef2f8}
+  .card h2{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}
+  .card p{font-size:.9rem;color:rgba(233,236,239,.66);flex:1}
+  .card .link{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-light)}
+  .note{margin-top:30px;padding:18px 22px;border:1px solid var(--line);border-radius:16px;background:#0e1114;font-size:12.5px;color:rgba(255,255,255,.6);line-height:1.7}
+  .note b{color:var(--snow)}
+  .note a{color:var(--blue-light);text-decoration:underline;text-underline-offset:3px}
+  @media (max-width:860px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="kicker">Internal · noindex · not linked from site navigation</p>
+  <h1>Design &amp; Copy <em>Directions.</em></h1>
+  <p class="lede">Three homepage directions to pick from, each paired with a copy voice. All reuse the current accent blue (#2563eb), Plus Jakarta Sans, and existing site content. Placeholder proof stays labeled illustrative, and figures stay labeled self-reported.</p>
+  <div class="cards">
+    <a class="card" href="design-a.html">
+      <div class="swatch sw-a"><span>Direction A</span></div>
+      <h2>Refined Carbon</h2>
+      <p>Closest to the live site: dark carbon, blue marquee ticker, oversized italic headline, proof strip. Paired with copy voice A — precision engineering. Lowest-effort adoption if you want change without a visual reset.</p>
+      <span class="link">Open mockup →</span>
+    </a>
+    <a class="card" href="design-b.html">
+      <div class="swatch sw-b"><span>Direction B</span></div>
+      <h2>Editorial Snow</h2>
+      <p>Light canvas, hairline rules, magazine-style service index, black CTA. Paired with copy voice B — problem-first clarity. Best if you want to feel more premium and less like a typical agency template.</p>
+      <span class="link">Open mockup →</span>
+    </a>
+    <a class="card" href="design-c.html">
+      <div class="swatch sw-c"><span>Direction C</span></div>
+      <h2>Blueprint Console</h2>
+      <p>Blueprint grid, bento tiles, mono labels, dashboard-style proof. Paired with copy voice C — quiet confidence. Best if you want the AI/engineering positioning to lead the first impression.</p>
+      <span class="link">Open mockup →</span>
+    </a>
+  </div>
+  <p class="note">
+    <b>Also see:</b> <a href="copy-options.html">Copy options</a> — the three headline/subhead/CTA sets side by side, plus rules for what we will not claim.<br>
+    <b>Preview:</b> serve the repo root (for example <code>npx http-server -p 8767</code>) and open <code>/variants/</code>. These files are excluded from Tailwind's content scan, the quality gate, the sitemap, and the shared partials pipeline.
+  </p>
+</div>
+</body>
+</html>

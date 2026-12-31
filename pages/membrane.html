@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- partial:head-common:start -->
+    <!-- Managed by scripts/sync-partials.mjs from partials/head-common.html. Edit the partial, not the generated copy. -->
+    <meta name="theme-color" content="#212529">
+    <meta name="author" content="F9XR Team">
+    <meta property="og:site_name" content="F9XR Team">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta name="twitter:site" content="@f9xrteam">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="shortcut icon" href="/assets/favicon.ico">
+    <link rel="manifest" href="/assets/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link href="/.well-known/api-catalog" rel="api-catalog" type="application/linkset+json">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+    <script src="/assets/js/consent.js" defer></script>
+    <!-- partial:head-common:end -->
+
+    <title>Membrane — Touch the Invisible | F9XR Team</title>
+    <meta name="description" content="Membrane is an interactive hero section: a 50×30 spring mesh drawn on canvas that responds to cursor proximity, click impulses and ripple waves.">
+    <link rel="canonical" href="https://f9xr.org/pages/membrane.html">
+    <meta property="og:title" content="Membrane — Touch the Invisible">
+    <meta property="og:description" content="An interactive canvas hero: a living mesh surface that responds to your presence.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://f9xr.org/pages/membrane.html">
+    <meta name="twitter:title" content="Membrane — Touch the Invisible">
+    <meta name="twitter:description" content="An interactive canvas hero: a living mesh surface that responds to your presence.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="../assets/css/membrane.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Membrane — Touch the Invisible",
+      "url": "https://f9xr.org/pages/membrane.html",
+      "description": "An interactive hero section: a 50×30 spring mesh drawn on canvas that responds to cursor proximity, click impulses and ripple waves.",
+      "isPartOf": { "@type": "WebSite", "name": "F9XR Team", "url": "https://f9xr.org/" },
+      "publisher": { "@type": "Organization", "name": "F9XR Team", "url": "https://f9xr.org/" }
+    }
+    </script>
+</head>
+
+<body class="page-membrane">
+    <a href="#membrane"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:ring-4 focus:ring-accent-blue/50 transition-ui">Skip
+        to content</a>
+
+    <div id="nav-container"></div>
+
+    <!-- ====================================================================
+         Membrane hero
+         ==================================================================== -->
+    <section id="membrane" class="membrane" aria-labelledby="membrane-title">
+        <canvas id="membrane-canvas" class="membrane-canvas" aria-hidden="true"></canvas>
+
+        <div class="membrane-content">
+
+            <!-- Award badge -->
+            <div class="membrane-badge" data-reveal>
+                <img src="../assets/illustrations/left-award-symbol.svg" alt="" width="44" height="68"
+                    class="membrane-laurel membrane-laurel--left" decoding="async">
+                <div class="membrane-badge-text">
+                    <span class="membrane-badge-label">#1 Interactive Section</span>
+                    <span class="membrane-stars" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" role="presentation"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon></svg>
+                        <svg viewBox="0 0 24 24" role="presentation"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon></svg>
+                        <svg viewBox="0 0 24 24" role="presentation"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon></svg>
+                        <svg viewBox="0 0 24 24" role="presentation"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon></svg>
+                        <svg viewBox="0 0 24 24" role="presentation"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"></polygon></svg>
+                    </span>
+                </div>
+                <img src="../assets/illustrations/right-award-symbol.svg" alt="" width="44" height="68"
+                    class="membrane-laurel membrane-laurel--right" decoding="async">
+            </div>
+
+            <!-- Title -->
+            <h1 id="membrane-title" class="membrane-title" data-reveal>Touch the <span class="membrane-dim">invisible</span></h1>
+
+            <!-- Subtitle -->
+            <p class="membrane-subtitle" data-reveal>A living surface that responds to your presence. Move your cursor.
+                Click to press deeper.</p>
+
+            <!-- Buttons -->
+            <div class="membrane-actions" data-reveal>
+                <a href="#" class="membrane-btn membrane-btn--primary">Get this section</a>
+                <a href="#" class="membrane-btn membrane-btn--ghost">View code</a>
+            </div>
+
+            <!-- Social proof -->
+            <div class="membrane-social" data-reveal>
+                <div class="membrane-avatars">
+                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="" width="28" height="28" loading="lazy" decoding="async">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="" width="28" height="28" loading="lazy" decoding="async">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="" width="28" height="28" loading="lazy" decoding="async">
+                    <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="" width="28" height="28" loading="lazy" decoding="async">
+                    <img src="https://randomuser.me/api/portraits/women/90.jpg" alt="" width="28" height="28" loading="lazy" decoding="async">
+                </div>
+                <p class="membrane-social-text"><span class="membrane-social-count">2,400+</span> creators joined</p>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="footer-container"></div>
+
+    <!-- Site-wide Search Modal -->
+    <div id="search-modal-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="../assets/js/layout.js"></script>
+    <script src="/assets/js/ui.js" defer></script>
+    <script src="/assets/js/a11y.js" defer></script>
+    <script src="../assets/js/membrane.js" defer></script>
+</body>
+
+</html>

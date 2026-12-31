@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- partial:head-common:start -->
+    <!-- Managed by scripts/sync-partials.mjs from partials/head-common.html. Edit the partial, not the generated copy. -->
+    <meta name="theme-color" content="#212529">
+    <meta name="author" content="F9XR Team">
+    <meta property="og:site_name" content="F9XR Team">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://f9xr.org/assets/og-image.webp">
+    <meta name="twitter:site" content="@f9xrteam">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="shortcut icon" href="/assets/favicon.ico">
+    <link rel="manifest" href="/assets/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <link href="/.well-known/api-catalog" rel="api-catalog" type="application/linkset+json">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet"></noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
+    <script src="/assets/js/consent.js" defer></script>
+    <!-- partial:head-common:end -->
+
+    <title>Saved Briefs | F9XR Team</title>
+    <meta name="description" content="Browser-local ledger of project briefs submitted from this device.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://f9xr.org/pages/leads.html">
+
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+</head>
+
+<body class="text-bright-snow font-sans selection:bg-accent-blue selection:text-white min-h-screen flex flex-col">
+    <a href="#main-content"
+        class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:ring-4 focus:ring-accent-blue/50 transition-ui">Skip to main content</a>
+
+    <div class="fixed inset-0 -z-50 h-full w-full bg-black" aria-hidden="true">
+        <div
+            class="absolute bottom-0 left-0 right-0 top-0 bg-[linear-gradient(to_right,#4f4f4f2e_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_24px]">
+        </div>
+    </div>
+
+    <div id="nav-container"></div>
+
+    <main id="main-content" class="pt-32 pb-24 px-6 flex-grow w-full">
+        <div class="max-w-6xl mx-auto">
+
+            <header class="mb-10">
+                <span class="text-accent-blue-light font-black uppercase tracking-[0.4em] text-xs mb-4 block">Internal
+                    Review</span>
+                <h1 class="text-4xl md:text-6xl font-black tracking-tighter leading-[0.95] uppercase italic mb-4">
+                    Saved <span class="text-stroke">Briefs.</span>
+                </h1>
+                <p class="text-platinum/70 font-medium italic leading-relaxed max-w-3xl">
+                    Briefs submitted through the
+                    <a href="start.html" class="text-accent-blue-light hover:text-white font-bold transition-colors">conversational
+                        form</a> on <strong class="text-white not-italic">this device</strong>. Formspree already emailed
+                    you each one — this page is the offline copy kept in this browser, handy for export or follow-up.
+                </p>
+            </header>
+
+            <div class="flex flex-wrap items-center gap-3 mb-8">
+                <button type="button" id="leads-export"
+                    class="inline-flex items-center gap-2 bg-accent-blue text-white px-6 py-3 rounded-full font-black text-xs uppercase tracking-widest hover:scale-105 active:scale-95 transition-ui shadow-[0_0_30px_rgba(37,99,235,0.35)]">
+                    <i class="fa-solid fa-file-csv" aria-hidden="true"></i> Download CSV
+                </button>
+                <button type="button" id="leads-copy"
+                    class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-6 py-3 rounded-full font-black text-xs uppercase tracking-widest hover:bg-white/10 hover:border-accent-blue/50 transition-ui">
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i> Copy JSON
+                </button>
+                <button type="button" id="leads-clear"
+                    class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-6 py-3 rounded-full font-black text-xs uppercase tracking-widest hover:bg-red-500/20 hover:border-red-500/40 transition-ui">
+                    <i class="fa-solid fa-trash-can" aria-hidden="true"></i> Clear ledger
+                </button>
+                <span id="leads-count" class="text-xs font-black uppercase tracking-widest text-platinum/60 ml-1"></span>
+            </div>
+
+            <p id="leads-status" role="status" aria-live="polite"
+                class="hidden mb-6 px-6 py-4 rounded-2xl border border-accent-blue/30 bg-accent-blue/10 text-sm font-bold text-accent-blue-light">
+            </p>
+
+            <div id="leads-empty" class="hidden p-10 rounded-3xl border border-white/10 bg-white/5 text-center">
+                <i class="fa-regular fa-folder-open text-3xl text-platinum/40 mb-4" aria-hidden="true"></i>
+                <p class="font-black uppercase tracking-widest text-sm mb-2">Nothing saved on this device yet</p>
+                <p class="text-platinum/70 text-sm mb-6">Send a brief through the conversational form and it will show up
+                    here.</p>
+                <a href="start.html"
+                    class="inline-flex items-center gap-2 bg-accent-blue text-white px-6 py-3 rounded-full font-black text-xs uppercase tracking-widest hover:scale-105 transition-ui">
+                    Open the brief
+                </a>
+            </div>
+
+            <div id="leads-list" class="space-y-4"></div>
+
+            <p class="mt-10 text-xs font-medium text-platinum/60 leading-relaxed">
+                Stored under the <code class="text-accent-blue-light">f9xr-leads</code> key in this browser's
+                localStorage. It never leaves the device and is not shared between browsers, profiles or devices —
+                clear it any time with the button above.
+            </p>
+
+        </div>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <!-- Site-wide Search Modal -->
+    <div id="search-modal-container"></div>
+
+<script src="../assets/js/layout.js"></script>
+    <script src="/assets/js/ui.js" defer></script>
+    <script src="/assets/js/a11y.js" defer></script>
+    <script src="../assets/js/leads-ledger.js" defer></script>
+</body>
+
+</html>

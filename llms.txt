@@ -26,6 +26,7 @@
 - [About Us](https://f9xr.org/pages/about.html): Story, mission, company history
 - [Why Us](https://f9xr.org/pages/why-us.html): How F9XR compares to other agencies
 - [Services](https://f9xr.org/pages/services.html): Full service catalogue
+- [Packages (India SMBs & Manufacturers)](https://f9xr.org/packages/index.html): Transparent INR growth plans combining Web Design, Local SEO, AEO, GEO & GBP management ([Small Business](https://f9xr.org/packages/small-business.html), [Manufacturers & B2B](https://f9xr.org/packages/manufacturers.html))
 - [Portfolio](https://f9xr.org/pages/portfolio.html): Selected client work
 - [Projects](https://f9xr.org/pages/projects.html): Full project archive (40+ delivered)
 - [Case Studies](https://f9xr.org/case-studies/index.html): Client success stories
@@ -34,6 +35,7 @@
 - [Publications](https://f9xr.org/pages/publications.html): Sponsored articles & press releases
 - [Corporate Social Responsibility](https://f9xr.org/pages/corporate-social-responsibility.html)
 - [Contact](https://f9xr.org/pages/contact.html): Enquiry & free consultation
+- [Start a Project](https://f9xr.org/pages/start.html): Conversational one-question-at-a-time project brief (Enter to advance), collected as a lead
 - [Site Map](https://f9xr.org/pages/sitemap.html)
 
 ## Services
