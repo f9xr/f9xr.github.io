@@ -52,8 +52,6 @@
 <meta name="twitter:title" content="Website Redesign Calculator &mdash; F9XR Tools">
 <meta name="twitter:description" content="Estimate your website redesign cost instantly based on Indian market pricing. Adjust scope, features, and design complexity to see a realistic budget breakdown.">
     <!-- AEO / LLM Discovery -->
-<link rel="dns-prefetch" href="https://fonts.googleapis.com">
-<link rel="dns-prefetch" href="https://fonts.gstatic.com">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,9 +66,6 @@
 }
 </script>
 <script type="application/ld+json"> {   "@context": "https://schema.org",   "@type": "BreadcrumbList","@id": "https://f9xr.org/tools/redesign-calculator.html#breadcrumb",   "itemListElement": [     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://f9xr.org/" },     { "@type": "ListItem", "position": 2, "name": "Tools", "item": "https://f9xr.org/tools/" },     { "@type": "ListItem", "position": 3, "name": "Website Redesign Calculator", "item": "https://f9xr.org/tools/redesign-calculator.html" }   ] } </script>
-<link rel="stylesheet" href="../assets/css/tools.css">
-<link rel="stylesheet" href="css/enhancements.css">
-<link rel="stylesheet" href="../assets/css/tailwind.css">
     <script type="application/ld+json">
 {
       "@context": "https://schema.org",
@@ -127,6 +122,9 @@
       ]
     }
     </script>
+<link rel="stylesheet" href="../assets/css/tailwind.css">
+<link rel="stylesheet" href="../assets/css/tools.css">
+<link rel="stylesheet" href="css/enhancements.css">
 </head><body class="text-bright-snow font-sans antialiased min-h-screen flex flex-col" data-tool-key="redesign-calculator" data-tool-name="Website Redesign Cost Calculator">
 <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-6 focus:py-3 focus:bg-accent-blue focus:text-white focus:rounded-xl focus:font-bold focus:ring-4 focus:ring-accent-blue/50 transition-ui">Skip to main content</a>
 <div class="fixed inset-0 -z-50 h-full w-full bg-black">
@@ -655,20 +653,7 @@
       </div>
     </div>
 
-    <div class="mt-12 mb-8" id="ts-seo-tools-section">
-      <div class="text-center mb-8">
-        <h2 class="text-xl font-black text-white uppercase tracking-wider mb-2 flex items-center justify-center gap-3"><i class="fa-solid fa-toolbox text-accent-blue-light"></i> More SEO Tools</h2>
-        <p class="text-sm text-platinum/70">Free SEO tools from our network to help you rank higher</p>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6" id="seo-tools-grid">
-        <div class="text-center py-10 px-4 text-gray-500" id="seo-tools-loading"><i class="fa-solid fa-spinner fa-spin" style="font-size:2.5rem;color:rgba(255,255,255,.1)"></i><p class="mt-3">Loading tools...</p></div>
-      </div>
-      <div class="text-center mt-2">
-        <a href="index.html" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/75 hover:text-accent-blue-light transition-colors"><i class="fa-solid fa-toolbox text-accent-blue-light"></i> View All F9XR Free Tools &rarr;</a>
-      </div>
-    </div>
-
-</main>
+    </main>
 
 <div id="footer-container"></div>
 
@@ -732,8 +717,8 @@
   };
   const FORM_LABEL_MAP = {
     '0': '0 forms',
-    'few': '1&ndash;3 forms (midpoint 2)',
-    'several': '4&ndash;10 forms (midpoint 7)',
+    'few': '1–3 forms (midpoint 2)',
+    'several': '4–10 forms (midpoint 7)',
     'many': '10+ forms (midpoint 15)'
   };
 
@@ -844,7 +829,7 @@
     // Animated price
     animatePrice(total);
 
-    el.priceSub.textContent = 'For ' + pages + ' page' + (pages > 1 ? 's' : '') + ' ? ' + designCfg.label.toLowerCase();
+    el.priceSub.textContent = 'For ' + pages + ' page' + (pages > 1 ? 's' : '') + ' · ' + designCfg.label.toLowerCase();
 
     el.heroPages.textContent = pages + ' page' + (pages > 1 ? 's' : '');
     el.heroDesign.textContent = designCfg.label;
@@ -912,7 +897,7 @@
     rows += '<tr class="bd-subtotal"><td>Subtotal (before design multiplier)</td><td>' + fmtINR(subtotal) + '</td></tr>';
 
     const designPct = Math.round((designCfg.mult - 1) * 100);
-    rows += '<tr><td>Design Refresh (' + designCfg.label + ' &middot; +' + designPct + '%)</td><td>' + fmtINR(Math.round(subtotal * (designCfg.mult - 1))) + '</td></tr>';
+    rows += '<tr><td>Design Refresh (' + designCfg.label + ' · +' + designPct + '%)</td><td>' + fmtINR(Math.round(subtotal * (designCfg.mult - 1))) + '</td></tr>';
 
     rows += '<tr class="bd-total"><td>Total Estimated Cost</td><td>' + fmtINR(total) + '</td></tr>';
 

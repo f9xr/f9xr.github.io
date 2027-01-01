@@ -130,31 +130,47 @@
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How does the clipping workflow work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Simply share your long-form YouTube link, Drive folder, or raw video file. Our team watches, identifies peak moments, cuts vertical 9:16 clips, adds dynamic subtitles, graphics, and delivers ready-to-post MP4s directly to your shared drive."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the typical turnaround time?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Standard turnaround is 24 to 48 hours per batch. For weekly podcast or daily creator retainers, we work on scheduled rolling delivery so you never miss a posting day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you match our brand colors and fonts?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Before delivering, we set up your custom Brand Kit including typography, brand accent colors, logo watermarks, and subtitle styles to ensure seamless brand consistency."
-          }
-        }
-      ]
+                      {
+                        "@type": "Question",
+                        "name": "How does the clipping workflow work?",
+                        "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "Simply share your long-form YouTube link, Drive folder, or raw video file. Our team watches, identifies peak moments, cuts vertical 9:16 clips, adds dynamic subtitles, graphics, and delivers ready-to-post MP4s directly to your shared drive."
+                        }
+                      },
+                      {
+                        "@type": "Question",
+                        "name": "What is the typical turnaround time?",
+                        "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "Standard turnaround is 24 to 48 hours per batch. For weekly podcast or daily creator retainers, we work on scheduled rolling delivery so you never miss a posting day."
+                        }
+                      },
+                      {
+                        "@type": "Question",
+                        "name": "Can you match our brand colors and fonts?",
+                        "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "Yes. Before delivering, we set up your custom Brand Kit including typography, brand accent colors, logo watermarks, and subtitle styles to ensure seamless brand consistency."
+                        }
+                      },
+                      {
+                        "@type": "Question",
+                        "name": "What do you need from us before the first clipping batch?",
+                        "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "Send the source video link or raw recording, your brand kit (logo, colours, fonts and social handles), the clip lengths you prefer and any calls to action to include. We also need confirmation that you have the rights to repurpose the footage."
+                        }
+                      },
+                      {
+                        "@type": "Question",
+                        "name": "Can you turn existing short clips into new cuts?",
+                        "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": "Yes. We can re-cut existing shorts with stronger hooks, refreshed captions and updated branding, or extract new moments from the original long-form source if you still have it. The clip index shows which source each cut came from."
+                        }
+                      }
+                    ]
     }
     </script>
 </head>
@@ -285,6 +301,35 @@
 
         
         <!-- Related Services -->
+        <!-- Service scope and deliverables -->
+        <section class="mb-24 reveal">
+            <div class="flex items-center gap-4 mb-8">
+                <span class="w-12 h-[2px] bg-accent-blue"></span>
+                <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tighter italic">Deliverables, Formats &amp; How to Brief Us</h2>
+            </div>
+            <p class="text-platinum/70 max-w-3xl mb-10 leading-relaxed">Every clipping batch is built for silent-scroll viewing on vertical feeds. We work from your original recording and return platform-ready cuts with the source timestamps documented, so every clip can be traced back to the full episode.</p>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white/5 border border-white/10 rounded-panel p-8">
+                    <h3 class="text-xl font-black mb-4 uppercase tracking-tight text-white">What You Receive</h3>
+                    <ul class="space-y-2.5 text-sm text-platinum/70 leading-relaxed list-disc pl-5 marker:text-accent-blue-light">
+                        <li>Vertical 9:16 MP4 cuts for Reels, Shorts and TikTok, with other aspect ratios exported when your channels need them</li>
+                        <li>Burned-in animated captions plus separate SRT/VTT subtitle files on request</li>
+                        <li>Hook-led openings, branded caption styling, clean audio levels and a thumbnail frame per clip</li>
+                        <li>A clip index with source timestamps and suggested titles or captions for publishing</li>
+                    </ul>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-panel p-8">
+                    <h3 class="text-xl font-black mb-4 uppercase tracking-tight text-white">What to Send at Kickoff</h3>
+                    <ul class="space-y-2.5 text-sm text-platinum/70 leading-relaxed list-disc pl-5 marker:text-accent-blue-light">
+                        <li>The original video link or raw recording (YouTube, Drive, Dropbox or direct upload)</li>
+                        <li>Your brand kit: logo, colours, fonts, social handles and any required disclaimer text</li>
+                        <li>Preferred clip lengths, the number of clips per episode and any calls to action to include</li>
+                        <li>Confirmation that you hold the rights to repurpose and edit the source footage</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
         <section class="mb-24 reveal">
             <div class="flex items-center gap-4 mb-12">
                 <span class="w-12 h-[2px] bg-accent-blue"></span>
@@ -313,7 +358,7 @@
         </section>
 
         <!-- FAQ Section -->
-        <section class="mb-24 reveal">
+        <section class="mb-24 reveal" id="faq">
             <div class="text-center mb-16">
                 <span class="text-accent-blue-light font-black uppercase tracking-[0.4em] text-xs mb-4 block">Questions &amp; Answers</span>
                 <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tighter italic">Frequently Asked <span class="text-stroke">Questions.</span></h2>
@@ -349,6 +394,28 @@
                     <div class="faq-content">
                         <div class="px-8 pb-6 text-sm text-platinum/70 leading-relaxed">
                             Yes. Before delivering, we set up your custom Brand Kit including typography, brand accent colors, logo watermarks, and subtitle styles to ensure seamless brand consistency.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item group bg-white/5 border border-white/5 rounded-3xl transition-ui">
+                    <button type="button" data-faq-toggle class="w-full px-8 py-6 flex justify-between items-center text-left font-bold text-lg md:text-xl group-hover:text-accent-blue-light transition-colors">
+                        <span>What do you need from us before the first clipping batch?</span>
+                        <i class="fas fa-plus transition-transform group-[.open]:rotate-45 text-accent-blue-light"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="px-8 pb-6 text-sm text-platinum/70 leading-relaxed">
+                            Send the source video link or raw recording, your brand kit (logo, colours, fonts and social handles), the clip lengths you prefer and any calls to action to include. We also need confirmation that you have the rights to repurpose the footage.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-item group bg-white/5 border border-white/5 rounded-3xl transition-ui">
+                    <button type="button" data-faq-toggle class="w-full px-8 py-6 flex justify-between items-center text-left font-bold text-lg md:text-xl group-hover:text-accent-blue-light transition-colors">
+                        <span>Can you turn existing short clips into new cuts?</span>
+                        <i class="fas fa-plus transition-transform group-[.open]:rotate-45 text-accent-blue-light"></i>
+                    </button>
+                    <div class="faq-content">
+                        <div class="px-8 pb-6 text-sm text-platinum/70 leading-relaxed">
+                            Yes. We can re-cut existing shorts with stronger hooks, refreshed captions and updated branding, or extract new moments from the original long-form source if you still have it. The clip index shows which source each cut came from.
                         </div>
                     </div>
                 </div>

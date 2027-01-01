@@ -478,20 +478,22 @@
       '<button class="f9xr-tb-btn" id="f9xr-theme-btn" title="Toggle dark/light mode"><i class="fa-solid fa-sun"></i><span>Theme</span></button>' +
       '<button class="f9xr-tb-btn" data-f9xr="snapshot" title="Save snapshot to compare"><i class="fa-solid fa-camera"></i><span>Snapshot</span></button>';
 
-    card.parentNode.insertBefore(tb, card.nextSibling);
+    card.appendChild(tb);
 
-    /* Compare section */
+    /* Compare and benchmark panels sit below the calculator grid, full width. */
+    var grid = card.parentNode;
+    var host = grid.parentNode;
+
     var cw = document.createElement('div');
     cw.id = 'f9xr-compare-wrap';
     cw.className = 'f9xr-compare-wrap';
     cw.innerHTML = '<div class="f9xr-compare-inner"><div id="f9xr-compare" class="f9xr-compare-empty">No snapshots yet.</div></div>';
-    tb.parentNode.insertBefore(cw, tb.nextSibling);
+    host.insertBefore(cw, grid.nextSibling);
 
-    /* Benchmarks section */
     var bm = document.createElement('div');
     bm.id = 'f9xr-benchmarks';
     bm.className = 'f9xr-benchmarks';
-    cw.parentNode.insertBefore(bm, cw.nextSibling);
+    host.insertBefore(bm, cw.nextSibling);
 
     /* Hidden element for inline function references */
     var enh = document.createElement('div');
@@ -599,7 +601,6 @@
     if (document.documentElement.getAttribute('data-f9xr-loaded') === '1') return;
     document.documentElement.setAttribute('data-f9xr-loaded', '1');
 
-    injectLightCSS();
     injectPrintCSS();
 
     /* Theme */

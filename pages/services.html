@@ -39,7 +39,7 @@
     <title>Web Design, SEO & AI Services | F9XR Team</title>
 
     <meta name="description"
-        content="Overview of F9XR Team digital services: web design, SEO, Google Business, AI visibility, bots, branding, and more.">
+        content="F9XR Team services grouped into Web &amp; Local SEO, Growth &amp; Brand, Content &amp; Media, and Automation &amp; Build: websites, Google Business, local AI, AI visibility, audits, data, social media, content, video clipping, bots, mini-games and more.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://f9xr.org/pages/services.html">
 
@@ -73,21 +73,21 @@
         "@type": "OfferCatalog",
         "name": "Digital Services",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Design & Development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO Optimization" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Business Management" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Visibility Optimization" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Rentals" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social Media Posting" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Discord Server & Bot Development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Telegram Bot Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Google Business Optimization" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local AI Map & Voice Optimization" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI Visibility Optimization" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Audit & Scorecard Intelligence Report" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Data Management" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Social Media Posting" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Talent & Brand Management" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Indian Professionals" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "We Do For You" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Short-Form Video Clipping & Repurposing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Premium Technical Audit, Scorecard & Intelligence Report" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local AI Map & Voice Optimization (L-GEO)" } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Content Creation & Editorial Operations" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Short-Form Video Clipping" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Discord Bot Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Telegram Bot Development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Games Development" } }
         ]
       }
     }
@@ -256,305 +256,238 @@
             </div>
         </section>
 
-        <!-- === CORE SERVICES GRID (BENTO STYLE) === -->
-        <section class="space-y-32" id="digital">
+        <!-- === SERVICE GROUPS (SOURCE: f9xr-site-mindmap.html) === -->
+        <!-- === SERVICE GROUP JUMP NAV === -->
+        <nav aria-label="Service groups" class="mb-20 reveal">
+            <div class="flex flex-wrap gap-3">
+                <a href="#web-local-seo" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/5 border border-white/10 text-sm font-bold text-white hover:border-accent-blue hover:bg-accent-blue/10 transition-ui"><i class="fas fa-layer-group text-accent-blue-light" aria-hidden="true"></i> 01. Web &amp; Local SEO <span class="text-white/50 font-semibold">6</span></a>
+                <a href="#growth-brand" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/5 border border-white/10 text-sm font-bold text-white hover:border-accent-blue hover:bg-accent-blue/10 transition-ui"><i class="fas fa-layer-group text-accent-blue-light" aria-hidden="true"></i> 02. Growth &amp; Brand <span class="text-white/50 font-semibold">4</span></a>
+                <a href="#content-media" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/5 border border-white/10 text-sm font-bold text-white hover:border-accent-blue hover:bg-accent-blue/10 transition-ui"><i class="fas fa-layer-group text-accent-blue-light" aria-hidden="true"></i> 03. Content &amp; Media <span class="text-white/50 font-semibold">2</span></a>
+                <a href="#automation-build" class="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/5 border border-white/10 text-sm font-bold text-white hover:border-accent-blue hover:bg-accent-blue/10 transition-ui"><i class="fas fa-layer-group text-accent-blue-light" aria-hidden="true"></i> 04. Automation &amp; Build <span class="text-white/50 font-semibold">3</span></a>
+            </div>
+        </nav>
 
-            <!-- Development Deep Dive -->
-            <div class="reveal">
-                <div class="flex items-center gap-4 mb-12">
-                    <span class="w-12 h-[2px] bg-accent-blue"></span>
-                    <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">01. Development &
-                        Design</h2>
+        <section class="space-y-32" id="service-groups" aria-label="All services">
+            <!-- 01. Web & Local SEO -->
+            <div class="reveal" id="web-local-seo">
+                <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                    <div class="flex items-center gap-4">
+                        <span class="w-12 h-[2px] bg-accent-blue"></span>
+                        <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">01. Web &amp; Local SEO</h2>
+                    </div>
+                    <span class="text-xs font-black uppercase tracking-widest text-platinum/60">6 Services</span>
                 </div>
-                <div class="grid lg:grid-cols-3 gap-8">
-                    <!-- Web Dev Card -->
-                    <div class="lg:col-span-2 service-card p-10 rounded-slab relative overflow-hidden group">
-                        <div
-                            class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui">
-                        </div>
-                        <i class="fas fa-laptop-code text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Website Design & Development
-                        </h3>
-                        <p class="text-lg md:text-xl text-platinum/70 leading-relaxed mb-8">
-                            Modern, responsive websites tailored to your brand goals. From sleek landing pages to
-                            complex platforms, we design intuitive experiences that look great on any device.
-                        </p>
-                        <div class="grid sm:grid-cols-2 gap-6 text-sm font-bold opacity-80 italic">
-                            <div class="flex items-center gap-3"><i class="fas fa-check text-accent-blue-light"></i> Static &
-                                Dynamic Builds</div>
-                            <div class="flex items-center gap-3"><i class="fas fa-check text-accent-blue-light"></i> Business
-                                Landing Pages</div>
-                            <div class="flex items-center gap-3"><i class="fas fa-check text-accent-blue-light"></i> Redesign
-                                & UI Improvements</div>
-                            <div class="flex items-center gap-3"><i class="fas fa-check text-accent-blue-light"></i> Fully
-                                Managed Deployment</div>
-                        </div>
-                    </div>
-                    <!-- Tech Stack Sidebar -->
-                    <div class="bg-gunmetal/20 p-10 rounded-slab border border-white/5">
-                        <h3 class="text-sm uppercase tracking-widest font-black text-platinum/70 mb-8">The Tech Stack</h3>
-                        <div class="space-y-8">
-                            <div>
-                                <p class="text-xs font-black mb-3 opacity-30">Frontend</p>
-                                <p class="font-bold text-lg">HTML, CSS, JS, Tailwind</p>
-                            </div>
-                            <div>
-                                <p class="text-xs font-black mb-3 opacity-30">CMS Integration</p>
-                                <p class="font-bold text-lg">WordPress, Blogger, WIX</p>
-                            </div>
-                            <div>
-                                <p class="text-xs font-black mb-3 opacity-30">Hosting Mastery</p>
-                                <p class="font-bold text-lg">AWS, Bluehost, Hostinger</p>
-                            </div>
-                        </div>
-                    </div>
+                <p class="text-lg text-platinum/70 max-w-3xl mb-10 leading-relaxed">Websites, Google Business Profiles, local AI search and the data behind them. Everything a local or online business needs to get found, chosen and contacted.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="../services/website-rentals.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Website Rentals">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-house-circle-check text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Website Rentals</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Get a fully designed professional website on a low monthly rental. Includes design, hosting, maintenance, updates & priority support — no large upfront cost.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/google-business-optimization.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Google Business Optimization">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-map-pin text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Google Business Optimization</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Optimize your Google Business Profile for more local visibility, more calls, and more customers. GBP setup, verification, ranking & review management.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/local-ai-map-voice-optimization.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Local AI Map &amp; Voice Optimization">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-map-location-dot text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Local AI Map & Voice Optimization</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Dominate Google Maps AI Overviews, Apple Maps, Siri, and conversational voice search assistants with synchronized hyper-local entity graphs.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/ai-visibility-optimization.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="AI Visibility Optimization">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-brain text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">AI Visibility Optimization</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Optimize your brand for AI search engines like ChatGPT, Gemini, Copilot & Perplexity. Make your business discoverable in AI-generated answers.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/audit-scorecard-intelligence-report.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Audit &amp; Scorecard Intelligence Report">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-file-invoice text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Audit & Scorecard Intelligence Report</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Executive-grade technical due diligence analyzing code hygiene, Core Web Vitals, security vulnerabilities, and conversion funnel friction.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/data-management.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Data Management">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-database text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Data Management</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Data entry, cleaning, formatting, and organization services for small businesses, agencies, e-commerce stores, and startups managing large datasets.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
                 </div>
             </div>
 
-            <!-- SEO & Marketing Deep Dive -->
-            <div class="reveal" id="marketing">
-                <div class="flex items-center gap-4 mb-12">
-                    <span class="w-12 h-[2px] bg-accent-blue"></span>
-                    <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">02. Search & Reach
-                    </h2>
+            <!-- 02. Growth & Brand -->
+            <div class="reveal" id="growth-brand">
+                <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                    <div class="flex items-center gap-4">
+                        <span class="w-12 h-[2px] bg-accent-blue"></span>
+                        <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">02. Growth &amp; Brand</h2>
+                    </div>
+                    <span class="text-xs font-black uppercase tracking-widest text-platinum/60">4 Services</span>
                 </div>
-                <div class="grid lg:grid-cols-2 gap-8">
-                    <div class="service-card p-10 rounded-slab group">
-                        <i class="fas fa-chart-line text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">SEO Enhancing</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Optimize to rank higher. We help local and world-wide customers find you through keyword
-                            research, performance tuning, and structured content.
-                        </p>
-                        <ul class="space-y-3 font-bold text-sm">
-                            <li class="flex items-center gap-3"><i class="fas fa-arrow-up text-accent-blue-light"></i> On-Page
-                                & Technical SEO</li>
-                            <li class="flex items-center gap-3"><i class="fas fa-arrow-up text-accent-blue-light"></i> Search
-                                Console Indexing</li>
-                            <li class="flex items-center gap-3"><i class="fas fa-arrow-up text-accent-blue-light"></i> 2
-                                Months Ranking Support</li>
-                        </ul>
-                    </div>
-                    <div class="service-card p-10 rounded-slab group">
-                        <i class="fas fa-map-marker-alt text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Google Business Profile</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Appear in local results and Google Maps. We handle profile creation, photo uploads, category
-                            selection, and reputation management.
-                        </p>
-                        <p class="text-xs font-black text-accent-blue-light tracking-widest uppercase">Critical for local
-                            Clinics, Gyms, and Salons.</p>
-                    </div>
+                <p class="text-lg text-platinum/70 max-w-3xl mb-10 leading-relaxed">Consistent publishing, creator partnerships, professional websites and done-for-you submissions that put your brand in front of the right audience.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="../services/social-media-posting.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Social Media Posting">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-hashtag text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Social Media Posting</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Consistent social media posting service. We create, design, and schedule engaging content for Instagram, Facebook, LinkedIn & more.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/talent-brand-management.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Talent &amp; Brand Management">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-star text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Talent & Brand Management</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Monetize your influence and scale your personal brand. End-to-end backend management, PR outreach, and direct pipelines to brand sponsorships.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/indian-professionals.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Indian Professionals (CA, CS &amp; CMA)">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-scale-balanced text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Indian Professionals (CA, CS & CMA)</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">ICAI & ICSI compliant websites for Indian Chartered Accountants, Company Secretaries, and Cost Accountants with domain, CMS, tax calculators, and professional updates.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/we-do-for-you.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="We Do For You">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-hand-sparkles text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">We Do For You</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Bulk directory & product-hunt submissions done for you. We manually submit your website/product to 100+ directories so you don’t have to.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
                 </div>
             </div>
 
-            <!-- Infrastructure & Security -->
-            <div class="reveal" id="infrastructure">
-                <div class="flex items-center gap-4 mb-12">
-                    <span class="w-12 h-[2px] bg-accent-blue"></span>
-                    <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">03. Infrastructure
-                    </h2>
+            <!-- 03. Content & Media -->
+            <div class="reveal" id="content-media">
+                <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                    <div class="flex items-center gap-4">
+                        <span class="w-12 h-[2px] bg-accent-blue"></span>
+                        <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">03. Content &amp; Media</h2>
+                    </div>
+                    <span class="text-xs font-black uppercase tracking-widest text-platinum/60">2 Services</span>
                 </div>
-                <div class="grid lg:grid-cols-3 gap-8">
-                    <!-- Domain/Email -->
-                    <div class="service-card p-10 rounded-slab">
-                        <i class="fas fa-envelope-open-text text-4xl text-accent-blue-light mb-6"></i>
-                        <h3 class="text-xl font-black mb-4 uppercase">Business Email</h3>
-                        <p class="text-sm text-platinum/70 leading-relaxed">Setup you@yourdomain.com. Build trust and
-                            look credible from day one with managed DNS and SSL.</p>
-                    </div>
-                    <!-- Maintenance -->
-                    <div class="service-card p-10 rounded-slab">
-                        <i class="fas fa-tools text-4xl text-accent-blue-light mb-6"></i>
-                        <h3 class="text-xl font-black mb-4 uppercase">Maintenance</h3>
-                        <p class="text-sm text-platinum/70 leading-relaxed">Monthly technical care. Uptime monitoring,
-                            bug fixes, and security updates so your site never stops working.</p>
-                    </div>
-                    <!-- Branding -->
-                    <div class="service-card p-10 rounded-slab">
-                        <i class="fas fa-fingerprint text-4xl text-accent-blue-light mb-6"></i>
-                        <h3 class="text-xl font-black mb-4 uppercase">Branding & Logo</h3>
-                        <p class="text-sm text-platinum/70 leading-relaxed">Engagement visuals and professional logo
-                            design for a unique look that captivates your audience.</p>
-                    </div>
+                <p class="text-lg text-platinum/70 max-w-3xl mb-10 leading-relaxed">Editorial pipelines and short-form video clips that keep your site and social channels publishing on a steady schedule.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="../services/content-creation-editorial-operations.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Content Creation &amp; Editorial Operations">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-pen-nib text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Content Creation & Editorial Operations</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">End-to-end content creation and editorial operations. We plan, write, edit, and publish blogs, website copy, newsletters & more on a consistent schedule.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/clipping-service.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Short-Form Video Clipping">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-scissors text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Short-Form Video Clipping</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Transform long-form podcasts, webinars, and streams into micro-content for TikTok, Reels, and YouTube Shorts with custom dynamic captions.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
                 </div>
             </div>
-        </section>
 
-        <!-- === SPECIALIZED SERVICES === -->
-        <section class="py-32 px-6">
-            <div class="reveal" id="specialized">
-                <div class="flex items-center gap-4 mb-12">
+            <!-- 04. Automation & Build -->
+            <div class="reveal" id="automation-build">
+                <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                    <div class="flex items-center gap-4">
+                        <span class="w-12 h-[2px] bg-accent-blue"></span>
+                        <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">04. Automation &amp; Build</h2>
+                    </div>
+                    <span class="text-xs font-black uppercase tracking-widest text-platinum/60">3 Services</span>
+                </div>
+                <p class="text-lg text-platinum/70 max-w-3xl mb-10 leading-relaxed">Custom bots, branded mini-games and the technical foundations that automate busywork and keep your site running.</p>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <a href="../services/discord-bot-development.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Discord Bot Development">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fa-brands fa-discord text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Discord Bot Development</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Custom Discord server setup and bots for moderation, music, games, utility, and server automation. Tailored features, slash commands, and 24/7 hosting included.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/telegram-bot-development.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Telegram Bot Development">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fa-brands fa-telegram text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Telegram Bot Development</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Smart Telegram bots for customer support, notifications, e-commerce, and admin automation. Built with python-telegram-bot and hosted 24/7.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                    <a href="../services/mini-games-development.html" class="service-card p-8 rounded-slab group block relative overflow-hidden flex flex-col" aria-label="Mini Games Development">
+                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui" aria-hidden="true"></div>
+                        <i class="fas fa-gamepad text-4xl text-accent-blue-light mb-6" aria-hidden="true"></i>
+                        <h3 class="text-2xl font-black mb-4 tracking-tighter uppercase">Mini Games Development</h3>
+                        <p class="text-base text-platinum/70 leading-relaxed mb-6 flex-grow">Custom mini-games for brands launching new products or promoting their products. Engaging games for marketing campaigns, contests, and brand activation.</p>
+                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
+                            View Service <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Build foundations (existing add-ons included with project work) -->
+            <div class="reveal" id="foundations">
+                <div class="flex items-center gap-4 mb-10">
                     <span class="w-12 h-[2px] bg-accent-blue"></span>
-                    <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">04. Specialized Services</h2>
+                    <h2 class="text-2xl md:text-4xl font-black uppercase tracking-tighter italic">Built Into Every Project</h2>
                 </div>
-                <div class="grid lg:grid-cols-2 gap-8">
-                    <a href="../services/indian-professionals.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-scale-balanced text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">CA, CS & CMA Website</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            ICAI & ICSI compliant websites for Indian Chartered Accountants, Company Secretaries, and Cost Accountants with domain, CMS, tax calculators, and professional updates.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/data-management.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-database text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Data Management</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Data entry, cleaning, formatting, and organization services for small businesses, agencies, e-commerce stores, and startups managing large datasets.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/website-rentals.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-house-circle-check text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Website Rentals</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Get a fully designed professional website on a low monthly rental. Includes design, hosting, maintenance, updates & priority support — no large upfront cost.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/google-business-optimization.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-map-pin text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Google Business Optimization</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Optimize your Google Business Profile for more local visibility, more calls, and more customers. GBP setup, verification, ranking & review management.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/social-media-posting.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-hashtag text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Social Media Posting</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Consistent social media posting service. We create, design, and schedule engaging content for Instagram, Facebook, LinkedIn & more.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/content-creation-editorial-operations.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-pen-nib text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Content Creation &amp; Editorial Operations</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            End-to-end content creation and editorial operations. We plan, write, edit, and publish blogs, website copy, newsletters &amp; more on a consistent schedule.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/ai-visibility-optimization.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-brain text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">AI Visibility Optimization</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Optimize your brand for AI search engines like ChatGPT, Gemini, Copilot & Perplexity. Make your business discoverable in AI-generated answers.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/discord-bot-development.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fa-brands fa-discord text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Discord Server & Bot Development</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Custom Discord server setup and bots for moderation, music, games, utility, and server automation. Tailored features, slash commands, and 24/7 hosting included.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                                        <a href="../services/talent-brand-management.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fas fa-star text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Talent & Brand Management</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Monetize your influence and scale your personal brand. End-to-end backend management, PR outreach, and direct pipelines to brand sponsorships.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/telegram-bot-development.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fa-brands fa-telegram text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Telegram Bot Development</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Smart Telegram bots for customer support, notifications, e-commerce, and admin automation. Built with python-telegram-bot and hosted 24/7.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/we-do-for-you.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fa-solid fa-hand-sparkles text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">We Do For You</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Bulk directory & product-hunt submissions done for you. We manually submit your website/product to 100+ directories so you don't have to.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/mini-games-development.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fa-solid fa-gamepad text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Mini Games Development</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Custom mini-games for brands launching new products or promoting their products. Engaging games for marketing campaigns, contests, and brand activation.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/clipping-service.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fa-solid fa-scissors text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Clipping Service</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Transform long-form podcasts, webinars, and streams into viral micro-content for TikTok, Reels, and YouTube Shorts with custom dynamic captions.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/audit-scorecard-intelligence-report.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fa-solid fa-file-invoice text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Audit & Intelligence Report</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Executive-grade technical due diligence analyzing code hygiene, Core Web Vitals, security vulnerabilities, and conversion funnel friction.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
-                    <a href="../services/local-ai-map-voice-optimization.html" class="service-card p-10 rounded-slab group block relative overflow-hidden">
-                        <div class="absolute -bottom-20 -right-20 w-64 h-64 bg-[radial-gradient(circle,rgba(37,99,235,0.05)_0%,rgba(37,99,235,0)_70%)] group-hover:bg-[radial-gradient(circle,rgba(37,99,235,0.1)_0%,rgba(37,99,235,0)_70%)] transition-ui"></div>
-                        <i class="fa-solid fa-map-location-dot text-5xl text-accent-blue-light mb-8"></i>
-                        <h3 class="text-3xl font-black mb-6 tracking-tighter uppercase">Local AI & Voice (L-GEO)</h3>
-                        <p class="text-lg text-platinum/70 leading-relaxed mb-6">
-                            Dominate Google Maps AI Overviews, Apple Maps, Siri, and conversational voice search assistants with synchronized hyper-local entity graphs.
-                        </p>
-                        <span class="inline-flex items-center gap-2 text-accent-blue-light font-black text-sm uppercase tracking-widest group-hover:gap-4 transition-ui">
-                            View Service <i class="fa-solid fa-arrow-right-long"></i>
-                        </span>
-                    </a>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="service-card p-8 rounded-slab">
+                        <i class="fas fa-laptop-code text-3xl text-accent-blue-light mb-5" aria-hidden="true"></i>
+                        <h3 class="text-lg font-black mb-3 uppercase">Custom Web Builds</h3>
+                        <p class="text-sm text-platinum/70 leading-relaxed">Static &amp; dynamic builds, business landing pages, redesign &amp; UI improvements, and fully managed deployment.</p>
+                    </div>
+                    <div class="service-card p-8 rounded-slab">
+                        <i class="fas fa-envelope-open-text text-3xl text-accent-blue-light mb-5" aria-hidden="true"></i>
+                        <h3 class="text-lg font-black mb-3 uppercase">Business Email</h3>
+                        <p class="text-sm text-platinum/70 leading-relaxed">Set up you@yourdomain.com with managed DNS and SSL so you look credible from day one.</p>
+                    </div>
+                    <div class="service-card p-8 rounded-slab">
+                        <i class="fas fa-tools text-3xl text-accent-blue-light mb-5" aria-hidden="true"></i>
+                        <h3 class="text-lg font-black mb-3 uppercase">Maintenance</h3>
+                        <p class="text-sm text-platinum/70 leading-relaxed">Monthly technical care with uptime monitoring, bug fixes, and security updates so your site never stops working.</p>
+                    </div>
+                    <div class="service-card p-8 rounded-slab">
+                        <i class="fas fa-fingerprint text-3xl text-accent-blue-light mb-5" aria-hidden="true"></i>
+                        <h3 class="text-lg font-black mb-3 uppercase">Branding &amp; Logo</h3>
+                        <p class="text-sm text-platinum/70 leading-relaxed">Engagement visuals and professional logo design for a unique look that captivates your audience.</p>
+                    </div>
                 </div>
+                <p class="mt-8 text-sm text-platinum/70 leading-relaxed"><span class="font-black uppercase tracking-widest text-xs text-white">Tech stack:</span> HTML, CSS, JS, Tailwind &middot; WordPress, Blogger, WIX &middot; AWS, Bluehost, Hostinger.</p>
             </div>
         </section>
 
